@@ -1,0 +1,3012 @@
+{
+ "q01": [
+  {
+   "ch": "星",
+   "py": "xīng",
+   "word": 0,
+   "mark": "",
+   "tone": 1,
+   "solo": "xīng",
+   "audio": "u661f1",
+   "spoken": 1
+  },
+  {
+   "ch": "星",
+   "py": "xīng",
+   "word": 0,
+   "mark": "",
+   "tone": 1,
+   "solo": "xīng",
+   "audio": "u661f1",
+   "spoken": 1
+  },
+  {
+   "ch": "之",
+   "py": "zhī",
+   "word": 1,
+   "mark": "",
+   "tone": 1,
+   "solo": "zhī",
+   "audio": "u4e4b1",
+   "spoken": 1
+  },
+  {
+   "ch": "火",
+   "py": "huǒ",
+   "word": 2,
+   "mark": "，",
+   "tone": 3,
+   "solo": "huǒ",
+   "audio": "u706b3",
+   "spoken": 3
+  },
+  {
+   "ch": "可",
+   "py": "kě",
+   "word": 3,
+   "mark": "",
+   "tone": 3,
+   "solo": "kě",
+   "audio": "u53ef3",
+   "spoken": 2
+  },
+  {
+   "ch": "以",
+   "py": "yǐ",
+   "word": 3,
+   "mark": "",
+   "tone": 3,
+   "solo": "yǐ",
+   "audio": "u4ee53",
+   "spoken": 3
+  },
+  {
+   "ch": "燎",
+   "py": "liáo",
+   "word": 4,
+   "mark": "",
+   "tone": 2,
+   "solo": "liáo",
+   "audio": "u71ce2",
+   "spoken": 2
+  },
+  {
+   "ch": "原",
+   "py": "yuán",
+   "word": 5,
+   "mark": "。",
+   "tone": 2,
+   "solo": "yuán",
+   "audio": "u539f2",
+   "spoken": 2
+  }
+ ],
+ "q02": [
+  {
+   "ch": "没",
+   "py": "méi",
+   "word": 0,
+   "mark": "",
+   "tone": 2,
+   "solo": "méi",
+   "audio": "u6ca12",
+   "spoken": 2
+  },
+  {
+   "ch": "有",
+   "py": "yǒu",
+   "word": 0,
+   "mark": "",
+   "tone": 3,
+   "solo": "yǒu",
+   "audio": "u67093",
+   "spoken": 3
+  },
+  {
+   "ch": "调",
+   "py": "diào",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "diào",
+   "audio": "u8c034",
+   "spoken": 4
+  },
+  {
+   "ch": "查",
+   "py": "chá",
+   "word": 1,
+   "mark": "，",
+   "tone": 2,
+   "solo": "chá",
+   "audio": "u67e52",
+   "spoken": 2
+  },
+  {
+   "ch": "就",
+   "py": "jiù",
+   "word": 2,
+   "mark": "",
+   "tone": 4,
+   "solo": "jiù",
+   "audio": "u5c314",
+   "spoken": 4
+  },
+  {
+   "ch": "没",
+   "py": "méi",
+   "word": 3,
+   "mark": "",
+   "tone": 2,
+   "solo": "méi",
+   "audio": "u6ca12",
+   "spoken": 2
+  },
+  {
+   "ch": "有",
+   "py": "yǒu",
+   "word": 3,
+   "mark": "",
+   "tone": 3,
+   "solo": "yǒu",
+   "audio": "u67093",
+   "spoken": 3
+  },
+  {
+   "ch": "发",
+   "py": "fā",
+   "word": 4,
+   "mark": "",
+   "tone": 1,
+   "solo": "fā",
+   "audio": "u53d11",
+   "spoken": 1
+  },
+  {
+   "ch": "言",
+   "py": "yán",
+   "word": 4,
+   "mark": "",
+   "tone": 2,
+   "solo": "yán",
+   "audio": "u8a002",
+   "spoken": 2
+  },
+  {
+   "ch": "权",
+   "py": "quán",
+   "word": 4,
+   "mark": "。",
+   "tone": 2,
+   "solo": "quán",
+   "audio": "u67432",
+   "spoken": 2
+  }
+ ],
+ "q03": [
+  {
+   "ch": "为",
+   "py": "wèi",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "wèi",
+   "audio": "u4e3a4",
+   "spoken": 4
+  },
+  {
+   "ch": "人",
+   "py": "rén",
+   "word": 1,
+   "mark": "",
+   "tone": 2,
+   "solo": "rén",
+   "audio": "u4eba2",
+   "spoken": 2
+  },
+  {
+   "ch": "民",
+   "py": "mín",
+   "word": 1,
+   "mark": "",
+   "tone": 2,
+   "solo": "mín",
+   "audio": "u6c112",
+   "spoken": 2
+  },
+  {
+   "ch": "服",
+   "py": "fú",
+   "word": 2,
+   "mark": "",
+   "tone": 2,
+   "solo": "fú",
+   "audio": "u670d2",
+   "spoken": 2
+  },
+  {
+   "ch": "务",
+   "py": "wù",
+   "word": 2,
+   "mark": "。",
+   "tone": 4,
+   "solo": "wù",
+   "audio": "u52a14",
+   "spoken": 4
+  }
+ ],
+ "q04": [
+  {
+   "ch": "一",
+   "py": "yī",
+   "word": 0,
+   "mark": "",
+   "tone": 1,
+   "solo": "yī",
+   "audio": "u4e001",
+   "spoken": 2
+  },
+  {
+   "ch": "切",
+   "py": "qiè",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "qiè",
+   "audio": "u52074",
+   "spoken": 4
+  },
+  {
+   "ch": "反",
+   "py": "fǎn",
+   "word": 1,
+   "mark": "",
+   "tone": 3,
+   "solo": "fǎn",
+   "audio": "u53cd3",
+   "spoken": 3
+  },
+  {
+   "ch": "动",
+   "py": "dòng",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "dòng",
+   "audio": "u52a84",
+   "spoken": 4
+  },
+  {
+   "ch": "派",
+   "py": "pài",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "pài",
+   "audio": "u6d3e4",
+   "spoken": 4
+  },
+  {
+   "ch": "都",
+   "py": "dōu",
+   "word": 2,
+   "mark": "",
+   "tone": 1,
+   "solo": "dōu",
+   "audio": "u90fd1",
+   "spoken": 1
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 3,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "纸",
+   "py": "zhǐ",
+   "word": 4,
+   "mark": "",
+   "tone": 3,
+   "solo": "zhǐ",
+   "audio": "u7eb83",
+   "spoken": 3
+  },
+  {
+   "ch": "老",
+   "py": "lǎo",
+   "word": 5,
+   "mark": "",
+   "tone": 3,
+   "solo": "lǎo",
+   "audio": "u80013",
+   "spoken": 2
+  },
+  {
+   "ch": "虎",
+   "py": "hǔ",
+   "word": 5,
+   "mark": "。",
+   "tone": 3,
+   "solo": "hǔ",
+   "audio": "u864e3",
+   "spoken": 3
+  }
+ ],
+ "q05": [
+  {
+   "ch": "枪",
+   "py": "qiāng",
+   "word": 0,
+   "mark": "",
+   "tone": 1,
+   "solo": "qiāng",
+   "audio": "u67aa1",
+   "spoken": 1
+  },
+  {
+   "ch": "杆",
+   "py": "gǎn",
+   "word": 0,
+   "mark": "",
+   "tone": 3,
+   "solo": "gǎn",
+   "audio": "u67463",
+   "spoken": 3
+  },
+  {
+   "ch": "子",
+   "py": "zi",
+   "word": 0,
+   "mark": "",
+   "tone": 0,
+   "solo": "zǐ",
+   "audio": "u5b503",
+   "spoken": 0
+  },
+  {
+   "ch": "里",
+   "py": "lǐ",
+   "word": 1,
+   "mark": "",
+   "tone": 3,
+   "solo": "lǐ",
+   "audio": "u91cc3",
+   "spoken": 3
+  },
+  {
+   "ch": "面",
+   "py": "miàn",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "miàn",
+   "audio": "u97624",
+   "spoken": 4
+  },
+  {
+   "ch": "出",
+   "py": "chū",
+   "word": 2,
+   "mark": "",
+   "tone": 1,
+   "solo": "chū",
+   "audio": "u51fa1",
+   "spoken": 1
+  },
+  {
+   "ch": "政",
+   "py": "zhèng",
+   "word": 3,
+   "mark": "",
+   "tone": 4,
+   "solo": "zhèng",
+   "audio": "u653f4",
+   "spoken": 4
+  },
+  {
+   "ch": "权",
+   "py": "quán",
+   "word": 3,
+   "mark": "。",
+   "tone": 2,
+   "solo": "quán",
+   "audio": "u67432",
+   "spoken": 2
+  }
+ ],
+ "q06": [
+  {
+   "ch": "革",
+   "py": "gé",
+   "word": 0,
+   "mark": "",
+   "tone": 2,
+   "solo": "gé",
+   "audio": "u97692",
+   "spoken": 2
+  },
+  {
+   "ch": "命",
+   "py": "mìng",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "mìng",
+   "audio": "u547d4",
+   "spoken": 4
+  },
+  {
+   "ch": "不",
+   "py": "bù",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "bù",
+   "audio": "u4e0d4",
+   "spoken": 2
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 2,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "请",
+   "py": "qǐng",
+   "word": 3,
+   "mark": "",
+   "tone": 3,
+   "solo": "qǐng",
+   "audio": "u8bf73",
+   "spoken": 3
+  },
+  {
+   "ch": "客",
+   "py": "kè",
+   "word": 3,
+   "mark": "",
+   "tone": 4,
+   "solo": "kè",
+   "audio": "u5ba24",
+   "spoken": 4
+  },
+  {
+   "ch": "吃",
+   "py": "chī",
+   "word": 4,
+   "mark": "",
+   "tone": 1,
+   "solo": "chī",
+   "audio": "u54031",
+   "spoken": 1
+  },
+  {
+   "ch": "饭",
+   "py": "fàn",
+   "word": 4,
+   "mark": "。",
+   "tone": 4,
+   "solo": "fàn",
+   "audio": "u996d4",
+   "spoken": 4
+  }
+ ],
+ "q07": [
+  {
+   "ch": "虚",
+   "py": "xū",
+   "word": 0,
+   "mark": "",
+   "tone": 1,
+   "solo": "xū",
+   "audio": "u865a1",
+   "spoken": 1
+  },
+  {
+   "ch": "心",
+   "py": "xīn",
+   "word": 0,
+   "mark": "",
+   "tone": 1,
+   "solo": "xīn",
+   "audio": "u5fc31",
+   "spoken": 1
+  },
+  {
+   "ch": "使",
+   "py": "shǐ",
+   "word": 1,
+   "mark": "",
+   "tone": 3,
+   "solo": "shǐ",
+   "audio": "u4f7f3",
+   "spoken": 3
+  },
+  {
+   "ch": "人",
+   "py": "rén",
+   "word": 2,
+   "mark": "",
+   "tone": 2,
+   "solo": "rén",
+   "audio": "u4eba2",
+   "spoken": 2
+  },
+  {
+   "ch": "进",
+   "py": "jìn",
+   "word": 3,
+   "mark": "",
+   "tone": 4,
+   "solo": "jìn",
+   "audio": "u8fdb4",
+   "spoken": 4
+  },
+  {
+   "ch": "步",
+   "py": "bù",
+   "word": 3,
+   "mark": "，",
+   "tone": 4,
+   "solo": "bù",
+   "audio": "u6b654",
+   "spoken": 4
+  },
+  {
+   "ch": "骄",
+   "py": "jiāo",
+   "word": 4,
+   "mark": "",
+   "tone": 1,
+   "solo": "jiāo",
+   "audio": "u9a841",
+   "spoken": 1
+  },
+  {
+   "ch": "傲",
+   "py": "ào",
+   "word": 4,
+   "mark": "",
+   "tone": 4,
+   "solo": "ào",
+   "audio": "u50b24",
+   "spoken": 4
+  },
+  {
+   "ch": "使",
+   "py": "shǐ",
+   "word": 5,
+   "mark": "",
+   "tone": 3,
+   "solo": "shǐ",
+   "audio": "u4f7f3",
+   "spoken": 3
+  },
+  {
+   "ch": "人",
+   "py": "rén",
+   "word": 6,
+   "mark": "",
+   "tone": 2,
+   "solo": "rén",
+   "audio": "u4eba2",
+   "spoken": 2
+  },
+  {
+   "ch": "落",
+   "py": "luò",
+   "word": 7,
+   "mark": "",
+   "tone": 4,
+   "solo": "luò",
+   "audio": "u843d4",
+   "spoken": 4
+  },
+  {
+   "ch": "后",
+   "py": "hòu",
+   "word": 7,
+   "mark": "。",
+   "tone": 4,
+   "solo": "hòu",
+   "audio": "u540e4",
+   "spoken": 4
+  }
+ ],
+ "q08": [
+  {
+   "ch": "下",
+   "py": "xià",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "xià",
+   "audio": "u4e0b4",
+   "spoken": 4
+  },
+  {
+   "ch": "定",
+   "py": "dìng",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "dìng",
+   "audio": "u5b9a4",
+   "spoken": 4
+  },
+  {
+   "ch": "决",
+   "py": "jué",
+   "word": 1,
+   "mark": "",
+   "tone": 2,
+   "solo": "jué",
+   "audio": "u51b32",
+   "spoken": 2
+  },
+  {
+   "ch": "心",
+   "py": "xīn",
+   "word": 1,
+   "mark": "，",
+   "tone": 1,
+   "solo": "xīn",
+   "audio": "u5fc31",
+   "spoken": 1
+  },
+  {
+   "ch": "不",
+   "py": "bù",
+   "word": 2,
+   "mark": "",
+   "tone": 4,
+   "solo": "bù",
+   "audio": "u4e0d4",
+   "spoken": 2
+  },
+  {
+   "ch": "怕",
+   "py": "pà",
+   "word": 3,
+   "mark": "",
+   "tone": 4,
+   "solo": "pà",
+   "audio": "u60154",
+   "spoken": 4
+  },
+  {
+   "ch": "牺",
+   "py": "xī",
+   "word": 4,
+   "mark": "",
+   "tone": 1,
+   "solo": "xī",
+   "audio": "u727a1",
+   "spoken": 1
+  },
+  {
+   "ch": "牲",
+   "py": "shēng",
+   "word": 4,
+   "mark": "，",
+   "tone": 1,
+   "solo": "shēng",
+   "audio": "u72721",
+   "spoken": 1
+  },
+  {
+   "ch": "排",
+   "py": "pái",
+   "word": 5,
+   "mark": "",
+   "tone": 2,
+   "solo": "pái",
+   "audio": "u63922",
+   "spoken": 2
+  },
+  {
+   "ch": "除",
+   "py": "chú",
+   "word": 5,
+   "mark": "",
+   "tone": 2,
+   "solo": "chú",
+   "audio": "u96642",
+   "spoken": 2
+  },
+  {
+   "ch": "万",
+   "py": "wàn",
+   "word": 6,
+   "mark": "",
+   "tone": 4,
+   "solo": "wàn",
+   "audio": "u4e074",
+   "spoken": 4
+  },
+  {
+   "ch": "难",
+   "py": "nán",
+   "word": 7,
+   "mark": "，",
+   "tone": 2,
+   "solo": "nán",
+   "audio": "u96be2",
+   "spoken": 2
+  },
+  {
+   "ch": "去",
+   "py": "qù",
+   "word": 8,
+   "mark": "",
+   "tone": 4,
+   "solo": "qù",
+   "audio": "u53bb4",
+   "spoken": 4
+  },
+  {
+   "ch": "争",
+   "py": "zhēng",
+   "word": 9,
+   "mark": "",
+   "tone": 1,
+   "solo": "zhēng",
+   "audio": "u4e891",
+   "spoken": 1
+  },
+  {
+   "ch": "取",
+   "py": "qǔ",
+   "word": 9,
+   "mark": "",
+   "tone": 3,
+   "solo": "qǔ",
+   "audio": "u53d63",
+   "spoken": 3
+  },
+  {
+   "ch": "胜",
+   "py": "shèng",
+   "word": 10,
+   "mark": "",
+   "tone": 4,
+   "solo": "shèng",
+   "audio": "u80dc4",
+   "spoken": 4
+  },
+  {
+   "ch": "利",
+   "py": "lì",
+   "word": 10,
+   "mark": "。",
+   "tone": 4,
+   "solo": "lì",
+   "audio": "u52294",
+   "spoken": 4
+  }
+ ],
+ "q09": [
+  {
+   "ch": "好",
+   "py": "hǎo",
+   "word": 0,
+   "mark": "",
+   "tone": 3,
+   "solo": "hǎo",
+   "audio": "u597d3",
+   "spoken": 2
+  },
+  {
+   "ch": "好",
+   "py": "hǎo",
+   "word": 0,
+   "mark": "",
+   "tone": 3,
+   "solo": "hǎo",
+   "audio": "u597d3",
+   "spoken": 3
+  },
+  {
+   "ch": "学",
+   "py": "xué",
+   "word": 1,
+   "mark": "",
+   "tone": 2,
+   "solo": "xué",
+   "audio": "u5b662",
+   "spoken": 2
+  },
+  {
+   "ch": "习",
+   "py": "xí",
+   "word": 1,
+   "mark": "，",
+   "tone": 2,
+   "solo": "xí",
+   "audio": "u4e602",
+   "spoken": 2
+  },
+  {
+   "ch": "天",
+   "py": "tiān",
+   "word": 2,
+   "mark": "",
+   "tone": 1,
+   "solo": "tiān",
+   "audio": "u59291",
+   "spoken": 1
+  },
+  {
+   "ch": "天",
+   "py": "tiān",
+   "word": 2,
+   "mark": "",
+   "tone": 1,
+   "solo": "tiān",
+   "audio": "u59291",
+   "spoken": 1
+  },
+  {
+   "ch": "向",
+   "py": "xiàng",
+   "word": 3,
+   "mark": "",
+   "tone": 4,
+   "solo": "xiàng",
+   "audio": "u54114",
+   "spoken": 4
+  },
+  {
+   "ch": "上",
+   "py": "shàng",
+   "word": 4,
+   "mark": "。",
+   "tone": 4,
+   "solo": "shàng",
+   "audio": "u4e0a4",
+   "spoken": 4
+  }
+ ],
+ "q10": [
+  {
+   "ch": "百",
+   "py": "bǎi",
+   "word": 0,
+   "mark": "",
+   "tone": 3,
+   "solo": "bǎi",
+   "audio": "u767e3",
+   "spoken": 3
+  },
+  {
+   "ch": "花",
+   "py": "huā",
+   "word": 1,
+   "mark": "",
+   "tone": 1,
+   "solo": "huā",
+   "audio": "u82b11",
+   "spoken": 1
+  },
+  {
+   "ch": "齐",
+   "py": "qí",
+   "word": 2,
+   "mark": "",
+   "tone": 2,
+   "solo": "qí",
+   "audio": "u9f502",
+   "spoken": 2
+  },
+  {
+   "ch": "放",
+   "py": "fàng",
+   "word": 3,
+   "mark": "，",
+   "tone": 4,
+   "solo": "fàng",
+   "audio": "u653e4",
+   "spoken": 4
+  },
+  {
+   "ch": "百",
+   "py": "bǎi",
+   "word": 4,
+   "mark": "",
+   "tone": 3,
+   "solo": "bǎi",
+   "audio": "u767e3",
+   "spoken": 3
+  },
+  {
+   "ch": "家",
+   "py": "jiā",
+   "word": 5,
+   "mark": "",
+   "tone": 1,
+   "solo": "jiā",
+   "audio": "u5bb61",
+   "spoken": 1
+  },
+  {
+   "ch": "争",
+   "py": "zhēng",
+   "word": 6,
+   "mark": "",
+   "tone": 1,
+   "solo": "zhēng",
+   "audio": "u4e891",
+   "spoken": 1
+  },
+  {
+   "ch": "鸣",
+   "py": "míng",
+   "word": 7,
+   "mark": "。",
+   "tone": 2,
+   "solo": "míng",
+   "audio": "u9e232",
+   "spoken": 2
+  }
+ ],
+ "q11": [
+  {
+   "ch": "自",
+   "py": "zì",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "zì",
+   "audio": "u81ea4",
+   "spoken": 4
+  },
+  {
+   "ch": "己",
+   "py": "jǐ",
+   "word": 0,
+   "mark": "",
+   "tone": 3,
+   "solo": "jǐ",
+   "audio": "u5df13",
+   "spoken": 3
+  },
+  {
+   "ch": "动",
+   "py": "dòng",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "dòng",
+   "audio": "u52a84",
+   "spoken": 4
+  },
+  {
+   "ch": "手",
+   "py": "shǒu",
+   "word": 1,
+   "mark": "，",
+   "tone": 3,
+   "solo": "shǒu",
+   "audio": "u624b3",
+   "spoken": 3
+  },
+  {
+   "ch": "丰",
+   "py": "fēng",
+   "word": 2,
+   "mark": "",
+   "tone": 1,
+   "solo": "fēng",
+   "audio": "u4e301",
+   "spoken": 1
+  },
+  {
+   "ch": "衣",
+   "py": "yī",
+   "word": 3,
+   "mark": "",
+   "tone": 1,
+   "solo": "yī",
+   "audio": "u88631",
+   "spoken": 1
+  },
+  {
+   "ch": "足",
+   "py": "zú",
+   "word": 4,
+   "mark": "",
+   "tone": 2,
+   "solo": "zú",
+   "audio": "u8db32",
+   "spoken": 2
+  },
+  {
+   "ch": "食",
+   "py": "shí",
+   "word": 5,
+   "mark": "。",
+   "tone": 2,
+   "solo": "shí",
+   "audio": "u98df2",
+   "spoken": 2
+  }
+ ],
+ "q12": [
+  {
+   "ch": "不",
+   "py": "bù",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "bù",
+   "audio": "u4e0d4",
+   "spoken": 2
+  },
+  {
+   "ch": "到",
+   "py": "dào",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "dào",
+   "audio": "u52304",
+   "spoken": 4
+  },
+  {
+   "ch": "长",
+   "py": "Cháng",
+   "word": 2,
+   "mark": "",
+   "tone": 2,
+   "solo": "cháng",
+   "audio": "u957f2",
+   "spoken": 2
+  },
+  {
+   "ch": "城",
+   "py": "chéng",
+   "word": 2,
+   "mark": "",
+   "tone": 2,
+   "solo": "chéng",
+   "audio": "u57ce2",
+   "spoken": 2
+  },
+  {
+   "ch": "非",
+   "py": "fēi",
+   "word": 3,
+   "mark": "",
+   "tone": 1,
+   "solo": "fēi",
+   "audio": "u975e1",
+   "spoken": 1
+  },
+  {
+   "ch": "好",
+   "py": "hǎo",
+   "word": 4,
+   "mark": "",
+   "tone": 3,
+   "solo": "hǎo",
+   "audio": "u597d3",
+   "spoken": 3
+  },
+  {
+   "ch": "汉",
+   "py": "hàn",
+   "word": 4,
+   "mark": "。",
+   "tone": 4,
+   "solo": "hàn",
+   "audio": "u6c494",
+   "spoken": 4
+  }
+ ],
+ "q13": [
+  {
+   "ch": "世",
+   "py": "shì",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u4e164",
+   "spoken": 4
+  },
+  {
+   "ch": "上",
+   "py": "shàng",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "shàng",
+   "audio": "u4e0a4",
+   "spoken": 4
+  },
+  {
+   "ch": "无",
+   "py": "wú",
+   "word": 1,
+   "mark": "",
+   "tone": 2,
+   "solo": "wú",
+   "audio": "u65e02",
+   "spoken": 2
+  },
+  {
+   "ch": "难",
+   "py": "nán",
+   "word": 2,
+   "mark": "",
+   "tone": 2,
+   "solo": "nán",
+   "audio": "u96be2",
+   "spoken": 2
+  },
+  {
+   "ch": "事",
+   "py": "shì",
+   "word": 3,
+   "mark": "，",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u4e8b4",
+   "spoken": 4
+  },
+  {
+   "ch": "只",
+   "py": "zhǐ",
+   "word": 4,
+   "mark": "",
+   "tone": 3,
+   "solo": "zhǐ",
+   "audio": "u53ea3",
+   "spoken": 3
+  },
+  {
+   "ch": "要",
+   "py": "yào",
+   "word": 4,
+   "mark": "",
+   "tone": 4,
+   "solo": "yào",
+   "audio": "u89814",
+   "spoken": 4
+  },
+  {
+   "ch": "肯",
+   "py": "kěn",
+   "word": 5,
+   "mark": "",
+   "tone": 3,
+   "solo": "kěn",
+   "audio": "u80af3",
+   "spoken": 3
+  },
+  {
+   "ch": "登",
+   "py": "dēng",
+   "word": 6,
+   "mark": "",
+   "tone": 1,
+   "solo": "dēng",
+   "audio": "u767b1",
+   "spoken": 1
+  },
+  {
+   "ch": "攀",
+   "py": "pān",
+   "word": 6,
+   "mark": "。",
+   "tone": 1,
+   "solo": "pān",
+   "audio": "u65001",
+   "spoken": 1
+  }
+ ],
+ "q14": [
+  {
+   "ch": "外",
+   "py": "wài",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "wài",
+   "audio": "u59164",
+   "spoken": 4
+  },
+  {
+   "ch": "因",
+   "py": "yīn",
+   "word": 0,
+   "mark": "",
+   "tone": 1,
+   "solo": "yīn",
+   "audio": "u56e01",
+   "spoken": 1
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "变",
+   "py": "biàn",
+   "word": 2,
+   "mark": "",
+   "tone": 4,
+   "solo": "biàn",
+   "audio": "u53d84",
+   "spoken": 4
+  },
+  {
+   "ch": "化",
+   "py": "huà",
+   "word": 2,
+   "mark": "",
+   "tone": 4,
+   "solo": "huà",
+   "audio": "u53164",
+   "spoken": 4
+  },
+  {
+   "ch": "的",
+   "py": "de",
+   "word": 3,
+   "mark": "",
+   "tone": 0,
+   "solo": "de",
+   "audio": "u76840",
+   "spoken": 0
+  },
+  {
+   "ch": "条",
+   "py": "tiáo",
+   "word": 4,
+   "mark": "",
+   "tone": 2,
+   "solo": "tiáo",
+   "audio": "u67612",
+   "spoken": 2
+  },
+  {
+   "ch": "件",
+   "py": "jiàn",
+   "word": 4,
+   "mark": "，",
+   "tone": 4,
+   "solo": "jiàn",
+   "audio": "u4ef64",
+   "spoken": 4
+  },
+  {
+   "ch": "内",
+   "py": "nèi",
+   "word": 5,
+   "mark": "",
+   "tone": 4,
+   "solo": "nèi",
+   "audio": "u51854",
+   "spoken": 4
+  },
+  {
+   "ch": "因",
+   "py": "yīn",
+   "word": 5,
+   "mark": "",
+   "tone": 1,
+   "solo": "yīn",
+   "audio": "u56e01",
+   "spoken": 1
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 6,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "变",
+   "py": "biàn",
+   "word": 7,
+   "mark": "",
+   "tone": 4,
+   "solo": "biàn",
+   "audio": "u53d84",
+   "spoken": 4
+  },
+  {
+   "ch": "化",
+   "py": "huà",
+   "word": 7,
+   "mark": "",
+   "tone": 4,
+   "solo": "huà",
+   "audio": "u53164",
+   "spoken": 4
+  },
+  {
+   "ch": "的",
+   "py": "de",
+   "word": 8,
+   "mark": "",
+   "tone": 0,
+   "solo": "de",
+   "audio": "u76840",
+   "spoken": 0
+  },
+  {
+   "ch": "根",
+   "py": "gēn",
+   "word": 9,
+   "mark": "",
+   "tone": 1,
+   "solo": "gēn",
+   "audio": "u68391",
+   "spoken": 1
+  },
+  {
+   "ch": "据",
+   "py": "jù",
+   "word": 9,
+   "mark": "。",
+   "tone": 4,
+   "solo": "jù",
+   "audio": "u636e4",
+   "spoken": 4
+  }
+ ],
+ "q15": [
+  {
+   "ch": "你",
+   "py": "nǐ",
+   "word": 0,
+   "mark": "",
+   "tone": 3,
+   "solo": "nǐ",
+   "audio": "u4f603",
+   "spoken": 3
+  },
+  {
+   "ch": "要",
+   "py": "yào",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "yào",
+   "audio": "u89814",
+   "spoken": 4
+  },
+  {
+   "ch": "知",
+   "py": "zhī",
+   "word": 2,
+   "mark": "",
+   "tone": 1,
+   "solo": "zhī",
+   "audio": "u77e51",
+   "spoken": 1
+  },
+  {
+   "ch": "道",
+   "py": "dào",
+   "word": 2,
+   "mark": "",
+   "tone": 4,
+   "solo": "dào",
+   "audio": "u90534",
+   "spoken": 4
+  },
+  {
+   "ch": "梨",
+   "py": "lí",
+   "word": 3,
+   "mark": "",
+   "tone": 2,
+   "solo": "lí",
+   "audio": "u68a82",
+   "spoken": 2
+  },
+  {
+   "ch": "子",
+   "py": "zi",
+   "word": 3,
+   "mark": "",
+   "tone": 0,
+   "solo": "zǐ",
+   "audio": "u5b503",
+   "spoken": 0
+  },
+  {
+   "ch": "的",
+   "py": "de",
+   "word": 4,
+   "mark": "",
+   "tone": 0,
+   "solo": "de",
+   "audio": "u76840",
+   "spoken": 0
+  },
+  {
+   "ch": "滋",
+   "py": "zī",
+   "word": 5,
+   "mark": "",
+   "tone": 1,
+   "solo": "zī",
+   "audio": "u6ecb1",
+   "spoken": 1
+  },
+  {
+   "ch": "味",
+   "py": "wèi",
+   "word": 5,
+   "mark": "，",
+   "tone": 4,
+   "solo": "wèi",
+   "audio": "u54734",
+   "spoken": 4
+  },
+  {
+   "ch": "你",
+   "py": "nǐ",
+   "word": 6,
+   "mark": "",
+   "tone": 3,
+   "solo": "nǐ",
+   "audio": "u4f603",
+   "spoken": 3
+  },
+  {
+   "ch": "就",
+   "py": "jiù",
+   "word": 7,
+   "mark": "",
+   "tone": 4,
+   "solo": "jiù",
+   "audio": "u5c314",
+   "spoken": 4
+  },
+  {
+   "ch": "得",
+   "py": "děi",
+   "word": 8,
+   "mark": "",
+   "tone": 3,
+   "solo": "děi",
+   "audio": "u5f973",
+   "spoken": 3
+  },
+  {
+   "ch": "变",
+   "py": "biàn",
+   "word": 9,
+   "mark": "",
+   "tone": 4,
+   "solo": "biàn",
+   "audio": "u53d84",
+   "spoken": 4
+  },
+  {
+   "ch": "革",
+   "py": "gé",
+   "word": 9,
+   "mark": "",
+   "tone": 2,
+   "solo": "gé",
+   "audio": "u97692",
+   "spoken": 2
+  },
+  {
+   "ch": "梨",
+   "py": "lí",
+   "word": 10,
+   "mark": "",
+   "tone": 2,
+   "solo": "lí",
+   "audio": "u68a82",
+   "spoken": 2
+  },
+  {
+   "ch": "子",
+   "py": "zi",
+   "word": 10,
+   "mark": "，",
+   "tone": 0,
+   "solo": "zǐ",
+   "audio": "u5b503",
+   "spoken": 0
+  },
+  {
+   "ch": "亲",
+   "py": "qīn",
+   "word": 11,
+   "mark": "",
+   "tone": 1,
+   "solo": "qīn",
+   "audio": "u4eb21",
+   "spoken": 1
+  },
+  {
+   "ch": "口",
+   "py": "kǒu",
+   "word": 11,
+   "mark": "",
+   "tone": 3,
+   "solo": "kǒu",
+   "audio": "u53e33",
+   "spoken": 3
+  },
+  {
+   "ch": "吃",
+   "py": "chī",
+   "word": 12,
+   "mark": "",
+   "tone": 1,
+   "solo": "chī",
+   "audio": "u54031",
+   "spoken": 1
+  },
+  {
+   "ch": "一",
+   "py": "yī",
+   "word": 13,
+   "mark": "",
+   "tone": 1,
+   "solo": "yī",
+   "audio": "u4e001",
+   "spoken": 0
+  },
+  {
+   "ch": "吃",
+   "py": "chī",
+   "word": 14,
+   "mark": "。",
+   "tone": 1,
+   "solo": "chī",
+   "audio": "u54031",
+   "spoken": 1
+  }
+ ],
+ "q16": [
+  {
+   "ch": "读",
+   "py": "dú",
+   "word": 0,
+   "mark": "",
+   "tone": 2,
+   "solo": "dú",
+   "audio": "u8bfb2",
+   "spoken": 2
+  },
+  {
+   "ch": "书",
+   "py": "shū",
+   "word": 0,
+   "mark": "",
+   "tone": 1,
+   "solo": "shū",
+   "audio": "u4e661",
+   "spoken": 1
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "学",
+   "py": "xué",
+   "word": 2,
+   "mark": "",
+   "tone": 2,
+   "solo": "xué",
+   "audio": "u5b662",
+   "spoken": 2
+  },
+  {
+   "ch": "习",
+   "py": "xí",
+   "word": 2,
+   "mark": "，",
+   "tone": 2,
+   "solo": "xí",
+   "audio": "u4e602",
+   "spoken": 2
+  },
+  {
+   "ch": "使",
+   "py": "shǐ",
+   "word": 3,
+   "mark": "",
+   "tone": 3,
+   "solo": "shǐ",
+   "audio": "u4f7f3",
+   "spoken": 3
+  },
+  {
+   "ch": "用",
+   "py": "yòng",
+   "word": 3,
+   "mark": "",
+   "tone": 4,
+   "solo": "yòng",
+   "audio": "u75284",
+   "spoken": 4
+  },
+  {
+   "ch": "也",
+   "py": "yě",
+   "word": 4,
+   "mark": "",
+   "tone": 3,
+   "solo": "yě",
+   "audio": "u4e5f3",
+   "spoken": 3
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 5,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "学",
+   "py": "xué",
+   "word": 6,
+   "mark": "",
+   "tone": 2,
+   "solo": "xué",
+   "audio": "u5b662",
+   "spoken": 2
+  },
+  {
+   "ch": "习",
+   "py": "xí",
+   "word": 6,
+   "mark": "，",
+   "tone": 2,
+   "solo": "xí",
+   "audio": "u4e602",
+   "spoken": 2
+  },
+  {
+   "ch": "而",
+   "py": "ér",
+   "word": 7,
+   "mark": "",
+   "tone": 2,
+   "solo": "ér",
+   "audio": "u800c2",
+   "spoken": 2
+  },
+  {
+   "ch": "且",
+   "py": "qiě",
+   "word": 7,
+   "mark": "",
+   "tone": 3,
+   "solo": "qiě",
+   "audio": "u4e143",
+   "spoken": 3
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 8,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "更",
+   "py": "gèng",
+   "word": 9,
+   "mark": "",
+   "tone": 4,
+   "solo": "gèng",
+   "audio": "u66f44",
+   "spoken": 4
+  },
+  {
+   "ch": "重",
+   "py": "zhòng",
+   "word": 10,
+   "mark": "",
+   "tone": 4,
+   "solo": "zhòng",
+   "audio": "u91cd4",
+   "spoken": 4
+  },
+  {
+   "ch": "要",
+   "py": "yào",
+   "word": 10,
+   "mark": "",
+   "tone": 4,
+   "solo": "yào",
+   "audio": "u89814",
+   "spoken": 4
+  },
+  {
+   "ch": "的",
+   "py": "de",
+   "word": 11,
+   "mark": "",
+   "tone": 0,
+   "solo": "de",
+   "audio": "u76840",
+   "spoken": 0
+  },
+  {
+   "ch": "学",
+   "py": "xué",
+   "word": 12,
+   "mark": "",
+   "tone": 2,
+   "solo": "xué",
+   "audio": "u5b662",
+   "spoken": 2
+  },
+  {
+   "ch": "习",
+   "py": "xí",
+   "word": 12,
+   "mark": "。",
+   "tone": 2,
+   "solo": "xí",
+   "audio": "u4e602",
+   "spoken": 2
+  }
+ ],
+ "q17": [
+  {
+   "ch": "战",
+   "py": "zhàn",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "zhàn",
+   "audio": "u62184",
+   "spoken": 4
+  },
+  {
+   "ch": "略",
+   "py": "lüè",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "lüè",
+   "audio": "u75654",
+   "spoken": 4
+  },
+  {
+   "ch": "上",
+   "py": "shàng",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "shàng",
+   "audio": "u4e0a4",
+   "spoken": 4
+  },
+  {
+   "ch": "藐",
+   "py": "miǎo",
+   "word": 2,
+   "mark": "",
+   "tone": 3,
+   "solo": "miǎo",
+   "audio": "u85d03",
+   "spoken": 3
+  },
+  {
+   "ch": "视",
+   "py": "shì",
+   "word": 2,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u89c64",
+   "spoken": 4
+  },
+  {
+   "ch": "敌",
+   "py": "dí",
+   "word": 3,
+   "mark": "",
+   "tone": 2,
+   "solo": "dí",
+   "audio": "u654c2",
+   "spoken": 2
+  },
+  {
+   "ch": "人",
+   "py": "rén",
+   "word": 3,
+   "mark": "，",
+   "tone": 2,
+   "solo": "rén",
+   "audio": "u4eba2",
+   "spoken": 2
+  },
+  {
+   "ch": "战",
+   "py": "zhàn",
+   "word": 4,
+   "mark": "",
+   "tone": 4,
+   "solo": "zhàn",
+   "audio": "u62184",
+   "spoken": 4
+  },
+  {
+   "ch": "术",
+   "py": "shù",
+   "word": 4,
+   "mark": "",
+   "tone": 4,
+   "solo": "shù",
+   "audio": "u672f4",
+   "spoken": 4
+  },
+  {
+   "ch": "上",
+   "py": "shàng",
+   "word": 5,
+   "mark": "",
+   "tone": 4,
+   "solo": "shàng",
+   "audio": "u4e0a4",
+   "spoken": 4
+  },
+  {
+   "ch": "重",
+   "py": "zhòng",
+   "word": 6,
+   "mark": "",
+   "tone": 4,
+   "solo": "zhòng",
+   "audio": "u91cd4",
+   "spoken": 4
+  },
+  {
+   "ch": "视",
+   "py": "shì",
+   "word": 6,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u89c64",
+   "spoken": 4
+  },
+  {
+   "ch": "敌",
+   "py": "dí",
+   "word": 7,
+   "mark": "",
+   "tone": 2,
+   "solo": "dí",
+   "audio": "u654c2",
+   "spoken": 2
+  },
+  {
+   "ch": "人",
+   "py": "rén",
+   "word": 7,
+   "mark": "。",
+   "tone": 2,
+   "solo": "rén",
+   "audio": "u4eba2",
+   "spoken": 2
+  }
+ ],
+ "q18": [
+  {
+   "ch": "敌",
+   "py": "dí",
+   "word": 0,
+   "mark": "",
+   "tone": 2,
+   "solo": "dí",
+   "audio": "u654c2",
+   "spoken": 2
+  },
+  {
+   "ch": "进",
+   "py": "jìn",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "jìn",
+   "audio": "u8fdb4",
+   "spoken": 4
+  },
+  {
+   "ch": "我",
+   "py": "wǒ",
+   "word": 2,
+   "mark": "",
+   "tone": 3,
+   "solo": "wǒ",
+   "audio": "u62113",
+   "spoken": 3
+  },
+  {
+   "ch": "退",
+   "py": "tuì",
+   "word": 3,
+   "mark": "，",
+   "tone": 4,
+   "solo": "tuì",
+   "audio": "u90004",
+   "spoken": 4
+  },
+  {
+   "ch": "敌",
+   "py": "dí",
+   "word": 4,
+   "mark": "",
+   "tone": 2,
+   "solo": "dí",
+   "audio": "u654c2",
+   "spoken": 2
+  },
+  {
+   "ch": "驻",
+   "py": "zhù",
+   "word": 5,
+   "mark": "",
+   "tone": 4,
+   "solo": "zhù",
+   "audio": "u9a7b4",
+   "spoken": 4
+  },
+  {
+   "ch": "我",
+   "py": "wǒ",
+   "word": 6,
+   "mark": "",
+   "tone": 3,
+   "solo": "wǒ",
+   "audio": "u62113",
+   "spoken": 2
+  },
+  {
+   "ch": "扰",
+   "py": "rǎo",
+   "word": 7,
+   "mark": "，",
+   "tone": 3,
+   "solo": "rǎo",
+   "audio": "u62703",
+   "spoken": 3
+  },
+  {
+   "ch": "敌",
+   "py": "dí",
+   "word": 8,
+   "mark": "",
+   "tone": 2,
+   "solo": "dí",
+   "audio": "u654c2",
+   "spoken": 2
+  },
+  {
+   "ch": "疲",
+   "py": "pí",
+   "word": 9,
+   "mark": "",
+   "tone": 2,
+   "solo": "pí",
+   "audio": "u75b22",
+   "spoken": 2
+  },
+  {
+   "ch": "我",
+   "py": "wǒ",
+   "word": 10,
+   "mark": "",
+   "tone": 3,
+   "solo": "wǒ",
+   "audio": "u62113",
+   "spoken": 2
+  },
+  {
+   "ch": "打",
+   "py": "dǎ",
+   "word": 11,
+   "mark": "，",
+   "tone": 3,
+   "solo": "dǎ",
+   "audio": "u62533",
+   "spoken": 3
+  },
+  {
+   "ch": "敌",
+   "py": "dí",
+   "word": 12,
+   "mark": "",
+   "tone": 2,
+   "solo": "dí",
+   "audio": "u654c2",
+   "spoken": 2
+  },
+  {
+   "ch": "退",
+   "py": "tuì",
+   "word": 13,
+   "mark": "",
+   "tone": 4,
+   "solo": "tuì",
+   "audio": "u90004",
+   "spoken": 4
+  },
+  {
+   "ch": "我",
+   "py": "wǒ",
+   "word": 14,
+   "mark": "",
+   "tone": 3,
+   "solo": "wǒ",
+   "audio": "u62113",
+   "spoken": 3
+  },
+  {
+   "ch": "追",
+   "py": "zhuī",
+   "word": 15,
+   "mark": "。",
+   "tone": 1,
+   "solo": "zhuī",
+   "audio": "u8ffd1",
+   "spoken": 1
+  }
+ ],
+ "q19": [
+  {
+   "ch": "团",
+   "py": "tuán",
+   "word": 0,
+   "mark": "",
+   "tone": 2,
+   "solo": "tuán",
+   "audio": "u56e22",
+   "spoken": 2
+  },
+  {
+   "ch": "结",
+   "py": "jié",
+   "word": 0,
+   "mark": "、",
+   "tone": 2,
+   "solo": "jié",
+   "audio": "u7ed32",
+   "spoken": 2
+  },
+  {
+   "ch": "紧",
+   "py": "jǐn",
+   "word": 1,
+   "mark": "",
+   "tone": 3,
+   "solo": "jǐn",
+   "audio": "u7d273",
+   "spoken": 3
+  },
+  {
+   "ch": "张",
+   "py": "zhāng",
+   "word": 1,
+   "mark": "、",
+   "tone": 1,
+   "solo": "zhāng",
+   "audio": "u5f201",
+   "spoken": 1
+  },
+  {
+   "ch": "严",
+   "py": "yán",
+   "word": 2,
+   "mark": "",
+   "tone": 2,
+   "solo": "yán",
+   "audio": "u4e252",
+   "spoken": 2
+  },
+  {
+   "ch": "肃",
+   "py": "sù",
+   "word": 2,
+   "mark": "、",
+   "tone": 4,
+   "solo": "sù",
+   "audio": "u80834",
+   "spoken": 4
+  },
+  {
+   "ch": "活",
+   "py": "huó",
+   "word": 3,
+   "mark": "",
+   "tone": 2,
+   "solo": "huó",
+   "audio": "u6d3b2",
+   "spoken": 2
+  },
+  {
+   "ch": "泼",
+   "py": "pō",
+   "word": 3,
+   "mark": "。",
+   "tone": 1,
+   "solo": "pō",
+   "audio": "u6cfc1",
+   "spoken": 1
+  }
+ ],
+ "q20": [
+  {
+   "ch": "一",
+   "py": "yī",
+   "word": 0,
+   "mark": "",
+   "tone": 1,
+   "solo": "yī",
+   "audio": "u4e001",
+   "spoken": 2
+  },
+  {
+   "ch": "个",
+   "py": "gè",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "gè",
+   "audio": "u4e2a4",
+   "spoken": 4
+  },
+  {
+   "ch": "人",
+   "py": "rén",
+   "word": 2,
+   "mark": "",
+   "tone": 2,
+   "solo": "rén",
+   "audio": "u4eba2",
+   "spoken": 2
+  },
+  {
+   "ch": "做",
+   "py": "zuò",
+   "word": 3,
+   "mark": "",
+   "tone": 4,
+   "solo": "zuò",
+   "audio": "u505a4",
+   "spoken": 4
+  },
+  {
+   "ch": "点",
+   "py": "diǎn",
+   "word": 4,
+   "mark": "",
+   "tone": 3,
+   "solo": "diǎn",
+   "audio": "u70b93",
+   "spoken": 2
+  },
+  {
+   "ch": "好",
+   "py": "hǎo",
+   "word": 5,
+   "mark": "",
+   "tone": 3,
+   "solo": "hǎo",
+   "audio": "u597d3",
+   "spoken": 3
+  },
+  {
+   "ch": "事",
+   "py": "shì",
+   "word": 5,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u4e8b4",
+   "spoken": 4
+  },
+  {
+   "ch": "并",
+   "py": "bìng",
+   "word": 6,
+   "mark": "",
+   "tone": 4,
+   "solo": "bìng",
+   "audio": "u5e764",
+   "spoken": 4
+  },
+  {
+   "ch": "不",
+   "py": "bù",
+   "word": 7,
+   "mark": "",
+   "tone": 4,
+   "solo": "bù",
+   "audio": "u4e0d4",
+   "spoken": 4
+  },
+  {
+   "ch": "难",
+   "py": "nán",
+   "word": 8,
+   "mark": "，",
+   "tone": 2,
+   "solo": "nán",
+   "audio": "u96be2",
+   "spoken": 2
+  },
+  {
+   "ch": "难",
+   "py": "nán",
+   "word": 9,
+   "mark": "",
+   "tone": 2,
+   "solo": "nán",
+   "audio": "u96be2",
+   "spoken": 2
+  },
+  {
+   "ch": "的",
+   "py": "de",
+   "word": 10,
+   "mark": "",
+   "tone": 0,
+   "solo": "de",
+   "audio": "u76840",
+   "spoken": 0
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 11,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "一",
+   "py": "yī",
+   "word": 12,
+   "mark": "",
+   "tone": 1,
+   "solo": "yī",
+   "audio": "u4e001",
+   "spoken": 2
+  },
+  {
+   "ch": "辈",
+   "py": "bèi",
+   "word": 12,
+   "mark": "",
+   "tone": 4,
+   "solo": "bèi",
+   "audio": "u8f884",
+   "spoken": 4
+  },
+  {
+   "ch": "子",
+   "py": "zi",
+   "word": 12,
+   "mark": "",
+   "tone": 0,
+   "solo": "zǐ",
+   "audio": "u5b503",
+   "spoken": 0
+  },
+  {
+   "ch": "做",
+   "py": "zuò",
+   "word": 13,
+   "mark": "",
+   "tone": 4,
+   "solo": "zuò",
+   "audio": "u505a4",
+   "spoken": 4
+  },
+  {
+   "ch": "好",
+   "py": "hǎo",
+   "word": 14,
+   "mark": "",
+   "tone": 3,
+   "solo": "hǎo",
+   "audio": "u597d3",
+   "spoken": 3
+  },
+  {
+   "ch": "事",
+   "py": "shì",
+   "word": 14,
+   "mark": "。",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u4e8b4",
+   "spoken": 4
+  }
+ ],
+ "q21": [
+  {
+   "ch": "实",
+   "py": "shí",
+   "word": 0,
+   "mark": "",
+   "tone": 2,
+   "solo": "shí",
+   "audio": "u5b9e2",
+   "spoken": 2
+  },
+  {
+   "ch": "事",
+   "py": "shì",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u4e8b4",
+   "spoken": 4
+  },
+  {
+   "ch": "求",
+   "py": "qiú",
+   "word": 2,
+   "mark": "",
+   "tone": 2,
+   "solo": "qiú",
+   "audio": "u6c422",
+   "spoken": 2
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 3,
+   "mark": "。",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  }
+ ],
+ "q22": [
+  {
+   "ch": "人",
+   "py": "rén",
+   "word": 0,
+   "mark": "",
+   "tone": 2,
+   "solo": "rén",
+   "audio": "u4eba2",
+   "spoken": 2
+  },
+  {
+   "ch": "不",
+   "py": "bù",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "bù",
+   "audio": "u4e0d4",
+   "spoken": 2
+  },
+  {
+   "ch": "犯",
+   "py": "fàn",
+   "word": 2,
+   "mark": "",
+   "tone": 4,
+   "solo": "fàn",
+   "audio": "u72af4",
+   "spoken": 4
+  },
+  {
+   "ch": "我",
+   "py": "wǒ",
+   "word": 3,
+   "mark": "，",
+   "tone": 3,
+   "solo": "wǒ",
+   "audio": "u62113",
+   "spoken": 3
+  },
+  {
+   "ch": "我",
+   "py": "wǒ",
+   "word": 4,
+   "mark": "",
+   "tone": 3,
+   "solo": "wǒ",
+   "audio": "u62113",
+   "spoken": 3
+  },
+  {
+   "ch": "不",
+   "py": "bù",
+   "word": 5,
+   "mark": "",
+   "tone": 4,
+   "solo": "bù",
+   "audio": "u4e0d4",
+   "spoken": 2
+  },
+  {
+   "ch": "犯",
+   "py": "fàn",
+   "word": 6,
+   "mark": "",
+   "tone": 4,
+   "solo": "fàn",
+   "audio": "u72af4",
+   "spoken": 4
+  },
+  {
+   "ch": "人",
+   "py": "rén",
+   "word": 7,
+   "mark": "。",
+   "tone": 2,
+   "solo": "rén",
+   "audio": "u4eba2",
+   "spoken": 2
+  }
+ ],
+ "q23": [
+  {
+   "ch": "知",
+   "py": "zhī",
+   "word": 0,
+   "mark": "",
+   "tone": 1,
+   "solo": "zhī",
+   "audio": "u77e51",
+   "spoken": 1
+  },
+  {
+   "ch": "识",
+   "py": "shi",
+   "word": 0,
+   "mark": "",
+   "tone": 0,
+   "solo": "shí",
+   "audio": "u8bc62",
+   "spoken": 0
+  },
+  {
+   "ch": "的",
+   "py": "de",
+   "word": 1,
+   "mark": "",
+   "tone": 0,
+   "solo": "de",
+   "audio": "u76840",
+   "spoken": 0
+  },
+  {
+   "ch": "问",
+   "py": "wèn",
+   "word": 2,
+   "mark": "",
+   "tone": 4,
+   "solo": "wèn",
+   "audio": "u95ee4",
+   "spoken": 4
+  },
+  {
+   "ch": "题",
+   "py": "tí",
+   "word": 2,
+   "mark": "",
+   "tone": 2,
+   "solo": "tí",
+   "audio": "u98982",
+   "spoken": 2
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 3,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "一",
+   "py": "yī",
+   "word": 4,
+   "mark": "",
+   "tone": 1,
+   "solo": "yī",
+   "audio": "u4e001",
+   "spoken": 2
+  },
+  {
+   "ch": "个",
+   "py": "gè",
+   "word": 5,
+   "mark": "",
+   "tone": 4,
+   "solo": "gè",
+   "audio": "u4e2a4",
+   "spoken": 4
+  },
+  {
+   "ch": "科",
+   "py": "kē",
+   "word": 6,
+   "mark": "",
+   "tone": 1,
+   "solo": "kē",
+   "audio": "u79d11",
+   "spoken": 1
+  },
+  {
+   "ch": "学",
+   "py": "xué",
+   "word": 6,
+   "mark": "",
+   "tone": 2,
+   "solo": "xué",
+   "audio": "u5b662",
+   "spoken": 2
+  },
+  {
+   "ch": "问",
+   "py": "wèn",
+   "word": 7,
+   "mark": "",
+   "tone": 4,
+   "solo": "wèn",
+   "audio": "u95ee4",
+   "spoken": 4
+  },
+  {
+   "ch": "题",
+   "py": "tí",
+   "word": 7,
+   "mark": "，",
+   "tone": 2,
+   "solo": "tí",
+   "audio": "u98982",
+   "spoken": 2
+  },
+  {
+   "ch": "来",
+   "py": "lái",
+   "word": 8,
+   "mark": "",
+   "tone": 2,
+   "solo": "lái",
+   "audio": "u67652",
+   "spoken": 2
+  },
+  {
+   "ch": "不",
+   "py": "bu",
+   "word": 9,
+   "mark": "",
+   "tone": 0,
+   "solo": "bù",
+   "audio": "u4e0d4",
+   "spoken": 0
+  },
+  {
+   "ch": "得",
+   "py": "dé",
+   "word": 10,
+   "mark": "",
+   "tone": 2,
+   "solo": "dé",
+   "audio": "u5f972",
+   "spoken": 2
+  },
+  {
+   "ch": "半",
+   "py": "bàn",
+   "word": 11,
+   "mark": "",
+   "tone": 4,
+   "solo": "bàn",
+   "audio": "u534a4",
+   "spoken": 4
+  },
+  {
+   "ch": "点",
+   "py": "diǎn",
+   "word": 12,
+   "mark": "",
+   "tone": 3,
+   "solo": "diǎn",
+   "audio": "u70b93",
+   "spoken": 3
+  },
+  {
+   "ch": "的",
+   "py": "de",
+   "word": 13,
+   "mark": "",
+   "tone": 0,
+   "solo": "de",
+   "audio": "u76840",
+   "spoken": 0
+  },
+  {
+   "ch": "虚",
+   "py": "xū",
+   "word": 14,
+   "mark": "",
+   "tone": 1,
+   "solo": "xū",
+   "audio": "u865a1",
+   "spoken": 1
+  },
+  {
+   "ch": "伪",
+   "py": "wěi",
+   "word": 14,
+   "mark": "",
+   "tone": 3,
+   "solo": "wěi",
+   "audio": "u4f2a3",
+   "spoken": 3
+  },
+  {
+   "ch": "和",
+   "py": "hé",
+   "word": 15,
+   "mark": "",
+   "tone": 2,
+   "solo": "hé",
+   "audio": "u548c2",
+   "spoken": 2
+  },
+  {
+   "ch": "骄",
+   "py": "jiāo",
+   "word": 16,
+   "mark": "",
+   "tone": 1,
+   "solo": "jiāo",
+   "audio": "u9a841",
+   "spoken": 1
+  },
+  {
+   "ch": "傲",
+   "py": "ào",
+   "word": 16,
+   "mark": "。",
+   "tone": 4,
+   "solo": "ào",
+   "audio": "u50b24",
+   "spoken": 4
+  }
+ ],
+ "q24": [
+  {
+   "ch": "世",
+   "py": "shì",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u4e164",
+   "spoken": 4
+  },
+  {
+   "ch": "界",
+   "py": "jiè",
+   "word": 0,
+   "mark": "",
+   "tone": 4,
+   "solo": "jiè",
+   "audio": "u754c4",
+   "spoken": 4
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "你",
+   "py": "nǐ",
+   "word": 2,
+   "mark": "",
+   "tone": 3,
+   "solo": "nǐ",
+   "audio": "u4f603",
+   "spoken": 3
+  },
+  {
+   "ch": "们",
+   "py": "men",
+   "word": 2,
+   "mark": "",
+   "tone": 0,
+   "solo": "men",
+   "audio": "u4eec0",
+   "spoken": 0
+  },
+  {
+   "ch": "的",
+   "py": "de",
+   "word": 3,
+   "mark": "，",
+   "tone": 0,
+   "solo": "de",
+   "audio": "u76840",
+   "spoken": 0
+  },
+  {
+   "ch": "也",
+   "py": "yě",
+   "word": 4,
+   "mark": "",
+   "tone": 3,
+   "solo": "yě",
+   "audio": "u4e5f3",
+   "spoken": 3
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 5,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "我",
+   "py": "wǒ",
+   "word": 6,
+   "mark": "",
+   "tone": 3,
+   "solo": "wǒ",
+   "audio": "u62113",
+   "spoken": 3
+  },
+  {
+   "ch": "们",
+   "py": "men",
+   "word": 6,
+   "mark": "",
+   "tone": 0,
+   "solo": "men",
+   "audio": "u4eec0",
+   "spoken": 0
+  },
+  {
+   "ch": "的",
+   "py": "de",
+   "word": 7,
+   "mark": "，",
+   "tone": 0,
+   "solo": "de",
+   "audio": "u76840",
+   "spoken": 0
+  },
+  {
+   "ch": "但",
+   "py": "dàn",
+   "word": 8,
+   "mark": "",
+   "tone": 4,
+   "solo": "dàn",
+   "audio": "u4f464",
+   "spoken": 4
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 8,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "归",
+   "py": "guī",
+   "word": 9,
+   "mark": "",
+   "tone": 1,
+   "solo": "guī",
+   "audio": "u5f521",
+   "spoken": 1
+  },
+  {
+   "ch": "根",
+   "py": "gēn",
+   "word": 9,
+   "mark": "",
+   "tone": 1,
+   "solo": "gēn",
+   "audio": "u68391",
+   "spoken": 1
+  },
+  {
+   "ch": "结",
+   "py": "jié",
+   "word": 10,
+   "mark": "",
+   "tone": 2,
+   "solo": "jié",
+   "audio": "u7ed32",
+   "spoken": 2
+  },
+  {
+   "ch": "底",
+   "py": "dǐ",
+   "word": 10,
+   "mark": "",
+   "tone": 3,
+   "solo": "dǐ",
+   "audio": "u5e953",
+   "spoken": 3
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 11,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "你",
+   "py": "nǐ",
+   "word": 12,
+   "mark": "",
+   "tone": 3,
+   "solo": "nǐ",
+   "audio": "u4f603",
+   "spoken": 3
+  },
+  {
+   "ch": "们",
+   "py": "men",
+   "word": 12,
+   "mark": "",
+   "tone": 0,
+   "solo": "men",
+   "audio": "u4eec0",
+   "spoken": 0
+  },
+  {
+   "ch": "的",
+   "py": "de",
+   "word": 13,
+   "mark": "。",
+   "tone": 0,
+   "solo": "de",
+   "audio": "u76840",
+   "spoken": 0
+  }
+ ],
+ "q25": [
+  {
+   "ch": "人",
+   "py": "rén",
+   "word": 0,
+   "mark": "",
+   "tone": 2,
+   "solo": "rén",
+   "audio": "u4eba2",
+   "spoken": 2
+  },
+  {
+   "ch": "间",
+   "py": "jiān",
+   "word": 0,
+   "mark": "",
+   "tone": 1,
+   "solo": "jiān",
+   "audio": "u95f41",
+   "spoken": 1
+  },
+  {
+   "ch": "正",
+   "py": "zhèng",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "zhèng",
+   "audio": "u6b634",
+   "spoken": 4
+  },
+  {
+   "ch": "道",
+   "py": "dào",
+   "word": 1,
+   "mark": "",
+   "tone": 4,
+   "solo": "dào",
+   "audio": "u90534",
+   "spoken": 4
+  },
+  {
+   "ch": "是",
+   "py": "shì",
+   "word": 2,
+   "mark": "",
+   "tone": 4,
+   "solo": "shì",
+   "audio": "u662f4",
+   "spoken": 4
+  },
+  {
+   "ch": "沧",
+   "py": "cāng",
+   "word": 3,
+   "mark": "",
+   "tone": 1,
+   "solo": "cāng",
+   "audio": "u6ca71",
+   "spoken": 1
+  },
+  {
+   "ch": "桑",
+   "py": "sāng",
+   "word": 3,
+   "mark": "。",
+   "tone": 1,
+   "solo": "sāng",
+   "audio": "u68511",
+   "spoken": 1
+  }
+ ]
+}

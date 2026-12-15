@@ -1,0 +1,7 @@
+# The Arphic licence requires a verbatim copy, including its line endings and spaces.
+desktop/src/lesson/licenses/Arphic.txt -text whitespace=-blank-at-eol
+# Generated cross-platform copies are compared byte for byte in the build.
+*.js text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.svg text eol=lf

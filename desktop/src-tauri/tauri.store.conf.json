@@ -1,0 +1,28 @@
+{
+  "build": {
+    "features": ["store"],
+    "frontendDist": "../../.cache/store/web"
+  },
+  "bundle": {
+    "category": "Education",
+    "shortDescription": "Daily Mandarin lessons with Bao",
+    "linux": {
+      "deb": {
+        "section": "education",
+        "files": {
+          "/usr/share/metainfo/io.github.kokekochan.Dazibao.metainfo.xml": "../../store/linux/io.github.kokekochan.Dazibao.metainfo.xml"
+        }
+      },
+      "rpm": {
+        "files": {
+          "/usr/share/metainfo/io.github.kokekochan.Dazibao.metainfo.xml": "../../store/linux/io.github.kokekochan.Dazibao.metainfo.xml"
+        }
+      }
+    },
+    "resources": {
+      "../../.cache/internal/book/book.json": null,
+      "../../.cache/internal/audio/": null,
+      "../../.cache/store/audio/": "audio/"
+    }
+  }
+}

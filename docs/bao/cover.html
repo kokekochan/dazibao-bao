@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Dazibao · Mandarin with Bao</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#201b19;background:#f2e8d5 url(../../desktop/src/lesson/paper.svg);font-family:Arial,sans-serif}
+main{width:1280px;height:492px;padding:31px 48px;display:grid;grid-template-rows:55px 1fr 50px}
+header,footer{display:flex;align-items:center;font-size:19px;letter-spacing:3px;font-weight:800;justify-content:space-between}
+header{border-bottom:4px solid;padding-bottom:15px}
+footer{border-top:5px solid;padding-top:12px;z-index:5}
+footer span{font-size:21px;letter-spacing:1px;color:#243854}
+footer b{font:900 30px Georgia,serif;color:#b51b22;margin-right:8px}
+.logo{display:flex;align-items:center;gap:14px}
+.star{display:grid;place-items:center;transform:rotate(-6deg);color:#fff3dc;background:#b51b22;width:36px;height:36px;font:26px "Noto Sans CJK SC"}
+section{position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding-left:9px}
+h1{font:900 122px/1.26 'Noto Serif CJK SC';letter-spacing:6px;color:#b51b22;margin:0 0 15px -4px;transform:rotate(-2deg);width:max-content;text-shadow:3px 3px #f2e8d5,6px 6px #201b19}
+h2{font:bold 46px/1.1 'Noto Serif',serif;letter-spacing:-1.6px;margin:0;padding:0 0 0 20px;border-left:7px solid #b51b22}
+.bao{position:absolute;background:url(../../desktop/src/lesson/bao/schoolgirl.webp) var(--x) var(--y) /400% 300% no-repeat;width:var(--size);height:var(--size);bottom:-12px;right:var(--right)}
+.sun{position:absolute;right:80px;width:508px;height:508px;top:24px;border-radius:50%;background:repeating-conic-gradient(#b51b2218 0 7deg,transparent 7deg 14deg);mask:radial-gradient(circle,#000 65%,transparent 71%)}
+.a{--size:264px;--x:100%;--y:0%;--right:408px;transform:rotate(-7deg);bottom:-25px}
+.b{--size:266px;--x:33.3333%;--y:100%;--right:0px;transform:rotate(6deg);background-image:url(../../desktop/src/lesson/bao/red-guard.webp);bottom:-22px}
+.c{--size:339px;--x:33.3333%;--y:0%;--right:164px;bottom:-10px}
+.play main{width:1024px;height:500px;grid-template-rows:56px 1fr;padding:44px 60px}
+.play .a,.play .b,.play footer{display:none}
+.play .c{--right:0px;--size:396px;bottom:-24px}
+.play .sun{right:-55px}
+.play section{border-bottom:5px solid}
+</style>
+<main>
+<header><span class="logo"><span class="star">★</span> DAZIBAO</span><span lang="zh">跟宝学中文</span></header>
+<section>
+<div class="sun"></div>
+<h1 lang="zh">大字报</h1>
+<h2>Mandarin with Bao</h2>
+<div class="bao a"></div><div class="bao b"></div><div class="bao c"></div>
+</section>
+<footer><span><b>25</b> DAILY LESSONS</span><span><b>33</b> CHAPTERS</span><span><b>427</b> PASSAGES</span><span><b>1,604</b> CHARACTERS</span></footer>
+</main>
+<script>
+if(location.search){document.body.className='play'}
+if(location.search==='?zh'){
+  document.documentElement.lang='zh'
+  document.querySelector('h2').textContent='跟宝学中文'
+  document.querySelector('header>span:last-child').textContent='听读 · 练字'
+}
+</script>
+</html>

@@ -1,0 +1,694 @@
+{
+ "一": {
+  "radical": "一",
+  "count": 1
+ },
+ "万": {
+  "radical": "一",
+  "count": 3
+ },
+ "上": {
+  "radical": "一",
+  "count": 3
+ },
+ "下": {
+  "radical": "一",
+  "count": 3
+ },
+ "不": {
+  "radical": "一",
+  "count": 4
+ },
+ "且": {
+  "radical": "一",
+  "count": 5
+ },
+ "世": {
+  "radical": "一",
+  "count": 5
+ },
+ "严": {
+  "radical": "一",
+  "count": 7
+ },
+ "个": {
+  "radical": "丨",
+  "count": 3
+ },
+ "丰": {
+  "radical": "丨",
+  "count": 4
+ },
+ "为": {
+  "radical": "丶",
+  "count": 4
+ },
+ "之": {
+  "radical": "丿",
+  "count": 3
+ },
+ "也": {
+  "radical": "乙",
+  "count": 3
+ },
+ "习": {
+  "radical": "乙",
+  "count": 3
+ },
+ "书": {
+  "radical": "乙",
+  "count": 4
+ },
+ "争": {
+  "radical": "亅",
+  "count": 6
+ },
+ "事": {
+  "radical": "亅",
+  "count": 8
+ },
+ "亲": {
+  "radical": "亠",
+  "count": 9
+ },
+ "人": {
+  "radical": "人",
+  "count": 2
+ },
+ "以": {
+  "radical": "人",
+  "count": 4
+ },
+ "们": {
+  "radical": "人",
+  "count": 5
+ },
+ "件": {
+  "radical": "人",
+  "count": 6
+ },
+ "伪": {
+  "radical": "人",
+  "count": 6
+ },
+ "但": {
+  "radical": "人",
+  "count": 7
+ },
+ "你": {
+  "radical": "人",
+  "count": 7
+ },
+ "使": {
+  "radical": "人",
+  "count": 8
+ },
+ "做": {
+  "radical": "人",
+  "count": 11
+ },
+ "傲": {
+  "radical": "人",
+  "count": 12
+ },
+ "内": {
+  "radical": "冂",
+  "count": 4
+ },
+ "决": {
+  "radical": "冫",
+  "count": 6
+ },
+ "出": {
+  "radical": "凵",
+  "count": 5
+ },
+ "切": {
+  "radical": "刀",
+  "count": 4
+ },
+ "利": {
+  "radical": "刀",
+  "count": 7
+ },
+ "到": {
+  "radical": "刀",
+  "count": 8
+ },
+ "务": {
+  "radical": "力",
+  "count": 5
+ },
+ "动": {
+  "radical": "力",
+  "count": 6
+ },
+ "化": {
+  "radical": "匕",
+  "count": 4
+ },
+ "半": {
+  "radical": "十",
+  "count": 5
+ },
+ "原": {
+  "radical": "厂",
+  "count": 10
+ },
+ "去": {
+  "radical": "厶",
+  "count": 5
+ },
+ "反": {
+  "radical": "又",
+  "count": 4
+ },
+ "发": {
+  "radical": "又",
+  "count": 5
+ },
+ "取": {
+  "radical": "又",
+  "count": 8
+ },
+ "变": {
+  "radical": "又",
+  "count": 8
+ },
+ "口": {
+  "radical": "口",
+  "count": 3
+ },
+ "只": {
+  "radical": "口",
+  "count": 5
+ },
+ "可": {
+  "radical": "口",
+  "count": 5
+ },
+ "吃": {
+  "radical": "口",
+  "count": 6
+ },
+ "后": {
+  "radical": "口",
+  "count": 6
+ },
+ "向": {
+  "radical": "口",
+  "count": 6
+ },
+ "味": {
+  "radical": "口",
+  "count": 8
+ },
+ "命": {
+  "radical": "口",
+  "count": 8
+ },
+ "和": {
+  "radical": "口",
+  "count": 8
+ },
+ "因": {
+  "radical": "囗",
+  "count": 6
+ },
+ "团": {
+  "radical": "囗",
+  "count": 6
+ },
+ "城": {
+  "radical": "土",
+  "count": 9
+ },
+ "外": {
+  "radical": "夕",
+  "count": 5
+ },
+ "天": {
+  "radical": "大",
+  "count": 4
+ },
+ "好": {
+  "radical": "女",
+  "count": 6
+ },
+ "子": {
+  "radical": "子",
+  "count": 3
+ },
+ "学": {
+  "radical": "子",
+  "count": 8
+ },
+ "定": {
+  "radical": "宀",
+  "count": 8
+ },
+ "实": {
+  "radical": "宀",
+  "count": 8
+ },
+ "客": {
+  "radical": "宀",
+  "count": 9
+ },
+ "家": {
+  "radical": "宀",
+  "count": 10
+ },
+ "就": {
+  "radical": "尢",
+  "count": 12
+ },
+ "己": {
+  "radical": "己",
+  "count": 3
+ },
+ "并": {
+  "radical": "干",
+  "count": 6
+ },
+ "底": {
+  "radical": "广",
+  "count": 8
+ },
+ "张": {
+  "radical": "弓",
+  "count": 7
+ },
+ "归": {
+  "radical": "彐",
+  "count": 5
+ },
+ "得": {
+  "radical": "彳",
+  "count": 11
+ },
+ "心": {
+  "radical": "心",
+  "count": 4
+ },
+ "怕": {
+  "radical": "心",
+  "count": 8
+ },
+ "我": {
+  "radical": "戈",
+  "count": 7
+ },
+ "战": {
+  "radical": "戈",
+  "count": 9
+ },
+ "手": {
+  "radical": "手",
+  "count": 4
+ },
+ "打": {
+  "radical": "手",
+  "count": 5
+ },
+ "扰": {
+  "radical": "手",
+  "count": 7
+ },
+ "据": {
+  "radical": "手",
+  "count": 11
+ },
+ "排": {
+  "radical": "手",
+  "count": 11
+ },
+ "攀": {
+  "radical": "手",
+  "count": 19
+ },
+ "放": {
+  "radical": "攴",
+  "count": 8
+ },
+ "政": {
+  "radical": "攴",
+  "count": 9
+ },
+ "敌": {
+  "radical": "攴",
+  "count": 10
+ },
+ "无": {
+  "radical": "无",
+  "count": 4
+ },
+ "星": {
+  "radical": "日",
+  "count": 9
+ },
+ "是": {
+  "radical": "日",
+  "count": 9
+ },
+ "更": {
+  "radical": "曰",
+  "count": 7
+ },
+ "有": {
+  "radical": "月",
+  "count": 6
+ },
+ "服": {
+  "radical": "月",
+  "count": 8
+ },
+ "术": {
+  "radical": "木",
+  "count": 5
+ },
+ "权": {
+  "radical": "木",
+  "count": 6
+ },
+ "杆": {
+  "radical": "木",
+  "count": 7
+ },
+ "条": {
+  "radical": "木",
+  "count": 7
+ },
+ "来": {
+  "radical": "木",
+  "count": 7
+ },
+ "枪": {
+  "radical": "木",
+  "count": 8
+ },
+ "查": {
+  "radical": "木",
+  "count": 9
+ },
+ "根": {
+  "radical": "木",
+  "count": 10
+ },
+ "桑": {
+  "radical": "木",
+  "count": 10
+ },
+ "梨": {
+  "radical": "木",
+  "count": 11
+ },
+ "正": {
+  "radical": "止",
+  "count": 5
+ },
+ "步": {
+  "radical": "止",
+  "count": 7
+ },
+ "民": {
+  "radical": "氏",
+  "count": 5
+ },
+ "求": {
+  "radical": "水",
+  "count": 7
+ },
+ "汉": {
+  "radical": "水",
+  "count": 5
+ },
+ "没": {
+  "radical": "水",
+  "count": 7
+ },
+ "沧": {
+  "radical": "水",
+  "count": 7
+ },
+ "泼": {
+  "radical": "水",
+  "count": 8
+ },
+ "活": {
+  "radical": "水",
+  "count": 9
+ },
+ "派": {
+  "radical": "水",
+  "count": 9
+ },
+ "滋": {
+  "radical": "水",
+  "count": 12
+ },
+ "火": {
+  "radical": "火",
+  "count": 4
+ },
+ "点": {
+  "radical": "火",
+  "count": 9
+ },
+ "燎": {
+  "radical": "火",
+  "count": 16
+ },
+ "牲": {
+  "radical": "牛",
+  "count": 9
+ },
+ "牺": {
+  "radical": "牛",
+  "count": 10
+ },
+ "犯": {
+  "radical": "犬",
+  "count": 5
+ },
+ "用": {
+  "radical": "用",
+  "count": 5
+ },
+ "界": {
+  "radical": "田",
+  "count": 9
+ },
+ "略": {
+  "radical": "田",
+  "count": 11
+ },
+ "疲": {
+  "radical": "疒",
+  "count": 10
+ },
+ "登": {
+  "radical": "癶",
+  "count": 12
+ },
+ "百": {
+  "radical": "白",
+  "count": 6
+ },
+ "的": {
+  "radical": "白",
+  "count": 8
+ },
+ "知": {
+  "radical": "矢",
+  "count": 8
+ },
+ "科": {
+  "radical": "禾",
+  "count": 9
+ },
+ "紧": {
+  "radical": "糸",
+  "count": 10
+ },
+ "纸": {
+  "radical": "纟",
+  "count": 7
+ },
+ "结": {
+  "radical": "纟",
+  "count": 9
+ },
+ "老": {
+  "radical": "老",
+  "count": 6
+ },
+ "而": {
+  "radical": "而",
+  "count": 6
+ },
+ "肃": {
+  "radical": "聿",
+  "count": 8
+ },
+ "肯": {
+  "radical": "肉",
+  "count": 8
+ },
+ "胜": {
+  "radical": "肉",
+  "count": 9
+ },
+ "自": {
+  "radical": "自",
+  "count": 6
+ },
+ "花": {
+  "radical": "艸",
+  "count": 7
+ },
+ "落": {
+  "radical": "艸",
+  "count": 12
+ },
+ "藐": {
+  "radical": "艸",
+  "count": 17
+ },
+ "虎": {
+  "radical": "虍",
+  "count": 8
+ },
+ "虚": {
+  "radical": "虍",
+  "count": 11
+ },
+ "衣": {
+  "radical": "衣",
+  "count": 6
+ },
+ "要": {
+  "radical": "襾",
+  "count": 9
+ },
+ "视": {
+  "radical": "示",
+  "count": 8
+ },
+ "言": {
+  "radical": "言",
+  "count": 7
+ },
+ "识": {
+  "radical": "讠",
+  "count": 7
+ },
+ "请": {
+  "radical": "讠",
+  "count": 10
+ },
+ "读": {
+  "radical": "讠",
+  "count": 10
+ },
+ "调": {
+  "radical": "讠",
+  "count": 10
+ },
+ "足": {
+  "radical": "足",
+  "count": 7
+ },
+ "辈": {
+  "radical": "车",
+  "count": 12
+ },
+ "进": {
+  "radical": "辵",
+  "count": 7
+ },
+ "追": {
+  "radical": "辵",
+  "count": 9
+ },
+ "退": {
+  "radical": "辵",
+  "count": 9
+ },
+ "道": {
+  "radical": "辵",
+  "count": 12
+ },
+ "都": {
+  "radical": "邑",
+  "count": 10
+ },
+ "里": {
+  "radical": "里",
+  "count": 7
+ },
+ "重": {
+  "radical": "里",
+  "count": 9
+ },
+ "长": {
+  "radical": "长",
+  "count": 4
+ },
+ "问": {
+  "radical": "门",
+  "count": 6
+ },
+ "间": {
+  "radical": "门",
+  "count": 7
+ },
+ "除": {
+  "radical": "阜",
+  "count": 9
+ },
+ "难": {
+  "radical": "隹",
+  "count": 10
+ },
+ "非": {
+  "radical": "非",
+  "count": 8
+ },
+ "面": {
+  "radical": "面",
+  "count": 9
+ },
+ "革": {
+  "radical": "革",
+  "count": 9
+ },
+ "题": {
+  "radical": "页",
+  "count": 15
+ },
+ "食": {
+  "radical": "食",
+  "count": 9
+ },
+ "饭": {
+  "radical": "饣",
+  "count": 7
+ },
+ "驻": {
+  "radical": "马",
+  "count": 8
+ },
+ "骄": {
+  "radical": "马",
+  "count": 9
+ },
+ "鸣": {
+  "radical": "鸟",
+  "count": 8
+ },
+ "齐": {
+  "radical": "齐",
+  "count": 6
+ }
+}

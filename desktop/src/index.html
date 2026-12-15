@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dazibao</title>
+  <link rel="stylesheet" href="card.css">
+  <link rel="stylesheet" href="lesson/bao.css">
+  <link rel="stylesheet" href="lesson/lesson.css">
+  <link rel="stylesheet" href="lesson/course.css">
+  <script src="lesson/bao.js"></script>
+  <script src="lesson/course.js"></script>
+  <script src="lesson/vendor/hanzi-writer.min.js"></script>
+  <script src="lesson/lesson.js"></script>
+  <script src="ui.js"></script>
+  <script src="card.js" defer></script>
+</head>
+<body>
+  <main id="today" class="press"></main>
+  <main id="card" hidden>
+    <header data-tauri-drag-region>
+      <svg class="star" viewBox="0 0 24 24" aria-hidden="true">
+        <path class="shadow" d="M12.00 2.72L14.39 9.58L21.66 9.74L15.87 14.13L17.97 21.09L12.00 16.95L6.03 21.09L8.13 14.13L2.34 9.74L9.61 9.58Z"/>
+        <path d="M12.00 2.72L14.39 9.58L21.66 9.74L15.87 14.13L17.97 21.09L12.00 16.95L6.03 21.09L8.13 14.13L2.34 9.74L9.61 9.58Z"/>
+      </svg>
+      <nav class="tabs" data-tauri-drag-region>
+        <button id="tab-today" class="tab on"></button>
+        <button id="tab-book" class="tab"></button>
+      </nav>
+      <span class="grow" data-tauri-drag-region></span>
+      <button id="close" class="nav" aria-label="Close">×</button>
+    </header>
+    <div class="rule"></div>
+
+    <section id="book" hidden>
+      <input id="search" type="search" autocomplete="off" spellcheck="false">
+      <div id="pages"></div>
+      <p id="credits"></p>
+    </section>
+  </main>
+  <audio id="voice" preload="none"></audio>
+</body>
+</html>

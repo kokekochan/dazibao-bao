@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Dazibao",
+  "version": "1.0.0",
+  "identifier": "app.dazibao.desktop",
+  "build": {
+    "frontendDist": "../../.cache/internal/web"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Dazibao",
+        "width": 760,
+        "height": 660,
+        "resizable": true,
+        "decorations": false,
+        "visible": false,
+        "skipTaskbar": true,
+        "alwaysOnTop": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self' ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "category": "Utility",
+    "linux": {
+      "appimage": {
+        "bundleMediaFramework": true
+      }
+    },
+    "shortDescription": "A quotation from Chairman Mao for every day",
+    "longDescription": "Study one quotation from Chairman Mao each day. Read the Chinese text with pinyin and an optional English translation. Listen to Bao and practise writing each character.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "../../.cache/internal/book/book.json": "book/book.json",
+      "../../.cache/internal/audio/": "audio/"
+    }
+  }
+}

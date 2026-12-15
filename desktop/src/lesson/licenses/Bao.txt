@@ -1,0 +1,29 @@
+Bao · Mandarin lessons / 宝 · 普通话课程
+
+Yining 苡柠 · Tianning 甜柠 (sweet) · 2024.05.15
+Voice by 苡柠. Voicebank by 风语_Mix.
+The Class recording also uses the Yining standard voice setting.
+The app contains recordings only.
+
+The Yining terms permit non-commercial use of the recordings.
+Do not use the audio for AI training. Contact the voicebank team
+for permission before commercial use. The official contact is
+QQ group 862913986. The full terms apply.
+
+声源为苡柠。声库制作为风语_Mix。
+独声使用甜柠音色。全班模式也使用苡柠音色。
+应用只包含成品录音。录音仅限非商业用途，不得用于 AI 训练。
+商业使用须先取得授权。官方 QQ 群为 862913986。
+请阅读完整的声库使用条款。
+
+https://github.com/oxygen-dioxide/Yining-DiffSinger-mirror/releases/tag/2024.05.15
+https://github.com/oxygen-dioxide/Yining-DiffSinger-mirror/blob/HEAD/LICENSE.md
+
+DiffSinger by OpenVPI · Apache License 2.0
+https://github.com/openvpi/DiffSinger
+
+DiffSinger Community Vocoder · OpenVPI
+NSF-HiFiGAN 2024.02 · 44.1 kHz
+The vocoder weights use CC BY-NC-SA 4.0. They are not in the app.
+https://openvpi.github.io/vocoders/#license
+https://creativecommons.org/licenses/by-nc-sa/4.0/

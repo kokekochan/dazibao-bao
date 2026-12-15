@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.kokekochan.Dazibao</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>Dazibao</name>
+  <name xml:lang="zh_CN">大字报</name>
+  <summary>Study one Mandarin quotation each day with Bao</summary>
+  <summary xml:lang="zh_CN">每天跟宝一起读一句中文语录</summary>
+  <url type="homepage">https://github.com/kokekochan/dazibao-bao</url>
+  <developer id="io.github.kokekochan">
+    <name>kokekochan</name>
+  </developer>
+  <description>
+    <p>Read one of 25 short quotations from Mao Zedong each day. Study Chinese characters with pinyin and an optional English translation. Open the lesson from the tray.</p>
+    <p xml:lang="zh_CN">每天跟宝读一则毛泽东语录。全套共 25 则，配有拼音和可选的英文译文。你可以从系统托盘打开课程。</p>
+    <p>Listen to Bao or the whole class. Slow the recording to follow each syllable. Watch the strokes of a character, then write it on the grid. All lessons work offline without an account, ads or tracking.</p>
+    <p xml:lang="zh_CN">听宝朗读或全班齐读，也可以放慢速度跟读。先看笔顺演示，再动手练写。所有课程都可以离线使用，无需登录，没有广告或跟踪。</p>
+  </description>
+  <launchable type="desktop-id">Dazibao.desktop</launchable>
+  <provides><binary>dazibao</binary></provides>
+  <categories><category>Education</category><category>Languages</category></categories>
+  <releases>
+    <release version="1.0.0" date="2026-12-14" type="development"/>
+  </releases>
+</component>

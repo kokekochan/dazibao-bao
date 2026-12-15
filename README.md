@@ -1,0 +1,49 @@
+<p align="center">
+  <img src="docs/bao/cover.png" width="100%" alt="大字报 · Mandarin with Bao. Bao points, reads and cheers in her two outfits.">
+</p>
+
+<h1 align="center">Dazibao · 跟宝学中文</h1>
+
+<p align="center">
+  <strong><a href="https://github.com/kokekochan/dazibao-bao/raw/refs/heads/main/offline/Dazibao-Bao.html">Download the full course</a></strong> ·
+  <a href="https://github.com/kokekochan/dazibao-bao/raw/refs/heads/main/offline/Bao-readings.html">Listen to 25 daily lessons</a> ·
+  <a href="docs/course.md">Guide</a> ·
+  <a href="PRIVACY.md">Privacy</a>
+</p>
+
+Learn Mandarin with Bao, a panda who can show you how to write 心 one stroke at a time. Read all 33 chapters of *Quotations from Chairman Mao Tse-tung* in Chinese and English. Tap a character to hear its reading in that passage.
+
+跟宝一起读《毛主席语录》中英双语版。每天学一句，按章节阅读，或练习写汉字。可离线使用，无需注册，无广告。
+
+**Save the full course** (about 33 MB) and open `Dazibao-Bao.html` in your browser. The file includes the text, pictures, stroke data and sound. Keep the same file path and browser to keep your progress. No sign-in, ads or tracking.
+
+## Pick a place to start
+
+<p align="center">
+  <img src="docs/course/daily.png" width="31%" alt="Daily lesson with colour-coded pinyin">
+  <img src="docs/course/chapters-schoolgirl.png" width="31%" alt="Bao at the chapter index">
+  <img src="docs/course/practice.png" width="31%" alt="Character practice with stroke order">
+</p>
+
+- **Daily** gives you one of 25 short lessons. Hear Bao read the line, slow it down or switch on **Class** for the chorus.
+- **Chapters** lets you read 427 passages in order. Search the book or continue where you stopped. Show pinyin and English when you need them.
+- **Characters** gives you 1,604 cards with sound, stroke order and writing practice. Try searching for `心`, `xīn` or `heart`. Save difficult characters for review.
+
+All passages have character audio. The 25 daily lessons also have complete Mandarin line recordings.
+
+## Bao’s wardrobe
+
+Tap Bao to change her outfit. **Schoolgirl** starts the course in navy. **Red Guard** changes the chapter index to green. Each outfit has 12 poses.
+
+<p align="center">
+  <img src="docs/bao/schoolgirl-poses.png" width="49%" alt="All 12 Schoolgirl poses">
+  <img src="docs/bao/red-guard-poses.png" width="49%" alt="All 12 Red Guard poses">
+</p>
+
+[See both outfits and add a new one](docs/bao.md) · [See the Chinese chapter index](docs/course/chapters-zh.png)
+
+## Build and reuse
+
+See the [build and test guide](docs/course.md#build-and-test) for Android, desktop and browser builds. On Android, use `bundleRelease` for the full course. The `store` variant contains the daily lessons only.
+
+This is an independent language study app. The historical text is the course material. See the [credits and licences](CREDITS.md) before you reuse any files. The [voice terms](VOICES.md) permit non-commercial use only. The book, translations and Bao artwork have separate rights.

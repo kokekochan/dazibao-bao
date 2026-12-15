@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: Material You, so the widget follows the phone's own theme. -->
+<resources>
+    <color name="dz_accent">@android:color/system_accent1_300</color>
+    <color name="dz_background">@android:color/system_neutral1_900</color>
+    <color name="dz_text">@android:color/system_neutral1_50</color>
+    <color name="dz_muted">@android:color/system_neutral2_300</color>
+</resources>

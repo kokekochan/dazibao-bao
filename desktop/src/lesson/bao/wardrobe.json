@@ -1,0 +1,20 @@
+{
+  "outfits": [
+    { "id": "schoolgirl", "en": "Schoolgirl", "zh": "学生装" },
+    { "id": "red-guard", "en": "Red Guard", "zh": "红卫兵" }
+  ],
+  "poses": [
+    { "id": "welcome", "en": "Welcome", "zh": "欢迎" },
+    { "id": "read", "en": "Reading", "zh": "朗读" },
+    { "id": "slow", "en": "Slow reading", "zh": "慢读" },
+    { "id": "class", "en": "Leading the class", "zh": "领读" },
+    { "id": "copy", "en": "Copied", "zh": "已复制" },
+    { "id": "speak", "en": "Pronunciation", "zh": "发音" },
+    { "id": "teach", "en": "Stroke order", "zh": "笔顺" },
+    { "id": "write", "en": "Writing", "zh": "练字" },
+    { "id": "retry", "en": "Try again", "zh": "再试一次" },
+    { "id": "correct", "en": "Correct stroke", "zh": "写对了" },
+    { "id": "complete", "en": "Character complete", "zh": "写完了" },
+    { "id": "smile", "en": "End of the line", "zh": "朗读结束" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "lucia.dazibao",
+  "name": "Dazibao",
+  "version": "1.0.0",
+  "author": "lucia",
+  "description": "A daily quotation from Chairman Mao in Chinese with pinyin and an optional English translation",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Dazibao", "description": "A daily quotation from Chairman Mao in Chinese with pinyin and an optional English translation", "category": "Tools", "allowMultiple": false, "defaultSection": "left" }
+}

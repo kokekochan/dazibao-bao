@@ -1,0 +1,130 @@
+{
+  "languages": ["zh", "en"],
+  "quotes": [
+    {
+      "id": "q01", "zh": "星星之火，可以燎原。", "pinyin": "xīngxīng zhī huǒ, kěyǐ liáo yuán",
+      "source": { "zh": "《星星之火，可以燎原》", "en": "A Single Spark Can Start a Prairie Fire", "year": 1930 },
+      "tr": {"en": "A single spark can start a prairie fire."}
+    },
+    {
+      "id": "q02", "zh": "没有调查，就没有发言权。", "pinyin": "méiyǒu diàochá, jiù méiyǒu fāyánquán",
+      "source": { "zh": "《反对本本主义》", "en": "Oppose Book Worship", "year": 1930 },
+      "tr": {"en": "Without investigation, you have no right to speak."}
+    },
+    {
+      "id": "q03", "zh": "为人民服务。", "pinyin": "wèi rénmín fúwù",
+      "source": { "zh": "《为人民服务》", "en": "Serve the People", "year": 1944 },
+      "tr": {"en": "Serve the people."}
+    },
+    {
+      "id": "q04", "zh": "一切反动派都是纸老虎。", "pinyin": "yīqiè fǎndòngpài dōu shì zhǐ lǎohǔ",
+      "source": { "zh": "《和美国记者安娜·路易斯·斯特朗的谈话》", "en": "Talk with Anna Louise Strong", "year": 1946 },
+      "tr": {"en": "All reactionaries are paper tigers."}
+    },
+    {
+      "id": "q05", "zh": "枪杆子里面出政权。", "pinyin": "qiānggǎnzi lǐmiàn chū zhèngquán",
+      "source": { "zh": "《战争和战略问题》", "en": "Problems of War and Strategy", "year": 1938 },
+      "tr": {"en": "Political power grows out of the barrel of a gun."}
+    },
+    {
+      "id": "q06", "zh": "革命不是请客吃饭。", "pinyin": "gémìng bù shì qǐngkè chīfàn",
+      "source": { "zh": "《湖南农民运动考察报告》", "en": "Report on the Peasant Movement in Hunan", "year": 1927 },
+      "tr": {"en": "A revolution is not a dinner party."}
+    },
+    {
+      "id": "q07", "zh": "虚心使人进步，骄傲使人落后。", "pinyin": "xūxīn shǐ rén jìnbù, jiāo'ào shǐ rén luòhòu",
+      "source": { "zh": "《中国共产党第八次全国代表大会开幕词》", "en": "Opening Address at the Eighth National Congress", "year": 1956 },
+      "tr": {"en": "Modesty helps you move forward; conceit leaves you behind."}
+    },
+    {
+      "id": "q08", "zh": "下定决心，不怕牺牲，排除万难，去争取胜利。", "pinyin": "xiàdìng juéxīn, bù pà xīshēng, páichú wàn nán, qù zhēngqǔ shènglì",
+      "source": { "zh": "《愚公移山》", "en": "The Foolish Old Man Who Removed the Mountains", "year": 1945 },
+      "tr": {"en": "Be resolute, fear no sacrifice, and overcome every difficulty to win."}
+    },
+    {
+      "id": "q09", "zh": "好好学习，天天向上。", "pinyin": "hǎohǎo xuéxí, tiāntiān xiàng shàng",
+      "source": { "zh": "题词", "en": "Inscription for children", "year": 1951 },
+      "tr": {"en": "Study well and improve every day."}
+    },
+    {
+      "id": "q10", "zh": "百花齐放，百家争鸣。", "pinyin": "bǎi huā qí fàng, bǎi jiā zhēng míng",
+      "source": { "zh": "《关于正确处理人民内部矛盾的问题》", "en": "On the Correct Handling of Contradictions Among the People", "year": 1957 },
+      "tr": {"en": "Let a hundred flowers bloom; let a hundred schools of thought contend."}
+    },
+    {
+      "id": "q11", "zh": "自己动手，丰衣足食。", "pinyin": "zìjǐ dòngshǒu, fēng yī zú shí",
+      "source": { "zh": "延安生产动员大会讲话", "en": "Speech at the Yan'an production rally", "year": 1939 },
+      "tr": {"en": "Work with your own hands, and you will have food and clothes enough."}
+    },
+    {
+      "id": "q12", "zh": "不到长城非好汉。", "pinyin": "bù dào Chángchéng fēi hǎohàn",
+      "source": { "zh": "《清平乐·六盘山》", "en": "Qingpingle: Liupan Mountain", "year": 1935 },
+      "tr": {"en": "Whoever does not reach the Great Wall is no true hero."}
+    },
+    {
+      "id": "q13", "zh": "世上无难事，只要肯登攀。", "pinyin": "shìshàng wú nán shì, zhǐyào kěn dēngpān",
+      "source": { "zh": "《水调歌头·重上井冈山》", "en": "Shuidiao Getou: Reascending Jinggangshan", "year": 1965 },
+      "tr": {"en": "Nothing in the world is hard if you dare to climb."}
+    },
+    {
+      "id": "q14", "zh": "外因是变化的条件，内因是变化的根据。", "pinyin": "wàiyīn shì biànhuà de tiáojiàn, nèiyīn shì biànhuà de gēnjù",
+      "source": { "zh": "《矛盾论》", "en": "On Contradiction", "year": 1937 },
+      "tr": {"en": "External causes are the condition of change; internal causes are its basis."}
+    },
+    {
+      "id": "q15", "zh": "你要知道梨子的滋味，你就得变革梨子，亲口吃一吃。", "pinyin": "nǐ yào zhīdào lízi de zīwèi, nǐ jiù děi biàngé lízi, qīnkǒu chī yī chī",
+      "source": { "zh": "《实践论》", "en": "On Practice", "year": 1937 },
+      "tr": {"en": "To know the taste of a pear, you must change the pear by eating it yourself."}
+    },
+    {
+      "id": "q16", "zh": "读书是学习，使用也是学习，而且是更重要的学习。", "pinyin": "dúshū shì xuéxí, shǐyòng yě shì xuéxí, érqiě shì gèng zhòngyào de xuéxí",
+      "source": { "zh": "《中国革命战争的战略问题》", "en": "Problems of Strategy in China's Revolutionary War", "year": 1936 },
+      "tr": {"en": "Reading is learning, and so is applying: the more important kind."}
+    },
+    {
+      "id": "q17", "zh": "战略上藐视敌人，战术上重视敌人。", "pinyin": "zhànlüè shàng miǎoshì dírén, zhànshù shàng zhòngshì dírén",
+      "source": { "zh": "《在莫斯科共产党和工人党代表会议上的讲话》", "en": "Speech at the Moscow Meeting of Communist and Workers' Parties", "year": 1957 },
+      "tr": {"en": "Despise the enemy strategically; take him seriously tactically."}
+    },
+    {
+      "id": "q18", "zh": "敌进我退，敌驻我扰，敌疲我打，敌退我追。", "pinyin": "dí jìn wǒ tuì, dí zhù wǒ rǎo, dí pí wǒ dǎ, dí tuì wǒ zhuī",
+      "source": { "zh": "《中国革命战争的战略问题》", "en": "Problems of Strategy in China's Revolutionary War", "year": 1936 },
+      "tr": {"en": "Enemy advances, we retreat; enemy camps, we harass; enemy tires, we strike; enemy retreats, we pursue."}
+    },
+    {
+      "id": "q19", "zh": "团结、紧张、严肃、活泼。", "pinyin": "tuánjié, jǐnzhāng, yánsù, huópō",
+      "source": { "zh": "抗日军政大学校训", "en": "Motto of the Anti-Japanese Military and Political University", "year": 1937 },
+      "tr": {"en": "Unity, alertness, earnestness, liveliness."}
+    },
+    {
+      "id": "q20", "zh": "一个人做点好事并不难，难的是一辈子做好事。", "pinyin": "yī gè rén zuò diǎn hǎoshì bìng bù nán, nán de shì yībèizi zuò hǎoshì",
+      "source": { "zh": "《吴玉章同志六十寿辰祝词》", "en": "Birthday greetings to Comrade Wu Yuzhang", "year": 1940 },
+      "tr": {"en": "Doing a few good deeds is not hard; doing good all your life is."}
+    },
+    {
+      "id": "q21", "zh": "实事求是。", "pinyin": "shí shì qiú shì",
+      "source": { "zh": "《改造我们的学习》", "en": "Reform Our Study", "year": 1941 },
+      "tr": {"en": "Seek truth from facts."}
+    },
+    {
+      "id": "q22", "zh": "人不犯我，我不犯人。", "pinyin": "rén bù fàn wǒ, wǒ bù fàn rén",
+      "source": { "zh": "《和中央社、扫荡报、新民报三记者的谈话》", "en": "Interview with three correspondents", "year": 1939 },
+      "tr": {"en": "We will not attack unless we are attacked."}
+    },
+    {
+      "id": "q23", "zh": "知识的问题是一个科学问题，来不得半点的虚伪和骄傲。", "pinyin": "zhīshi de wèntí shì yī gè kēxué wèntí, lái bu dé bàn diǎn de xūwěi hé jiāo'ào",
+      "source": { "zh": "《实践论》", "en": "On Practice", "year": 1937 },
+      "tr": {"en": "Knowledge is a matter of science; it allows no trace of dishonesty or conceit."}
+    },
+    {
+      "id": "q24", "zh": "世界是你们的，也是我们的，但是归根结底是你们的。", "pinyin": "shìjiè shì nǐmen de, yě shì wǒmen de, dànshì guīgēn jiédǐ shì nǐmen de",
+      "source": { "zh": "《在莫斯科会见中国留学生和实习生时的谈话》", "en": "Talk with Chinese students in Moscow", "year": 1957 },
+      "tr": {"en": "The world is yours, as well as ours, but in the end it is yours."}
+    },
+    {
+      "id": "q25", "zh": "人间正道是沧桑。", "pinyin": "rénjiān zhèngdào shì cāngsāng",
+      "source": { "zh": "《七律·人民解放军占领南京》", "en": "The PLA Captures Nanjing", "year": 1949 },
+      "tr": {"en": "The true way of the world is change."}
+    }
+  ]
+}

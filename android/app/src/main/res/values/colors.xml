@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- red-night, the Omarchy theme the set was drawn for -->
+<resources>
+    <color name="dz_accent">#CB1823</color>
+    <color name="dz_background">#111314</color>
+    <color name="dz_text">#E8E2E8</color>
+    <color name="dz_muted">#8A9098</color>
+</resources>

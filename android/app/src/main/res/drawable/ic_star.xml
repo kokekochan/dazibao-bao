@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The star in the redslate recipe: accent fill over a hard slate shadow. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <group android:translateY="0.375">
+        <path android:fillColor="#3A4652" android:pathData="M12.00 2.72L14.39 9.58L21.66 9.74L15.87 14.13L17.97 21.09L12.00 16.95L6.03 21.09L8.13 14.13L2.34 9.74L9.61 9.58Z" />
+    </group>
+    <path android:fillColor="@color/dz_accent" android:pathData="M12.00 2.72L14.39 9.58L21.66 9.74L15.87 14.13L17.97 21.09L12.00 16.95L6.03 21.09L8.13 14.13L2.34 9.74L9.61 9.58Z" />
+</vector>

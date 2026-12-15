@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>Dazibao · Bao’s readings</title><meta http-equiv="Content-Security-Policy" content="{{policy}}">
+<style>
+{{bao.css}}
+*{box-sizing:border-box}
+:root{color-scheme:only light;--ink:#171516;--red:#b51b22;--paper:#f2e8d5;--grey:#625b52;--line:#ada18b}
+html{background:var(--paper) url('data:image/svg+xml;base64,{{paper.svg}}');color:var(--ink);font:16px/1.35 system-ui,"Noto Sans CJK SC",sans-serif}
+body{max-width:1000px;padding:0 36px 36px;margin:auto}
+button,input{font:inherit;color:inherit;accent-color:var(--red)}
+button{cursor:pointer;background:transparent;border:0}
+button:focus-visible,input:focus-visible{outline:3px solid #244d68;outline-offset:3px}
+button:disabled{color:var(--grey);cursor:default}
+.mast{display:flex;align-items:center;padding:24px 0 17px;border-bottom:4px solid;gap:12px}
+.star{display:grid;place-items:center;transform:rotate(-5deg);background:var(--red);color:var(--paper);width:32px;height:32px;font-size:23px}
+.mast b{font:900 24px/1.2 "Noto Serif CJK SC","Songti SC",serif}
+.caps{font-size:12px;font-weight:800;letter-spacing:1.55px;text-transform:uppercase}
+.mast span:last-child{margin-left:auto;color:var(--grey)}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:24px 0 0}
+h1{font:900 clamp(35px,5.6vw,57px)/1.07 Georgia,"Noto Serif",serif;color:var(--red);margin:0 0 10px;text-shadow:1.4px 1.4px 0 #b51b2235}
+p{margin:0}
+header p{font-size:15px;max-width:560px}
+.bao{width:132px}
+nav{display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--ink);border-bottom:3px solid var(--ink);padding:13px 0;position:sticky;top:0;z-index:3;background:var(--paper) url('data:image/svg+xml;base64,{{paper.svg}}')}
+label{font-weight:700;font-size:14px;cursor:pointer;display:flex;align-items:center;gap:6px;min-height:36px}
+input{width:18px;height:18px;margin:0}
+#run,.play{font-size:14px;font-weight:780;min-width:102px;padding:11px 15px;box-shadow:2px 2px var(--ink);background:var(--red);color:#fff;border:1px solid var(--red)}
+#run:hover,.play:hover,#run.on,.selected .play{background:var(--ink);border-color:var(--ink)}
+#status{font-size:13px;color:var(--grey);margin-left:auto;max-width:100%;font-weight:650}
+article{display:grid;grid-template-columns:38px minmax(0,1fr) 100px;align-items:center;gap:10px 16px;padding:22px 4px 22px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}
+article.selected{box-shadow:inset 4px 0 var(--red);background:#b51b2208}
+.number{color:var(--grey);font:700 14px/1 ui-monospace,monospace;text-align:center;align-self:start;padding-top:6px}
+.terms,.clause{display:flex;flex-wrap:wrap;gap:9px 10px;align-items:flex-end}
+.clause{max-width:100%}
+.group{display:inline-flex;align-items:flex-end;gap:1px}
+.ch{min-width:37px;display:grid;justify-items:center;min-height:60px;font:700 30px/1.25 "Noto Serif CJK SC","Songti SC",serif;padding:2px 2px 4px;border-bottom:2px solid transparent}
+.ch span{font:650 13px/1.3 system-ui,sans-serif}
+.c1 span{color:var(--red)} .c2 span{color:#244d68} .c3 span{color:#36583a} .c0 span{color:var(--grey)}
+.ch:hover{border-bottom-color:var(--red);background:#b51b2212}
+.ch.on,.ch.on span{color:#fff;background:var(--red)}
+.pun{font-size:19px;min-width:19px;padding-bottom:5px}
+.trans{font:600 16px/1.4 Georgia,"Noto Serif",serif;margin:9px 2px 0;max-width:68ch}
+.play{justify-self:end;min-width:90px;padding:9px 13px}
+footer{padding:24px 0;font-size:14px} details{margin-top:20px} summary{cursor:pointer;font-weight:700}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 system-ui}
+@media(max-width:670px){
+ body{padding:0 16px 16px}
+ .mast{padding:16px 0 13px;gap:8px}.mast b{font-size:19px}.caps{font-size:10px;letter-spacing:1px}
+ .star{width:26px;height:26px;font-size:19px}
+ header{align-items:flex-end;padding:16px 0 0}
+ header p{font-size:13px;margin:6px 0 12px}
+ .bao{width:84px}nav{gap:4px 14px;padding:10px 0}
+ #status{font-size:12px;flex-basis:100%;margin:5px 0 0}
+ #run{min-width:86px;padding:9px 11px}label{font-size:13px}
+ article{grid-template-columns:1fr 86px;gap:10px 6px;padding:15px 3px 18px;scroll-margin-top:120px}
+ article.selected{box-shadow:inset 0 3px var(--red)}
+ .number{align-self:center;justify-self:start;padding:0 2px}.number::before{content:'LESSON ';font:750 11px system-ui;letter-spacing:1.3px}
+ .row{grid-column:span 2;grid-row:2}.play{grid-column:2;grid-row:1;min-width:80px;padding:7px 12px}
+ .ch{font-size:27px;min-width:34px;min-height:55px}
+ .ch span{font-size:12px}.terms,.clause{gap:6px 8px}.trans{font-size:15px}
+}
+</style></head>
+<body>
+<div class="mast"><span class="star" aria-hidden="true">★</span><b lang="zh">大字报</b><span class="caps">Dazibao</span><span class="caps">听读 · Listen</span></div>
+<header><div><h1>Bao’s readings</h1><p>Select a character to hear it alone. Select <b>Play</b> to hear the full line.</p></div></header>
+<nav aria-label="Playback"><button id="run">▶  Play all</button>
+<label><input type="checkbox" id="slow">Slow 0.7×</label>
+<label><input type="checkbox" id="class">Class</label>
+<span id="status" role="status"></span></nav>
+<main></main><footer><p>Non-commercial use only. Do not use the audio for AI training.</p>
+<details><summary>Voice credits and terms</summary><pre>{{credits}}</pre></details></footer>
+<script id="payload" type="application/json">{{payload}}</script><script>
+{{bao.js}}
+const {quotes,clips,wardrobe,ui}=JSON.parse(document.getElementById('payload').textContent)
+document.getElementById('payload').remove()
+const mascot=Bao.mount(document.querySelector('header'),wardrobe,{lang:'en',ui})
+const list=document.querySelector('main'), run=document.getElementById('run')
+const slow=document.getElementById('slow'), group=document.getElementById('class'), statusText=document.getElementById('status')
+const media=new Audio(), rows=[]
+let current, cueTimer, token=0
+const rest=quotes.length+' lines · '+Object.keys(clips).filter(k=>k[0]==='u').length+' character readings'
+statusText.textContent=rest
+function add(to,tag,style,text) {
+  const x=document.createElement(tag);x.className=style
+  if(text)x.textContent=text
+  to.appendChild(x);return x
+}
+function reset(){
+  ++token
+  clearTimeout(cueTimer)
+  media.onratechange=null
+  media.pause()
+  if(media.src)URL.revokeObjectURL(media.src)
+  media.removeAttribute('src')
+  if(current) {
+    const row=rows[current.i]
+    row.node.classList.remove('selected')
+    row.button.textContent='▶  Play'
+    row.tiles.forEach(t=>t.classList.remove('on'))
+  }
+  current=null
+  mascot.show('welcome')
+  statusText.textContent=rest
+  document.body.classList.remove('playing')
+  run.textContent='▶  Play all';run.classList.remove('on')
+}
+async function start(i,card=-1,all=false) {
+  const cancel=current && current.i===i && current.card===card && (!all || current.all)
+  reset()
+  if(cancel)return
+  const serial=token
+  const row=rows[i], q=quotes[i], solo=card>=0
+  const id=solo?q.tiles[card].audio:(group.checked?'g':'')+q.key
+  current={i,card,all}
+  if(all) {
+    run.textContent='■  Stop all';run.classList.add('on')
+    row.node.scrollIntoView({block:'nearest'})
+  }
+  document.body.classList.add('playing')
+  mascot.show(solo?'speak':group.checked?'class':slow.checked?'slow':'read')
+  row.node.classList.add('selected')
+  if(solo)row.tiles[card].classList.add('on')
+  else row.button.textContent='■  Stop'
+  const reading=solo?(q.tiles[card].ch+'  '+q.tiles[card].solo):(group.checked?'Class':'Bao')
+  statusText.textContent='Lesson '+(i+1)+' of '+quotes.length+' · '+reading
+  media.onended=()=>{
+    if(serial!==token)return
+    if(all && i+1<rows.length) start(i+1,-1,true)
+    else {reset();if(!solo)mascot.show('smile')}
+  }
+  try {
+    const ogg=media.canPlayType('audio/ogg; codecs="opus"')
+    const bytes=Uint8Array.from(atob(clips[id][ogg?'opus':'m4a']),c=>c.charCodeAt(0))
+    media.src=URL.createObjectURL(new Blob([bytes],{type:ogg?'audio/ogg':'audio/mp4'}))
+    media.preservesPitch=true;media.webkitPreservesPitch=true;media.playbackRate=slow.checked ? .7 : 1
+    await media.play()
+    if(solo||token!==serial)return
+    function step(){
+      if(serial!==token)return
+      clearTimeout(cueTimer)
+      const now=media.currentTime
+      let boundary=Infinity
+      row.tiles.forEach((b,j)=>{
+        const [start,end]=q.cues[j]
+        b.classList.toggle('on',now>=start && now<end)
+        if(start>now)boundary=Math.min(boundary,start)
+        else if(end>now)boundary=Math.min(boundary,end)
+      })
+      if(Number.isFinite(boundary))
+        cueTimer=setTimeout(step,Math.max(5,(boundary-now)*1000/media.playbackRate))
+    }
+    media.onratechange=step
+    step()
+  } catch(e) { if(serial===token){reset();statusText.textContent='Cannot play the recording.'} }
+}
+quotes.forEach((q,i)=>{
+  const node=add(list,'article','')
+  const title=add(node,'span','number',String(i+1).padStart(2,'0'))
+  const row=add(node,'div','row'), terms=add(row,'div','terms')
+  terms.lang='zh-CN'
+  let word, phrase
+  const tiles=q.tiles.map((t,j)=>{
+    if(!j || q.tiles[j-1].mark)phrase=add(terms,'span','clause')
+    if(!j || q.tiles[j-1].mark || t.word!==q.tiles[j-1].word)word=add(phrase,'span','group')
+    const b=add(word,'button','ch c'+t.tone)
+    add(b,'span','',t.py);b.append(t.ch)
+    b.title=t.ch+'  '+t.solo
+    b.setAttribute('aria-label',b.title)
+    b.disabled=!clips[t.audio]
+    b.onclick=()=>start(i,j)
+    if(t.mark)add(word,'span','pun',t.mark)
+    return b
+  })
+  add(row,'p','trans',q.en)
+  const button=add(node,'button','play','▶  Play')
+  button.title='Lesson '+(i+1)
+  button.onclick=()=>start(i)
+  rows.push({node,tiles,button})
+})
+run.onclick=()=>current?.all?reset():start(0,-1,true)
+slow.onchange=()=>{
+  media.playbackRate=slow.checked ? .7 : 1
+  if(current?.card===-1 && !group.checked)mascot.show(slow.checked?'slow':'read')
+}
+group.onchange=reset
+window.addEventListener('keydown',e=>{if(e.key==='Escape')reset()})
+window.addEventListener('pagehide',reset)
+</script></body></html>
