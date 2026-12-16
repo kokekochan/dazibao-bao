@@ -1,6 +1,6 @@
 # Dazibao with Bao
 
-[Download the offline course](https://github.com/kokekochan/dazibao-bao/raw/refs/heads/main/offline/Dazibao-Bao.html) and open the saved HTML file in a browser. Use the same browser and path to keep your progress. No installation or account is required.
+Open the [full course file page](https://github.com/kokekochan/dazibao-bao/blob/main/offline/Dazibao-Bao.html) or the [Bao’s readings file page](https://github.com/kokekochan/dazibao-bao/blob/main/offline/Bao-readings.html). Click **Download raw file** (the down arrow), then open the saved `.html` in your browser. Use the same browser and path to keep your progress. No installation or account is required.
 
 ## Daily
 
