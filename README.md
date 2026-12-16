@@ -5,8 +5,8 @@
 <h1 align="center">Dazibao · 跟宝学中文</h1>
 
 <p align="center">
-  <strong><a href="https://github.com/kokekochan/dazibao-bao/raw/refs/heads/main/offline/Dazibao-Bao.html">Download the full course</a></strong> ·
-  <a href="https://github.com/kokekochan/dazibao-bao/raw/refs/heads/main/offline/Bao-readings.html">Listen to 25 daily lessons</a> ·
+  <strong><a href="https://github.com/kokekochan/dazibao-bao/blob/main/offline/Dazibao-Bao.html">Full course (offline HTML)</a></strong> ·
+  <a href="https://github.com/kokekochan/dazibao-bao/blob/main/offline/Bao-readings.html">Bao’s readings (offline HTML)</a> ·
   <a href="docs/course.md">Guide</a> ·
   <a href="PRIVACY.md">Privacy</a>
 </p>
@@ -15,7 +15,7 @@ Learn Mandarin with Bao, a panda who can show you how to write 心 one stroke at
 
 跟宝一起读《毛主席语录》中英双语版。每天学一句，按章节阅读，或练习写汉字。可离线使用，无需注册，无广告。
 
-**Save the full course** (about 33 MB) and open `Dazibao-Bao.html` in your browser. The file includes the text, pictures, stroke data and sound. Keep the same file path and browser to keep your progress. No sign-in, ads or tracking.
+**To use either offline file:** Open its file page above, click **Download raw file** (the down arrow), then open the saved `.html` in your browser. The full course, `Dazibao-Bao.html`, is about 33 MB; `Bao-readings.html` contains the 25 daily readings. The file includes the text, pictures, stroke data and sound. Keep the same file path and browser to keep your progress. No sign-in, ads or tracking.
 
 ## Pick a place to start
 
