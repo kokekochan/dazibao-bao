@@ -234,6 +234,10 @@ def check_chapters():
     assert page.evaluate(colour) == '#223858'
     screenshot('chapters-schoolgirl')
     tap('.courseHero .bao')
+    tap('[data-outfit=may-68].baoOption')
+    assert page.locator('.bao[data-outfit=may-68]').count() == 5
+    assert page.evaluate(colour) == '#722d32'
+    tap('.courseHero .bao')
     tap('[data-outfit=red-guard].baoOption')
     assert page.locator('.bao[data-outfit=red-guard]').count() == 5
     assert page.evaluate(colour) == '#164e35'
@@ -247,7 +251,7 @@ def check_chapters():
     tap('.resultRow')
     assert page.locator('.panel').get_attribute('data-passage') == 'c29q01'
     tap('.readingTools .copy')
-    page.wait_for_function("document.querySelector('.readingTools .copy').textContent==='Copied'")
+    page.locator('.readingTools .copy', has_text='Copied').wait_for()
     q = source_chapters[28]['quotes'][0]
     if args.offline:
         copied = page.evaluate('navigator.clipboard.readText()')
@@ -325,7 +329,7 @@ def check_chapters():
     tap('[data-mode=daily]')
     assert page.locator('time').text_content() == today
     assert page.locator('.tiles').inner_text() == original
-    print('Both outfits, both languages, copy, search, scroll, restart and return to Daily passed.', flush=True)
+    print('All three outfits, both languages, copy, search, scroll, restart and return to Daily passed.', flush=True)
 
 
 def trace(points):

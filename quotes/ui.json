@@ -89,7 +89,14 @@
     "nextPage": "Next page",
     "noCourse": "The course files could not be opened.",
     "copyError": "Could not copy the text.",
-    "tryAgain": "Try again"
+    "tryAgain": "Try again",
+    "sayIt": "Say it",
+    "howToSay": "How to say it",
+    "sayTones": "The tones",
+    "saySounds": "Tricky sounds",
+    "sayChanged": "Tone changes",
+    "sayChangedText": "A tone can change next to another word. Bao says it the new way.",
+    "sayNote": "These are simple sound-alikes. Listen to Bao for the real sound."
   },
   "zh": {
     "today": "今天",
@@ -181,6 +188,13 @@
     "nextPage": "下一页",
     "noCourse": "无法打开课程文件。",
     "copyError": "无法复制文本。",
-    "tryAgain": "再试一次"
+    "tryAgain": "再试一次",
+    "sayIt": "怎么读",
+    "howToSay": "读音说明",
+    "sayTones": "声调",
+    "saySounds": "难读的音",
+    "sayChanged": "变调",
+    "sayChangedText": "有的字和别的字连读时会变调。宝按实际读音念。",
+    "sayNote": "这里只给出近似的英语读法。请听宝的实际读音。"
   }
 }

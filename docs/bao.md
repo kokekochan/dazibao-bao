@@ -1,17 +1,71 @@
 # Bao
 
-Select **Outfits** or tap Bao. Use the arrows to compare the same pose
-in each outfit. Select a picture to wear the outfit. The first outfit,
-**Schoolgirl**, is the default. **Red Guard** keeps the green uniform.
+Tap the hanger or the large Bao. Use the arrows to compare the same pose
+in all three outfits. Select a picture to wear the outfit.
+
+| Wardrobe name | Outfit |
+|---|---|
+| Bao to School | Schoolgirl, the default |
+| Chairman Bao | Red Guard uniform |
+| Très Bao | May ’68, with an open grey herringbone jacket and a burgundy turtleneck |
+
+The black beret and sunglasses work with all three outfits.
+Tap either accessory again to take it off.
 The choice stays on this device. If the browser blocks storage, the
 choice lasts until you close or reload the page.
 
 <img src="bao/character.png" width="320" alt="Bao teaches the four strokes of 心 next to the meaning and pronunciation">
-<img src="bao/outfits.png" width="320" alt="Compare Schoolgirl and Red Guard side by side">
+<img src="bao/outfits.png" width="320" alt="Compare the three outfits, glasses, beret and hair clips">
 
-These phone views use the Android package files in Chromium.
-See all 12 poses in [Schoolgirl](bao/schoolgirl-poses.png) and
-[Red Guard](bao/red-guard-poses.png).
+These phone views use the shared Android lesson files in Chromium.
+See all 12 poses in [Schoolgirl](bao/schoolgirl-poses.png),
+[Red Guard](bao/red-guard-poses.png) and [May 68’er](bao/may-68-poses.png).
+
+## Reading and rewards
+
+Bao uses the same book pose at normal speed and at 0.7×. The closed,
+round and open mouth shapes follow the syllable times in the recording.
+In Class, Bao waves one finger on the first beat. She returns to the
+welcome pose after playback. The system setting for reduced motion
+keeps her pose still.
+
+Finish a daily line to unlock a hair clip. Earlier dates, Slow and Class
+count. Each lesson counts once. Single characters and incomplete lines
+do not count. On the separate listening page, select a single line.
+Automatic Play all does not add progress.
+
+| Different lines | Hair clip |
+|---|---|
+| 1 | Plum blossom |
+| 5 | Bamboo |
+| 10 | Red bow |
+| 15 | Crescent |
+| 25 | Gold crown |
+
+Tap the badge with the new clip to open the wardrobe. You can also tap
+the hanger. Select a clip to wear it. The first button removes the clip.
+The app saves lesson IDs on the device. A missed day has no effect.
+If local storage is unavailable, the current session keeps the choices.
+The two standalone HTML files can have separate storage.
+
+## Check the reading pose
+
+The schoolgirl drawing supplies the head, paws and book for all three
+reading outfits. The uniform uses a separate collar and sleeves. Only
+the green cap comes from the original uniform sheet. A beret replaces
+this cap. Compare each outfit with and without the accessories.
+At phone size, check that the eyes stay visible above the glasses,
+the book meets the footer line and the cuffs leave both paws visible.
+
+## Add a layer to an existing outfit
+
+Use [May 68’er](../desktop/src/lesson/bao/may-68.svg) as an example.
+Give the entry in the wardrobe file a `base` that names a WebP outfit.
+Put the clothes in a transparent SVG with the new outfit ID as its name.
+Each of the 12 groups uses the matching pose ID and a 512-unit square.
+Keep the base face, hair, paws and props visible. Test all poses with
+the beret, glasses and a clip. Check sleeve edges and the book at full size.
+Use the regular build commands below. The exporter embeds both layers.
 
 ## Add an outfit
 
@@ -46,6 +100,6 @@ node tools/pack-bao.mjs schoolgirl internal/bao/schoolgirl
    columns and three rows. The picker, offline export and package build
    read the list from this file.
 5. Record the source and usage rights in [CREDITS.md](../CREDITS.md).
-   Run `node tools/check.mjs --check` and `python3 tools/prepare-internal.py`.
+   Run `node tools/check.mjs --check` and `python3 tools/prepare-store.py`.
    Rebuild the app. Follow the [package tests](course.md#build-and-test).
    Check every pose at phone size and test the saved choice after a restart.

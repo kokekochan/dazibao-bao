@@ -100,7 +100,11 @@ def test_list(page, aac):
         page.locator("body:not(.playing)").wait_for(timeout=250000)
         assert page.evaluate("starts") == [[i, .7 if aac else 1, True] for i in range(25)]
         assert page.evaluate("window.ends") == 25
-        assert page.evaluate("lit") == list(range(296))
+        lit = page.evaluate("lit")
+        assert lit == list(range(296)), (
+            "AAC Class" if aac else "Opus solo", len(lit), "highlights",
+            "missing", sorted(set(range(296))-set(lit)), "out of order or repeated",
+            [(a,b) for a,b in zip(lit,lit[1:]) if b <= a])
     else:
         page.keyboard.press("Escape")
     assert page.evaluate("!current && media.paused && !document.querySelector('.ch.on, .selected')")

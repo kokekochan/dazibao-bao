@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/bao/cover.png" width="100%" alt="大字报 · Mandarin with Bao. Bao points, reads and cheers in her two outfits.">
+  <img src="docs/bao/cover.png" width="100%" alt="大字报 · Mandarin with Bao. Bao points, reads and cheers in two of her outfits.">
 </p>
 
 <h1 align="center">Dazibao · 跟宝学中文</h1>
@@ -15,7 +15,9 @@ Learn Mandarin with Bao, a panda who can show you how to write 心 one stroke at
 
 跟宝一起读《毛主席语录》中英双语版。每天学一句，按章节阅读，或练习写汉字。可离线使用，无需注册，无广告。
 
-**To use either offline file:** Open its file page above, click **Download raw file** (the down arrow), then open the saved `.html` in your browser. The full course, `Dazibao-Bao.html`, is about 33 MB; `Bao-readings.html` contains the 25 daily readings. The file includes the text, pictures, stroke data and sound. Keep the same file path and browser to keep your progress. No sign-in, ads or tracking.
+**Use an offline file**
+
+Open its file page above, click **Download raw file** (the down arrow), then open the saved `.html` in your browser. The full course, `Dazibao-Bao.html`, is about 33 MB. `Bao-readings.html` contains the 25 daily readings. The file includes the text, pictures, stroke data and sound. Keep the same file path and browser to keep your progress. No sign-in, ads or tracking.
 
 ## Pick a place to start
 
@@ -29,18 +31,23 @@ Learn Mandarin with Bao, a panda who can show you how to write 心 one stroke at
 - **Chapters** lets you read 427 passages in order. Search the book or continue where you stopped. Show pinyin and English when you need them.
 - **Characters** gives you 1,604 cards with sound, stroke order and writing practice. Try searching for `心`, `xīn` or `heart`. Save difficult characters for review.
 
+In English, use [Say it](docs/say-it.md) to switch between pinyin and a simple guide to the sounds. Select **?** for tips.
+
 All passages have character audio. The 25 daily lessons also have complete Mandarin line recordings.
 
 ## Bao’s wardrobe
 
-Tap Bao to change her outfit. **Schoolgirl** starts the course in navy. **Red Guard** changes the chapter index to green. Each outfit has 12 poses.
+Tap Bao or the hanger to open the wardrobe. Bao starts in **Bao to School**. Try **Chairman Bao** for the green uniform or **Très Bao** for a grey jacket and burgundy turtleneck. Each outfit has 12 poses.
+
+Bao moves her mouth as she reads. In Class she waves once. Finish a daily line to earn the plum blossom clip. Complete 5, 10, 15 and 25 different lines to unlock the other four. You keep your clips if you miss a day.
 
 <p align="center">
-  <img src="docs/bao/schoolgirl-poses.png" width="49%" alt="All 12 Schoolgirl poses">
-  <img src="docs/bao/red-guard-poses.png" width="49%" alt="All 12 Red Guard poses">
+  <img src="docs/bao/schoolgirl-poses.png" width="32%" alt="All 12 Schoolgirl poses">
+  <img src="docs/bao/red-guard-poses.png" width="32%" alt="All 12 Red Guard poses">
+  <img src="docs/bao/may-68-poses.png" width="32%" alt="All 12 May ’68 poses">
 </p>
 
-[See both outfits and add a new one](docs/bao.md) · [See the Chinese chapter index](docs/course/chapters-zh.png)
+[See the outfits and rewards](docs/bao.md) · [See the Chinese chapter index](docs/course/chapters-zh.png)
 
 ## Build and reuse
 

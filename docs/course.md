@@ -9,6 +9,12 @@ Use **Replay** to see the stroke order and **Write it** to practise.
 **Class** and **Slow 0.7×** work with all 25 daily lines. The bar card,
 tray and Android widget use the same local date and daily selection.
 
+In English, **Say it** switches between pinyin and a guide to the sounds.
+Select **?** for [pronunciation tips](say-it.md). Listen to Bao for the exact sound.
+
+Finish different daily lines to earn [hair clips](bao.md#reading-and-rewards).
+You can select earlier dates. Replays do not give extra credit.
+
 ## Chapters
 
 Select **Start reading** or choose a chapter. Search by number, title,
@@ -31,7 +37,7 @@ The phone views below use the Android files in Chromium. The
 [saved position after restart](course/linux-resume.png) come
 from the installed Debian package.
 
-| Schoolgirl | Red Guard |
+| Bao to School | Chairman Bao |
 |---|---|
 | ![Chapter index in navy](course/chapters-schoolgirl.png) | ![Chapter index in green](course/chapters-red-guard.png) |
 
@@ -79,6 +85,7 @@ It does not read a local recording session. The output directories
 
 ```sh
 node tools/check.mjs --check
+node tools/check-say.mjs
 node tools/check-internal.mjs
 python3 tools/prepare-internal.py
 node tools/export-lessons.mjs offline

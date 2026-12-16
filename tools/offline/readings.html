@@ -78,7 +78,7 @@ const mascot=Bao.mount(document.querySelector('header'),wardrobe,{lang:'en',ui})
 const list=document.querySelector('main'), run=document.getElementById('run')
 const slow=document.getElementById('slow'), group=document.getElementById('class'), statusText=document.getElementById('status')
 const media=new Audio(), rows=[]
-let current, cueTimer, token=0
+let current, cueTimer, cueFrame, token=0
 const rest=quotes.length+' lines · '+Object.keys(clips).filter(k=>k[0]==='u').length+' character readings'
 statusText.textContent=rest
 function add(to,tag,style,text) {
@@ -89,6 +89,7 @@ function add(to,tag,style,text) {
 function reset(){
   ++token
   clearTimeout(cueTimer)
+  cancelAnimationFrame(cueFrame)
   media.onratechange=null
   media.pause()
   if(media.src)URL.revokeObjectURL(media.src)
@@ -100,6 +101,7 @@ function reset(){
     row.tiles.forEach(t=>t.classList.remove('on'))
   }
   current=null
+  mascot.speaking(null)
   mascot.show('welcome')
   statusText.textContent=rest
   document.body.classList.remove('playing')
@@ -118,7 +120,7 @@ async function start(i,card=-1,all=false) {
     row.node.scrollIntoView({block:'nearest'})
   }
   document.body.classList.add('playing')
-  mascot.show(solo?'speak':group.checked?'class':slow.checked?'slow':'read')
+  const pose=solo?'speak':group.checked?'class':'read'
   row.node.classList.add('selected')
   if(solo)row.tiles[card].classList.add('on')
   else row.button.textContent='■  Stop'
@@ -126,6 +128,7 @@ async function start(i,card=-1,all=false) {
   statusText.textContent='Lesson '+(i+1)+' of '+quotes.length+' · '+reading
   media.onended=()=>{
     if(serial!==token)return
+    if(!solo && !all)mascot.finish(q.key)
     if(all && i+1<rows.length) start(i+1,-1,true)
     else {reset();if(!solo)mascot.show('smile')}
   }
@@ -135,20 +138,30 @@ async function start(i,card=-1,all=false) {
     media.src=URL.createObjectURL(new Blob([bytes],{type:ogg?'audio/ogg':'audio/mp4'}))
     media.preservesPitch=true;media.webkitPreservesPitch=true;media.playbackRate=slow.checked ? .7 : 1
     await media.play()
-    if(solo||token!==serial)return
+    if(token!==serial)return
+    mascot.speaking(pose,media,solo?[]:q.cues)
+    if(solo)return
+    // Wake before the next cue. A timer alone can fire a frame too late,
+    // especially for a short neutral syllable. Recheck the audio clock at
+    // paint time and change only the two tiles involved in the transition.
+    let lit=-1
     function step(){
       if(serial!==token)return
       clearTimeout(cueTimer)
+      cancelAnimationFrame(cueFrame)
       const now=media.currentTime
-      let boundary=Infinity
-      row.tiles.forEach((b,j)=>{
-        const [start,end]=q.cues[j]
-        b.classList.toggle('on',now>=start && now<end)
-        if(start>now)boundary=Math.min(boundary,start)
-        else if(end>now)boundary=Math.min(boundary,end)
-      })
-      if(Number.isFinite(boundary))
-        cueTimer=setTimeout(step,Math.max(5,(boundary-now)*1000/media.playbackRate))
+      const index=q.cues.findIndex(([,end])=>now<end)
+      const next=index>=0 && now>=q.cues[index][0] ? index : -1
+      if(lit!==next){
+        if(lit>=0)row.tiles[lit].classList.remove('on')
+        if(next>=0)row.tiles[next].classList.add('on')
+        lit=next
+      }
+      if(index<0)return
+      const boundary=q.cues[index][next<0?0:1]
+      const remaining=(boundary-now)*1000/media.playbackRate
+      if(remaining>50)cueTimer=setTimeout(step,remaining-45)
+      else cueFrame=requestAnimationFrame(step)
     }
     media.onratechange=step
     step()
@@ -181,7 +194,6 @@ quotes.forEach((q,i)=>{
 run.onclick=()=>current?.all?reset():start(0,-1,true)
 slow.onchange=()=>{
   media.playbackRate=slow.checked ? .7 : 1
-  if(current?.card===-1 && !group.checked)mascot.show(slow.checked?'slow':'read')
 }
 group.onchange=reset
 window.addEventListener('keydown',e=>{if(e.key==='Escape')reset()})

@@ -12,7 +12,7 @@ found = set()
 for file in app.rglob("*"):
     if not file.is_file():
         continue
-    if file.name == "book.json" or file.suffix.lower() in (".pdf", ".onnx", ".p12", ".jks", ".keystore"):
+    if file.name in ("book.json", "course.json") or file.suffix.lower() in (".pdf", ".onnx", ".p12", ".jks", ".keystore"):
         sys.exit(f"Private content in store app: {file}")
     if file.name == "lesson-times.json":
         if json.loads(file.read_bytes()) != approved:

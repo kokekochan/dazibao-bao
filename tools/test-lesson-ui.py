@@ -43,7 +43,7 @@ with package as apk, sync_playwright() as pw:
     audio_root = src if apk else args.internal or root
     quote_file = src/'quotes.json' if apk else root/'quotes/quotes.json'
     quotes = json.loads(quote_file.read_text(encoding='utf-8'))
-    browser = pw.chromium.launch(executable_path=shutil.which('chromium'))
+    browser = pw.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'))
     page = browser.new_page(viewport={'width':360,'height':740}, reduced_motion='reduce',
                             has_touch=bool(apk), is_mobile=bool(apk))
     page.on('pageerror', lambda e: errors.append(str(e)))
@@ -107,6 +107,47 @@ with package as apk, sync_playwright() as pw:
     check_position(fit=True)
     assert not page.locator('.arrive').count()
     assert len(set(page.locator('.tile').evaluate_all('tiles => tiles.map(t=>t.offsetTop)'))) == 2
+    # English sound cues follow the heard tone. The written pinyin remains
+    # available both as a preference and in the character's accessible name.
+    show(2)
+    assert page.get_by_role('button', name='Play the line').count() == 1
+    assert page.locator('.tile .sound').all_text_contents() == ['way','run','meen','foo','woo']
+    assert page.locator('.tile').nth(3).get_attribute('aria-label') == '服 fú, Say it foo, goes up'
+    page.locator('.sayHelp').click()
+    guide = page.get_by_role('dialog', name='How to say it')
+    assert guide.is_visible() and '“oo” in “food”' in guide.inner_text()
+    assert guide.locator('.sayTone').count() == 2
+    assert guide.evaluate('e=>e.scrollWidth<=e.clientWidth')
+    assert page.evaluate('Lesson.back()')
+    assert not guide.count() and page.locator('.sayHelp').evaluate('e=>e===document.activeElement')
+    page.locator('.sayToggle').click()
+    assert page.locator('.tile').nth(3).get_attribute('aria-label') == '服 fú'
+    page.reload()
+    show(0)
+    assert page.locator('.sayToggle[aria-pressed=false]').count() == 1
+    assert page.locator('.tile .py').first.is_visible() and page.locator('.sandhi').is_visible()
+    page.locator('.sayToggle').click()
+    assert not page.locator('.sandhi').is_visible()
+    page.locator('.sayHelp').click()
+    assert 'Tone changes' in guide.text_content()
+    page.keyboard.press('Escape')
+    page.locator('.sayBox').wait_for(state='detached')
+    show(2)
+    page.locator('.tile').nth(3).click()
+    assert page.get_by_role('img', name='foo, goes up').count() == 1
+    page.locator('.sayHelp').click()
+    assert page.evaluate('Lesson.back()') and page.locator('.study').is_visible()
+    assert page.evaluate('Lesson.back()')
+    page.locator('.tile').first.wait_for()
+    show(2,'zh')
+    assert not page.locator('.say,.sound,.sayHelp').count()
+    # Denied persistent storage must still allow a session preference.
+    page.evaluate("Object.defineProperty(window,'localStorage',{configurable:true,get(){throw new Error('blocked')}})")
+    show(2)
+    page.locator('.sayToggle').click()
+    show(6)
+    assert page.locator('.sayToggle[aria-pressed=false]').count() == 1
+    page.reload()
     for w,h in [(360,740),(760,660)]:
         page.set_viewport_size(dict(width=w,height=h))
         for i,q in enumerate(quotes['quotes']):
@@ -116,6 +157,12 @@ with package as apk, sync_playwright() as pw:
                     check_position(fit=True)
                 except AssertionError as exc:
                     raise AssertionError((q['id'], lang, w, h)) from exc
+                if lang == 'en':
+                    assert page.locator('.tile .sound').evaluate_all('''nodes=>nodes.every(node=>{
+                        const word=node.firstElementChild.getBoundingClientRect()
+                        const tone=node.lastElementChild.getBoundingClientRect()
+                        return word.width && tone.width && (word.right<=tone.left || tone.bottom<=word.top)
+                    })'''), (q['id'],w)
                 if q['id'] == 'q07':
                     # Preserve the parallel clauses, including on a phone.
                     rows = page.locator('.tile').evaluate_all(
@@ -128,8 +175,14 @@ with package as apk, sync_playwright() as pw:
         assert page.locator('.lang').all_text_contents() == ['zh','en']
         assert page.locator('.lang[aria-pressed=true]').text_content() == lang
         assert page.locator('.translation p').count() == int(lang == 'en')
+        assert page.evaluate('''() => {
+            const box=s=>document.querySelector(s).getBoundingClientRect()
+            return box('.outfits .symbol').right <= box('.outfits').right &&
+                   box('.outfits').right <= box('.info').left
+        }''')
         # This notice has to travel with the app even when there is no network.
         page.locator('.colophon > button').last.click()
+        assert not page.locator('.outfits').is_visible()
         label = '仅限非商业使用' if lang == 'zh' else 'Non-commercial use only'
         page.locator('.credits summary', has_text=label).click()
         page.locator('.credits pre', has_text='Yining 苡柠').wait_for()
@@ -140,7 +193,7 @@ with package as apk, sync_playwright() as pw:
             page.locator('.credits pre', has_text='Privacy policy').wait_for()
         page.locator('.back').click()
         page.wait_for_selector('.tile')
-    # Preview all 24 illustrations without navigating or changing a lesson.
+    # Preview all 36 outfit and pose combinations without navigating or changing a lesson.
     poses = json.loads((src/'lesson/bao/wardrobe.json').read_text(encoding='utf-8'))['poses']
     assert len(poses) == 12
     for w, h in [(320,568),(360,740),(760,660)]:
@@ -151,7 +204,7 @@ with package as apk, sync_playwright() as pw:
         assert bao.get_attribute('data-outfit') == 'schoolgirl'
         assert bao.get_attribute('data-pose') == 'welcome'
         bao.click()
-        assert page.locator('.baoOption').all_text_contents()[:2] == ['✓  Schoolgirl', 'Red Guard']
+        assert page.locator('.baoOption').all_text_contents() == ['✓  Bao to School', 'Chairman Bao', 'Très Bao']
         assert page.evaluate('''async () => {
             for (const option of document.querySelectorAll('.baoOption')) {
                 const img = new Image()
@@ -180,7 +233,7 @@ with package as apk, sync_playwright() as pw:
         show(5,'zh')
         assert bao.get_attribute('data-outfit') == 'red-guard'
         bao.click()
-        assert page.locator('.baoOption[aria-pressed=true]').inner_text().endswith('红卫兵')
+        assert page.locator('.baoOption[aria-pressed=true]').inner_text().endswith('宝主席')
         assert page.evaluate('Lesson.back()')
         assert not page.locator('dialog').count()
         show(5)
@@ -239,10 +292,12 @@ with package as apk, sync_playwright() as pw:
         }
     }""")
     played = set()
+    played_lines = set()
     delays = []
     for index in range(len(quotes['quotes'])) if args.all_audio else [2]:
         show(index)
         key = quotes['quotes'][index]['id']
+        played_lines.add(key)
         cues = timings[key]['cues']
         page.evaluate("""() => {
             const tiles = Array.from(document.querySelectorAll('.tile'))
@@ -266,8 +321,9 @@ with package as apk, sync_playwright() as pw:
                 page.locator('.line').click()
             assert response.value.ok
             page.wait_for_selector('.tile.lit', timeout=4000)
-            pose = 'class' if chorus else 'slow' if slow else 'read'
+            pose = 'class' if chorus else 'read'
             page.wait_for_selector(f'.lessonEnd .bao[data-pose={pose}]')
+            assert not page.locator('.baoVoice').count()
             assert page.evaluate('window.lessonAudio.preservesPitch')
             assert page.evaluate('window.lessonAudio.playbackRate') == (.7 if slow else 1)
             page.locator('.line',has_text='Play').wait_for()
@@ -279,7 +335,7 @@ with package as apk, sync_playwright() as pw:
                 assert a - .03 <= t <= b + .03, (sound_id, i, t, a, b)
                 delays.append(1000 * (t - a))
             assert not page.locator('.tile.lit').count()
-            assert page.locator('.lessonEnd .bao[data-pose=smile]').count() == 1
+            assert page.locator('.lessonEnd .bao[data-pose=welcome]').count() == 1
             assert not page.locator('.message').inner_text()
         if args.all_audio:
             for i, t in enumerate(lessons[key]):
@@ -322,6 +378,145 @@ with package as apk, sync_playwright() as pw:
     page.locator('.ink', has_text='Listen').wait_for()
     assert page.evaluate('window.lessonAudio.paused && !window.oldTiles.some(t => t.matches(".lit"))')
     assert not page.locator('.message').inner_text()
+    # Explicit playback only. A character, cancellation or replay never
+    # adds a second credit. Also run once with reduced motion disabled.
+    assert page.evaluate("JSON.parse(localStorage['dazibao.bao.lines']).length") == len(played_lines)
+    page.evaluate("localStorage.clear()")
+    page.reload()
+    page.emulate_media(reduced_motion="no-preference")
+    show(2)
+    def record_mouth():
+        # A short syllable can open and close between two Playwright polls.
+        page.evaluate("""() => {
+            const node=document.querySelector('.bao')
+            window.framesSeen=[]
+            window.watchMouth?.disconnect()
+            window.watchMouth=new MutationObserver(()=>{
+                if (node.dataset.mouth) framesSeen.push([node.dataset.mouth,
+                    node.querySelector('.baoVoice .wave')?.getAttribute('transform'),
+                    node.querySelector('.baoVoice .wave')?.style.display, node.dataset.pose])
+            })
+            window.watchMouth.observe(node,{attributes:true,attributeFilter:['data-mouth']})
+        }""")
+
+    record_mouth()
+    page.locator('.line').click()
+    page.locator('.baoVoice').wait_for()
+    page.locator('.line').click()
+    assert not page.locator('.baoVoice').count()
+    assert not page.evaluate("localStorage.getItem('dazibao.bao.lines')")
+    page.locator('.tile').first.click()
+    page.locator('.bao[data-pose=speak] .baoVoice').wait_for()
+    page.locator('.ink', has_text='Listen').wait_for()
+    assert not page.locator('.baoVoice').count()
+    assert not page.evaluate("localStorage.getItem('dazibao.bao.lines')")
+    show(2)
+    record_mouth()
+    page.locator('.line').click()
+    page.locator('.baoEarned').click()
+    assert set(page.evaluate('framesSeen.map(f=>f[0])')) == {'open','closed','round'}
+    assert page.locator('.baoPin:enabled').count() == 2
+    page.locator('[data-clip=blossom]').click()
+    assert page.locator('.baoOption .baoClip').count() == 3
+    for extra in ('beret','shades'):
+        page.locator(f'[data-accessory={extra}]').click()
+    assert page.locator('.baoOption .baoExtras').count() == 3
+    page.locator('.baoOption[data-outfit=may-68]').click()
+    assert page.locator('.bao[data-outfit=may-68][data-beret] .baoExtras').count() == 1
+    # Render the actual clothing sheet. A shifted sleeve can cover a paw
+    # or a prop without changing any element's bounding box.
+    covered = page.locator('.bao').evaluate("""async (node,poses)=>{
+        const coat = new Image()
+        coat.src=getComputedStyle(node,'::after').backgroundImage.slice(5,-2)
+        await coat.decode()
+        if (coat.naturalWidth!==2048 || coat.naturalHeight!==1536) return ['sheet size']
+        const canvas = document.createElement('canvas')
+        canvas.width = canvas.height = 512
+        const ctx = canvas.getContext('2d',{willReadFrequently:true})
+        const points = {
+          welcome:[[120,255]], read:[[151,452],[310,452],[230,446]],
+          slow:[[150,355],[196,369],[285,390],[327,410]],
+          class:[[73,350],[435,370]], copy:[[103,345],[118,298]],
+          speak:[[129,305]], teach:[[122,360],[60,262]],
+          write:[[154,415],[157,375],[348,450],[210,458]],
+          retry:[[244,345]], correct:[[91,375]],
+          complete:[[108,288],[433,288]], smile:[[194,341]]
+        }
+        return poses.filter(({id},i)=>{
+            ctx.clearRect(0,0,512,512)
+            ctx.drawImage(coat,i%4*512,Math.floor(i/4)*512,512,512,0,0,512,512)
+            const rgba=ctx.getImageData(0,0,512,512).data
+            const alpha=(x,y)=>rgba[4*(512*y+x)+3]
+            // All hair above the eyes, then the face between the raised paws.
+            if (rgba.subarray(0,4*512*284).some(v=>v)) return true
+            for(let y=284;y<=326;y++)
+                for(let x=208;x<=316;x++) if(alpha(x,y)) return true
+            return !alpha(282,360) || points[id].some(([x,y])=>alpha(x,y))
+        }).map(p=>p.id)
+    }""", poses)
+    assert not covered, covered
+    def check_icons(outfit, lang):
+        assert page.locator('.mode .miniBao').count() == (3 if has_course else 0)
+        assert page.locator('.line .miniBao').count() == 1
+        assert page.locator('.miniBao').evaluate_all("""(icons,id)=>icons.every(n=>
+            n.dataset.outfit===id && n.hasAttribute('data-beret') &&
+            n.querySelector('.baoExtras') && n.querySelector('.baoClip') &&
+            getComputedStyle(n,'::before').backgroundImage!=='none' &&
+            n.closest('[aria-hidden=true]'))""", outfit)
+        assert page.locator('button[data-symbol]').evaluate_all("""(buttons,lang)=>buttons.every(b=>
+            b.title && b.title===b.getAttribute('aria-label') &&
+            (b.dataset.mode ? b.title===DAZIBAO_UI[lang][b.dataset.mode] &&
+              b.querySelector('.modeLabel').innerText===b.title && b.querySelector('.modeLabel').offsetWidth>0 :
+              b.querySelector('.symbol') && b.title===b.querySelector('.spokenLabel').textContent))""", lang)
+    check_icons('may-68','en')
+    page.locator('.choice input').first.check()
+    record_mouth()
+    page.locator('.line').click()
+    page.locator('.bao[data-pose=read] .baoVoice').wait_for()
+    page.locator('.bao[data-pose=welcome]').wait_for()
+    assert set(page.evaluate('framesSeen.map(f=>f[0])')) == {'open','closed','round'}
+    assert set(page.evaluate('framesSeen.map(f=>f[3])')) == {'read'}
+    assert not page.locator('.baoEarned').count()
+    assert page.evaluate("JSON.parse(localStorage['dazibao.bao.lines'])") == ['q03']
+    page.locator('.bao').click()
+    page.locator('.baoOption[data-outfit=red-guard]').click()
+    page.reload()
+    show(2, 'zh')
+    check_icons('red-guard','zh')
+    assert page.locator('.bao[data-outfit=red-guard] .baoClip').count() == 1
+    page.locator('.choice input').last.check()
+    record_mouth()
+    page.locator('.line').click()
+    page.locator('.bao[data-pose=class] .baoVoice').wait_for()
+    page.locator('.bao[data-pose=welcome]').wait_for()
+    wave = page.evaluate("framesSeen.filter(f=>f[2]==='').map(f=>f[1])")
+    assert 'rotate(14 405 344)' in wave and len(wave) <= 3, wave
+    assert not page.locator('.baoVoice,.baoEarned').count()
+    page.locator('.bao').click()
+    assert '梅花' in page.locator('.baoClipTitle').inner_text()
+    assert page.locator('.baoToggle[aria-pressed=true]').count() == 2
+    assert '1 / 25' in page.locator('.baoHint').inner_text()
+    page.keyboard.press('Escape')
+
+    # Use the same finish event as the media player for the other milestones.
+    # A picker that is already open must show newly available clips.
+    page.evaluate("""async () => {
+        const wardrobe=await (await fetch('bao/wardrobe.json')).json()
+        window.sample=Bao.mount(document.body,wardrobe,
+            {lang:'en', ui:DAZIBAO_UI.en, base:location.href})
+        sample.open()
+    }""")
+    for n, line in enumerate(quotes['quotes'], 1):
+        page.evaluate('id=>sample.finish(id)', line['id'])
+        count = len(set([q['id'] for q in quotes['quotes'][:n]]+['q03']))
+        assert page.locator('.baoPin:enabled').count() == sum(
+            count>=goal for goal in [0,1,5,10,15,25])
+    page.locator('[data-clip=crown]').click()
+    assert 'Gold crown' in page.locator('.baoClipTitle').inner_text()
+    page.locator('[data-clip=none]').click()
+    assert not page.locator('.baoClip').count()
+    page.keyboard.press('Escape')
+    print('Mouth frames, stop, one Class wave, unique lines, five unlocks and saved clip passed')
     assert not errors, errors
     print('Chromium with', 'APK assets' if apk else 'local files',
           'passed 25 lessons, both languages, voice credits, Bao placement, reduced motion, writing, focus, character audio and timed highlights in 4 playback modes')

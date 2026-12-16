@@ -1,20 +1,22 @@
 /* Keep the paper and the tone colours when a browser automatically darkens pages.
    The book keeps its own theme. System high-contrast settings still apply. */
-:root {--paper:#f2e8d5}
+:root {--paper:var(--poster-paper)}
 :root:has(#today:not([hidden])), :root:has(#today:not([hidden])) body {
   color-scheme:only light;
   background-color:var(--paper);
 }
+/* Woodcut poster: cream paper, vermilion, black ink, hard print shadows.
+   The colours come from bao.css. Torn edges come from torn.js. */
 .press {
-  --ink:#171516; --red:#b51b22; --muted:#625b52;
-  --cjk:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --ink:var(--poster-ink); --red:var(--poster-red); --muted:var(--poster-muted);
+  --gold:var(--poster-gold); --fibre:var(--poster-fibre); --cjk:var(--poster-cjk);
   background:var(--paper); color:var(--ink); color-scheme:light; color-scheme:only light;
   height:100vh; overflow:auto; font:16px/1.35 Arial, sans-serif;
   background-image:url('paper.svg'); text-align:start;
-  -webkit-tap-highlight-color:rgba(181,27,34,.10);
+  -webkit-tap-highlight-color:rgba(193,33,26,.12);
 }
 .press *, .press { box-sizing:border-box; border-radius:0 }
-.press [hidden] {display:none}
+.press [hidden] {display:none!important}
 .press button {cursor:pointer;font:inherit;color:inherit;background:none;border:0;padding:0;min-height:44px}
 .press button:disabled {opacity:.3;cursor:default}
 .press :focus-visible {outline:3px solid #244d68;outline-offset:3px}
@@ -24,60 +26,107 @@
 .press .mast {border-bottom:4px solid;padding-bottom:12px}
 .press .brand {margin-inline-end:auto;gap:8px;pointer-events:none}
 .press .brand b {font:900 24px/1 var(--cjk);letter-spacing:1px}
-.press .seal {background:var(--red);color:var(--paper);font:26px/36px sans-serif;text-align:center;width:36px;transform:rotate(-5deg);clip-path:polygon(2% 2%,99% 0,97% 98%,0 100%)}
+.press .seal {background:var(--red);color:var(--fibre);font:26px/36px sans-serif;text-align:center;width:36px;transform:rotate(-5deg);clip-path:polygon(2% 2%,99% 0,97% 98%,0 100%);box-shadow:none}
 .press .latin,.press .plain,.press .lang,.press .heading strong,.press .facts span,.press .subhead strong {font:bold 12px/1.4 Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
 .press .latin {align-self:end;margin-bottom:4px;letter-spacing:2px}
 .press .plain {padding:0 4px;letter-spacing:.8px}
-.press .languages {display:flex;gap:4px}
-.press .lang {position:relative;width:44px;letter-spacing:.8px}
-.press .lang::before {content:"";position:absolute;inset:8px 0;border:1px solid #998c79}
-.press .lang[aria-pressed=true] {background:linear-gradient(var(--red),var(--red)) center/100% 28px no-repeat;color:#fffaf0}
-.press .lang[aria-pressed=true]::before {border-color:var(--red)}
+.press .languages {display:flex;gap:6px}
+.press .lang {width:44px;min-height:32px;margin:6px 0;letter-spacing:.8px;--torn-fill:var(--paper);--torn-edge:#8f8370;border:1px solid #8f8370}
+.press .lang[aria-pressed=true] {background:var(--red);color:var(--fibre);--torn-fill:var(--red);--torn-edge:var(--ink)}
 .press .x {font-size:24px;width:40px}
+/* The headline is a torn red banner with cream type, as on the posters. */
 .press .headline,.press .subhead {justify-content:space-between;flex-wrap:wrap;margin:24px 0}
-.press .heading h1 {display:inline-block;font:900 44px/1.15 var(--cjk);letter-spacing:2px;transform:rotate(-1.5deg);color:var(--red);margin:0 0 6px;text-shadow:1px 1px var(--paper),2px 2px #caa28b}
-.press .heading strong {display:block}
+.press .heading h1 {
+  display:inline-block;font:900 40px/1.12 var(--cjk);letter-spacing:3px;color:var(--fibre);
+  background:var(--red);padding:5px 16px 8px 14px;margin:0 0 6px -4px;transform:rotate(-1.5deg);
+  --torn-fill:var(--red);--torn-dx:4px;--torn-dy:4px
+}
+/* A strip of black tape, a small nod to graffiti stickers. */
+.press .heading strong {display:table;background:var(--ink);color:var(--fibre);padding:2px 8px;margin:2px 0 0 6px;transform:rotate(1deg)}
 .press .dates {gap:4px;font:bold 14px monospace}
 .press .arrow {font:26px Arial;width:40px}
+/* Each character is a type block: thick ink base, printed red when it sounds. */
 .press .tiles {display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:12px;min-height:120px;padding:12px 0}
 .press .clause {display:flex;flex-wrap:wrap;justify-content:center;gap:inherit;max-width:100%}
 .press .word {display:flex;gap:4px;align-items:end}
-.press .tile {font-size:16px;flex-shrink:0;min-width:64px;padding:8px 4px 12px;border:1px solid #b6a992;border-bottom:3px solid var(--ink);background:#fffaf240;transition:transform .14s ease-out}
+.press .tile {font-size:16px;flex-shrink:0;min-width:64px;padding:8px 4px 12px;border:2px solid var(--ink);border-bottom-width:4px;background:#fffcf35c;transition:transform .14s ease-out,background-color .14s}
 .press .tile span {font-weight:bold;display:block;font-size:1em;line-height:1.5}
 .press .tile b {font:900 2.5em/1.3 var(--cjk)}
 .press .punct {width:8px;margin-inline-start:-4px;padding-bottom:12px}
 .press .tone1 {color:#b51b22}
 .press .tone2 {color:#244d68}
 .press .tone3 {color:#36583a}
-.press .tone4 {color:#171516}
-.press .tone0 {color:#625b52}
-.press .tile:hover:not(:disabled),.press .tile.lit {background:#fff9ed;transform:translateY(-4px);text-decoration:none;border-color:var(--red);box-shadow:0 4px var(--red)}
-.press .tile.lit b {color:var(--red)}
+.press .tone4 {color:#19140f}
+.press .tone0 {color:#5f574d}
+.press .tile:hover:not(:disabled):not(.lit) {background:var(--fibre);transform:translateY(-4px);text-decoration:none;border-color:var(--red);box-shadow:3px 3px var(--red)}
+.press .tile.lit {background:var(--red);border-color:var(--ink);transform:translateY(-4px);box-shadow:3px 3px var(--ink)}
+.press .tile.lit :is(span,b) {color:var(--fibre)}
 .press .hint,.press .sandhi,.press .translation small {color:var(--muted);font-size:14px}
 .press .hint {text-align:center;margin:4px 0 28px}
-.press .translation {border-inline-start:5px solid var(--red);padding:0 64px 0 16px;position:relative;margin:0 0 28px;user-select:text}
+/* Say it: the tiles show English sound-alikes instead of pinyin. */
+.press .tile .sound {display:none}
+.press .saying .tile.hasSound .py {display:none}
+.press .saying .tile .sound {display:flex;align-items:center;justify-content:center;gap:1px;font-size:.88em;letter-spacing:-.1px}
+.press .tile .sound .toneShape {width:12px;height:11px;stroke-width:3}
+.press .tile.changed :is(.py,.sound) {box-shadow:inset 0 -3px var(--gold)}
+.press .tile.lit.changed :is(.py,.sound) {box-shadow:none}
+.press .headline .side {display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.press .say {display:flex;align-items:center;gap:6px}
+.press .saySyl {display:inline-flex;align-items:center;gap:1px;font-weight:bold;letter-spacing:.2px}
+.press .toneShape {width:17px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.press .sayToggle {display:inline-flex;white-space:nowrap;align-items:center;gap:8px;min-height:34px;padding:0 12px 0 8px;
+  font:bold 11px/1 Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;border:2px solid var(--ink);--torn-fill:var(--paper)}
+.press .sayToggle b {font:900 10px/1 Arial;letter-spacing:.5px;padding:3px 4px;background:var(--ink);color:var(--fibre)}
+.press .sayToggle[aria-pressed=true] {background:var(--ink);color:var(--fibre);--torn-fill:var(--ink);--torn-edge:var(--red)}
+.press .sayToggle[aria-pressed=true] b {background:var(--gold);color:var(--ink)}
+.press .sayHelp {display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;min-width:34px;padding:0 4px;
+  font:bold 11px/1 Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase}
+.press .sayHelp b {width:26px;height:26px;background:var(--gold);color:var(--ink);clip-path:var(--poster-burst);font:900 13px/26px Arial;text-align:center;letter-spacing:0}
+.press .sayHelp:hover b {background:var(--red);color:var(--fibre)}
+.press .sayHelp:hover {text-decoration:none}
+.press .readLine {display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px}
+.press .sayCard {display:flex;align-items:center;gap:4px}
+.press .sayCard .sayHelp {min-height:28px;min-width:28px;padding:0;flex:none}
+.press .sayCard .sayHelp b {width:22px;height:22px;font-size:12px;line-height:22px}
+.press .sayCard .saySyl {font-size:17px}
+.press .translation {border-inline-start:6px solid var(--red);padding:0 72px 0 16px;position:relative;margin:0 0 28px;user-select:text}
 .press .translation p {font: bold 24px/1.25 Georgia,serif;margin:0 0 6px}
-.press .translation .copy {position:absolute;inset-inline-end:0;top:0;max-width:88px;overflow-wrap:anywhere}
+.press .translation .copy {position:absolute;inset-inline-end:0;top:0;min-height:34px;padding:0 10px;--torn-fill:var(--paper);border:2px solid var(--ink);max-width:88px;overflow-wrap:anywhere}
 .press .controls {gap:16px;flex-wrap:wrap}
+.press .actions .controls {gap:10px;align-items:stretch}
+.press .line {flex:1 1 124px;min-width:0}
+.press .actions .choice {flex:none}
 .press .red,.press .ink,.press .outline {font-weight:bold;padding:10px 20px;min-height:48px}
-.press .red {background:var(--red);color:#fffaf0;box-shadow:3px 3px var(--ink)}
-.press .ink {background:var(--ink);color:var(--paper)}
-.press .outline {border:2px solid}
-.press .choice {gap:6px;cursor:pointer;font-size:14px;font-weight:bold;min-height:44px}
+/* Torn strips. Without torn.js they stay printed rectangles. */
+.press .red {background:var(--red);color:var(--fibre);box-shadow:3px 3px var(--ink);--torn-fill:var(--red);--torn-dx:3px;--torn-dy:3px}
+.press .ink {background:var(--ink);color:var(--paper);box-shadow:3px 3px var(--red);--torn-fill:var(--ink);--torn-edge:var(--red);--torn-dx:3px;--torn-dy:3px}
+.press .outline {border:2px solid;--torn-fill:var(--paper)}
+.press .red:hover:not(:disabled),.press .ink:hover:not(:disabled) {--torn-dx:4px;--torn-dy:5px}
+.press .choice {position:relative;gap:6px;cursor:pointer;font-size:14px;font-weight:bold;min-height:48px;padding:0 14px;border:2px solid var(--ink);--torn-fill:var(--paper)}
+.press .saying .sandhi {display:none}
+.press .choice:has(input:checked) {background:var(--ink);color:var(--fibre);--torn-fill:var(--ink);--torn-edge:var(--red)}
+.press .choice:has(input:focus-visible) {outline:3px solid #244d68;outline-offset:3px}
+/* The box stays for keyboards and screen readers. The torn stamp shows the state. */
+@supports selector(:has(*)) {
+  .press .choice input {position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+}
 .press input {margin:0;accent-color:var(--red);width:18px;height:18px}
 .press .sandhi,.press .score {margin:16px 0 0}
-.press .colophon {margin-top:auto;justify-content:space-between;border-top:1px solid var(--ink)}
+.press .colophon {margin-top:auto;justify-content:space-between;border-top:4px solid var(--ink)}
+.press .footTools {display:flex;margin-inline-start:auto}
+.press .colophon .plain {width:44px;display:grid;place-items:center}
+.press .colophon .plain:hover {color:var(--red)}
 .press .panel {padding-bottom:20px}
 .press .message:not(:empty) {padding:12px;color:var(--red);font-weight:bold}
 .press .study {display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:8px 0 24px}
-.press .grid {aspect-ratio:1;position:relative;border:2px solid var(--ink);background:#fffaf255;cursor:pointer}
+.press .grid {aspect-ratio:1;position:relative;border:2px solid var(--ink);background:#fffcf366;cursor:pointer;box-shadow:4px 4px var(--ink)}
 .press .grid.writing {touch-action:none;cursor:crosshair}
 .press .grid:before,.press .grid:after {content:"";position:absolute;inset:50% 0 0;border-top:1px dashed #b78071;pointer-events:none}
 .press .grid:after {inset:0 0 0 50%;border-top:none;border-left:1px dashed #b78071}
 .press .grid svg {position:absolute;inset:0;z-index:1;width:100%;height:100%}
 .press .steps {fill:var(--red);transform:scale(.84)}
 .press .profile {display:grid;grid-template-columns:minmax(0,1fr) 49%;align-items:center;gap:8px;
-  border-bottom:1px solid #998c79;margin-bottom:16px}
+  border-bottom:2px solid var(--ink);margin-bottom:16px}
 .press .definition {padding:4px 0 10px}
 .press .reading {font:bold clamp(36px,5.6vw,52px)/1.1 Georgia,serif;overflow-wrap:anywhere}
 .press .meaning {font:21px/1.25 Georgia,serif;margin:4px 0 12px;overflow-wrap:anywhere}
@@ -85,14 +134,33 @@
 .press .facts span {font-size:11px;letter-spacing:1px}
 .press .facts b {font:bold 22px/1.35 var(--cjk);display:block}
 .press .profile .bao {width:100%;align-self:end}
-.press .notes .controls {gap:12px 8px}
+.press .notes .controls {gap:12px 10px}
 .press .notes button {padding:8px 12px;flex:auto}
-.press .notes .wide {flex-basis:100%}
 .press .score {min-height:24px;font-weight:bold}
 .press .credits {overflow-wrap:anywhere}
 .press summary {cursor:pointer;padding:12px 0;border-bottom:1px solid}
 .press pre {white-space:pre-wrap;user-select:text}
+/* Popups inside the lesson: a torn poster sheet with a red banner. */
+.press dialog.sayBox {
+  width:min(520px,calc(100% - 40px));max-height:calc(100% - 48px);margin:auto;padding:0;border:0;
+  overflow:visible;background:transparent;color:var(--ink);color-scheme:only light
+}
+.press dialog[open].sayBox {display:flex;flex-direction:column}
+.press dialog::backdrop {background:#19140fa8}
+.press .sayHead {display:flex;align-items:center;justify-content:space-between;margin:20px 18px 0 14px}
+.press .sayHead h2 {margin:0;font:900 22px/1.2 var(--cjk);color:var(--fibre);background:var(--red);padding:5px 14px;transform:rotate(-1deg)}
+.press .sayBody {padding:6px 22px 28px;overflow:auto;overscroll-behavior:contain;font:15px/1.45 Arial,sans-serif}
+.press .sayBody h3 {font:bold 11px/1.4 Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;margin:16px 0 6px;padding-bottom:4px;border-bottom:2px solid var(--ink)}
+.press .sayTone {display:grid;grid-template-columns:24px 104px 1fr;gap:8px;align-items:baseline;margin:6px 0}
+.press .sayTone .toneShape {align-self:center;width:20px;height:18px}
+.press .sayTone span,.press .sayTip > span:last-child {color:var(--ink)}
+.press .sayTip {margin:8px 0;display:flex;flex-direction:column;gap:2px}
+.press .sayExample {font-weight:bold}
+.press .sayExample b {font:900 18px/1.2 var(--cjk);margin-inline-end:8px}
+.press .sayExample .saySyl {min-height:0;display:inline-flex}
+.press .sayNote {color:var(--muted);font-size:13px;margin:18px 0 0}
 [dir=rtl] .press .dates {direction:ltr}
+[dir=rtl] .press .headline .side {align-items:flex-start}
 [dir=rtl] .press .translation {padding:0 16px 0 88px}
 @media (max-width:630px) {
   .press .sheet {padding:12px 16px 4px}
@@ -108,7 +176,6 @@
   .press .translation p {font-size:21px}
   .press .translation {padding-inline-end:80px}
   .press .controls {gap:4px 20px}
-  .press .line {width:calc(100% - 3px)}
   .press .study {display:block;padding:0}
   .press .grid {width:min(72vw,32vh);margin:auto}
   .press .notes {max-width:410px;margin:0 auto;padding-top:8px}
@@ -120,13 +187,13 @@
 }
 @media(prefers-reduced-motion:reduce) { .press .tile {transition:none;transform:none!important} }
 .press .panel.lesson {display:flex;flex-direction:column;flex:1 0 auto;padding-bottom:0}
-.press .lessonEnd {display:flex;flex:1 0 auto;align-items:flex-start;gap:12px}
-.press .actions {flex:1;min-width:0;padding-bottom:12px}
+.press .lessonEnd {display:flex;flex:1 0 auto;align-items:flex-start;gap:12px;overflow-x:clip}
+.press .actions {container-type:inline-size;flex:1;min-width:0;padding-bottom:12px}
 /* Keep the same footer crop across outfits and poses. */
 .press .lessonEnd .bao {width:156px;aspect-ratio:8/7;align-self:flex-end;margin-right:7%;transform-origin:right bottom}
 @keyframes bao-rise {from {transform:translateY(100%)}}
 @media (prefers-reduced-motion:no-preference) {
-  .press .lessonEnd .arrive::before {animation:bao-rise .36s cubic-bezier(.22,.75,.32,1)}
+  .press .lessonEnd .arrive::before,.press .lessonEnd .arrive::after,.press .lessonEnd .arrive :is(.baoClip,.baoExtras,.baoUniform) {animation:bao-rise .36s cubic-bezier(.22,.75,.32,1)}
 }
 [dir=rtl] .press .lessonEnd {flex-direction:row-reverse}
 @media (max-width:630px) {
@@ -150,7 +217,7 @@
 }
 @media (max-width:470px) {
   .press .lessonEnd .bao {width:clamp(88px,29vw,124px);margin-right:0}
-  .press .actions .controls {gap:4px 12px}
+  .press .actions .controls {gap:6px 8px}
   .press .line {padding-inline:8px;overflow-wrap:anywhere}
 }
 @media (max-width:470px) and (min-height:660px) {
@@ -162,7 +229,7 @@
 @media (max-width:470px) and (max-height:610px) {
   .press .headline {margin:10px 0}
   .press .hint {margin-bottom:16px}
-  .press .translation {margin-bottom:16px}
+  .press .translation {margin-bottom:12px}
   .press .tiles {min-height:100px;padding:4px 0}
 }
 /* Keep the words and clauses together at the desktop window's normal size. */
@@ -203,11 +270,70 @@
 }
 @media (max-width:630px) and (max-height:760px) {
   .press .long .headline {margin:8px 0}
+  .press .long .tile {padding-block:2px}
   .press .long .tile b {line-height:1.15}
   .press .long .translation p {font-size:18px}
-  .press .long .actions .controls {gap:0 12px}
 }
 /* Leave room for six full-size tiles on narrow phones. */
 @media (max-width:340px) {
-  .press .extended .tiles {margin-inline:-6px;column-gap:6px}
+  .press .lesson .tiles {margin-inline:-6px;column-gap:6px}
+  .press .heading h1 {font-size:26px;letter-spacing:1px;padding:3px 10px 5px}
+  .press .arrow {width:28px}
 }
+/* Short sound-alikes keep the tiles as narrow as their pinyin. */
+@media (max-width:630px) {
+  .press .saying .tile .sound {flex-direction:column-reverse;font-size:11px;letter-spacing:-.2px}
+  .press .tile .sound span {line-height:1.1}
+  .press .tile .sound .toneShape {width:11px;height:8px}
+}
+
+/* Each stamp is a non-interactive illustration inside a labelled control. */
+.press .spokenLabel {
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip-path:inset(50%);white-space:nowrap;border:0
+}
+.press .emblem {
+  display:flex;align-items:center;justify-content:center;gap:6px;pointer-events:none;
+  line-height:1;height:100%
+}
+.press .miniBao {
+  display:block;position:relative;width:38px;aspect-ratio:1;flex:none;
+  isolation:isolate;overflow:hidden
+}
+.press .symbol {
+  display:block;flex:none;width:24px;height:24px;stroke:currentColor;fill:none;
+  stroke-linecap:round;stroke-linejoin:round;stroke-width:2.1
+}
+.press [data-symbol]:hover {text-decoration:none}
+.press button.plain[data-symbol] {min-width:44px}
+.press .colophon .info {margin-left:0}
+.press .colophon .outfits[data-symbol] {width:80px}
+.press .colophon .outfits .symbol {width:23px}
+.press .colophon .outfits .miniBao {width:35px}
+.press .notes .controls button[data-symbol] {flex:1 1 0;min-width:0;padding:2px 0}
+.press .notes .controls .ink .miniBao,.press .red .miniBao {
+  filter:drop-shadow(1px 0 #fff2dd) drop-shadow(-1px 0 #fff2dd) drop-shadow(0 -1px #fff2dd)
+}
+.press .controls .line {padding:3px 12px;min-width:min(100%,120px)}
+/* Keep Slow and Class together when Bao leaves room for only two buttons. */
+@container (max-width:279px) {
+  .press .actions .line {flex-basis:100%}
+  .press .actions .choice {flex:1;justify-content:center;padding-inline:6px}
+}
+.press .line .emblem {gap:12px}
+.press .controls .choice .miniBao {width:35px}
+.press .choice .emblem {gap:2px}
+.press .choice .symbol {width:18px;height:18px}
+.press [data-symbol=copied] {color:var(--red)}
+.press [data-symbol=stop] .symbol {width:26px;height:26px}
+@media (max-width:380px) {
+  .press .notes .controls .miniBao {width:33px}
+  .press .notes .controls .emblem {gap:3px}
+  .press .notes .controls .symbol {width:22px;height:22px}
+}
+
+/* Keep the book and both paws above the footer. Apply the same crop to
+   the master sprite, the clothing and each animated layer. */
+.press .lessonEnd .bao[data-pose=read]::before,
+.press .lessonEnd .bao[data-pose=read]::after,
+.press .lessonEnd .bao[data-pose=read] > svg {width:89.5%;left:5.25%}

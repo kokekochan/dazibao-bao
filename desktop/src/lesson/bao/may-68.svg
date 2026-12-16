@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2048 1536" width="2048" height="1536">
+  <title>Très Bao · Grey herringbone blazer and burgundy turtleneck</title>
+  <!-- Clothing only. Each cell fits the matching 512-unit Schoolgirl pose. -->
+  <defs>
+    <pattern id="tweed" width="14" height="10" patternUnits="userSpaceOnUse">
+      <rect width="14" height="10" fill="#665f59"/>
+      <path d="M0 1 L7 8 L14 1" stroke="#79756d" stroke-width="2.5" fill="none"/>
+      <path d="M7 0 V10" stroke="#56534c" stroke-width="1.5"/>
+    </pattern>
+    <style>
+      .coat {fill:url(#tweed);stroke:#110e0b;stroke-width:9;stroke-linejoin:round;stroke-linecap:round}
+      .fold {stroke:#141216;stroke-width:6;fill:none;stroke-linecap:round}
+    </style>
+    <g id="body">
+      <path class="coat" d="M197 358 Q237 337 267 341 Q308 339 349 358 Q331 422 361 490 L363 496 H168 Q204 431 197 358Z"/>
+      <path d="M211 357 L234 340 L306 340 L336 359 L283 496 H241Z" fill="#6c1f24" stroke="#170e0e" stroke-width="8"/>
+      <path d="M217 341 Q266 354 321 340 L318 366 Q269 382 221 367Z" fill="#81272a" stroke="#160e0e" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M226 374 Q263 388 302 377 Q263 394 230 381Z" fill="#491619"/>
+      <path d="M218 342 L188 366 L213 376 L189 384 L245 471 L235 391Z M322 342 L352 365 L327 376 L349 385 L278 472 L302 392Z" fill="#78736d" stroke="#15110f" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M200 390 L234 443 M337 391 L293 444" stroke="#a8a195" stroke-width="3" fill="none"/>
+      <path d="M313 426 L333 423" stroke="#201d19" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="hip">
+      <path class="coat" d="M341 353 Q388 367 412 414 Q428 448 387 478 L358 451 L368 436 Q347 432 328 408"/>
+      <path class="fold" d="M364 436 L386 432 M355 417 Q377 400 399 400"/>
+    </g>
+    <g id="bent">
+      <path class="coat" d="M204 354 Q177 358 149 382 L134 367 Q113 359 94 380 Q107 457 161 440 Q184 435 212 418"/>
+      <path class="fold" d="M149 382 L153 403 M103 393 Q120 374 144 378"/>
+    </g>
+    <clipPath id="book"><path d="M50 326 H418 V467 H344 Q352 425 321 426 L329 388 L313 381 Q270 378 231 402 Q193 375 153 378 L137 386 L146 424 Q119 428 124 470 H50Z M126 482 Q153 492 173 475 L230 493 L287 475 Q313 491 342 481 L345 502 H122Z"/></clipPath>
+    <clipPath id="point"><path d="M210 326 H437 V423 L399 432 Q389 419 366 417 Q346 399 327 391 L285 379 Q263 376 270 392 Q274 397 293 401 Q282 437 321 439 Q332 469 356 478 L390 487 V506 H67 V399 Q86 399 107 405 Q201 451 209 355Z"/></clipPath>
+    <clipPath id="paper"><path d="M42 331 H126 L148 383 Q123 397 128 416 L60 453Z M152 331 H423 V393 L369 411 Q337 419 319 435 L312 449 H198 L178 393Z"/></clipPath>
+    <!-- Leave the paw in front of the collar even when the head tilts. -->
+    <clipPath id="chin"><path d="M142 303 H213 Q227 343 215 362 Q236 372 255 376 Q280 364 277 303 H413 V510 H142Z"/></clipPath>
+    <clipPath id="cheek"><path d="M64 355 L99 354 L147 367 L162 339 L174 326 H442 V507 H64Z"/></clipPath>
+    <clipPath id="smiling"><path d="M92 303 H163 Q177 343 165 364 L201 377 Q229 343 213 303 H363 V510 H92Z"/></clipPath>
+    <g id="folded">
+      <path class="coat" d="M221 356 Q168 368 172 435 L206 454 L225 402 M365 354 Q398 364 392 445 L326 442 L333 378"/>
+      <use xlink:href="#body" transform="translate(5) scale(1.05 1)"/>
+      <path class="coat" d="M392 442 Q378 511 220 466 L231 431 Q340 411 392 442Z"/>
+      <path class="coat" d="M215 365 Q239 373 261 377 Q249 492 197 456 Q177 440 215 365Z"/>
+      <path class="fold" d="M211 380 L257 393 M345 430 L338 476"/>
+    </g>
+  </defs>
+  <g id="welcome" transform="translate(0 0)">
+    <use xlink:href="#hip"/>
+    <path class="coat" d="M207 358 Q170 346 126 316 L87 354 Q122 419 212 421"/>
+    <path class="fold" d="M113 378 Q137 366 142 336 M149 384 L167 360"/>
+    <use xlink:href="#body"/>
+  </g>
+  <g id="read" transform="translate(512 0)" clip-path="url(#book)">
+    <path class="coat" d="M174 351 Q113 353 95 433 L120 462 H347 L381 428 Q365 357 312 349Z"/>
+    <use xlink:href="#body" transform="translate(-59 5) scale(1.09 .99)"/>
+    <path d="M124 471 H344 V496 H124Z" fill="url(#tweed)" stroke="#110e0b" stroke-width="8"/>
+  </g>
+  <g id="slow" transform="translate(1024 0)" clip-path="url(#point)">
+    <path class="coat" d="M209 353 L192 357 Q204 408 121 408 L99 402 Q122 481 203 441Z M333 352 Q381 357 402 429 L362 450 L322 406"/>
+    <use xlink:href="#body"/>
+    <path d="M398 430 Q384 418 366 417 Q346 399 327 391 L285 379 Q263 376 270 392 Q274 397 293 401 Q282 437 321 439 Q332 469 356 478" fill="none" stroke="#120e0c" stroke-width="7"/>
+    <path d="M166 416 Q204 404 209 356" fill="none" stroke="#120e0c" stroke-width="6"/>
+  </g>
+  <g id="class" transform="translate(1536 0)">
+    <path class="coat" d="M183 355 Q147 352 115 370 L105 362 Q74 356 64 379 Q76 452 177 434Z M305 354 Q342 350 375 364 L397 354 Q418 357 424 386 Q388 452 299 429Z"/>
+    <path class="fold" d="M83 405 Q83 381 113 376 M385 364 Q404 377 402 404"/>
+    <use xlink:href="#body" transform="translate(-24)"/>
+  </g>
+  <g id="copy" transform="translate(0 512)">
+    <use xlink:href="#hip"/><use xlink:href="#bent"/><use xlink:href="#body"/>
+  </g>
+  <g id="speak" transform="translate(512 512)" clip-path="url(#cheek)">
+    <use xlink:href="#hip" transform="translate(-25)"/><use xlink:href="#body" transform="translate(-25 9) scale(1 .982)"/>
+    <path class="coat" d="M171 351 L155 372 L150 358 Q119 343 99 350 Q47 431 136 428 L177 425 Q178 391 149 363"/>
+    <path class="fold" d="M87 371 Q115 376 129 391 M93 350 Q134 363 148 368"/>
+  </g>
+  <g id="teach" transform="translate(1024 512)">
+    <use xlink:href="#hip"/><use xlink:href="#bent" transform="translate(10 5)"/><use xlink:href="#body" transform="translate(6 -2)"/>
+  </g>
+  <g id="write" transform="translate(1536 512)" clip-path="url(#paper)">
+    <path class="coat" d="M184 355 Q121 351 96 408 L146 429 L199 402 M309 351 Q363 357 380 420 L316 447 L300 411"/>
+    <use xlink:href="#body" transform="translate(-20 6)"/>
+  </g>
+  <g id="retry" transform="translate(0 1024)" clip-path="url(#chin)">
+    <use xlink:href="#folded"/>
+  </g>
+  <g id="correct" transform="translate(512 1024)">
+    <use xlink:href="#hip" transform="translate(-23)"/>
+    <path class="coat" d="M176 349 Q154 349 131 371 L122 405 L83 413 Q117 480 177 422Z"/>
+    <use xlink:href="#body" transform="translate(-23)"/>
+  </g>
+  <g id="complete" transform="translate(1024 1024)">
+    <path class="coat" d="M224 348 L149 298 Q118 308 104 329 Q154 402 215 428 M323 351 L406 299 Q430 301 444 328 Q387 402 331 430"/>
+    <path class="fold" d="M132 354 Q145 330 177 318 M375 319 Q407 333 413 356"/>
+    <use xlink:href="#body" transform="translate(2 2)"/>
+  </g>
+  <g id="smile" transform="translate(1536 1024)" clip-path="url(#smiling)">
+    <use xlink:href="#folded" transform="translate(-50 1)"/>
+  </g>
+</svg>

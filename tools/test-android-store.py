@@ -45,7 +45,7 @@ def tap(node):
 
 def test():
     # The runner starts the app only after it has installed the universal APK.
-    wait_for("Select a character")
+    wait_for("Play the line")
     tile = wait_for(r"^[\u3400-\u9fff]\s+[a-züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+")
     screen("01-lesson")
     tap(tile)
@@ -55,7 +55,7 @@ def test():
     wait_for("mistakes")
     screen("03-writing")
     adb("shell", "input", "keyevent", "KEYCODE_BACK")
-    wait_for("Select a character")
+    wait_for("Play the line")
     tap(wait_for("credits"))
     wait_for("privacy policy")
     screen("04-credits")
@@ -63,7 +63,7 @@ def test():
 
 
 def test_internal():
-    wait_for("Select a character")
+    wait_for("Play the line")
     tap(wait_for(r"^Chapters\b"))
     screen_after = wait_for("Start reading")
     screen("05-chapters")
@@ -83,7 +83,7 @@ def test_internal():
     wait_for(r"1\s*/\s*1,?604")
     adb("shell", "am", "force-stop", package)
     adb("shell", "am", "start", "-W", "-n", package + "/app.dazibao.QuoteActivity")
-    wait_for("Select a character")
+    wait_for("Play the line")
     tap(wait_for(r"^Characters\b"))
     wait_for(r"1\s*/\s*1,?604")
     tap(wait_for(r"^Chapters\b"))

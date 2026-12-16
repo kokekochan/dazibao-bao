@@ -18,7 +18,15 @@ function checkWardrobe() {
     assert.ok(item.en?.trim() && item.zh?.trim(), item.id+" needs both labels")
     assert.ok(!("image" in item), "Image data belongs only in offline exports")
   }
-  for (const {id} of outfits) {
+  for (const {id,base} of outfits) {
+    if (base) {
+      assert.ok(outfits.some(o=>o.id===base && !o.base), id+" needs a base outfit")
+      const drawing = readFileSync(new URL("bao/"+id+".svg",root),"utf8")
+      assert.ok(drawing.includes('viewBox="0 0 2048 1536"'),id)
+      poses.forEach((p,i)=>assert.ok(drawing.includes('id="'+p.id+'" transform="translate('+
+        (i%4)*512+' '+Math.floor(i/4)*512+')"'),id+" missing "+p.id))
+      continue
+    }
     const sheet = readFileSync(new URL("bao/"+id+".webp",root))
     // The encoder writes one transparent VP8X canvas, never an animated WebP.
     assert.equal(sheet.toString("ascii",8,16), "WEBPVP8X", id)

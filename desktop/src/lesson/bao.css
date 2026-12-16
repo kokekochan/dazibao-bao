@@ -1,50 +1,170 @@
+/* Poster colours. The lesson, the listening page and the popups share them.
+   Woodcut poster: cream paper, vermilion, black ink. Gold is the one small
+   accent, as in the flag star and the SEGA-style badges. Use it sparingly. */
+:root {
+  --poster-paper:#f1e7d0; --poster-red:#c1211a; --poster-ink:#19140f;
+  --poster-gold:#f2b705; --poster-fibre:#fffcf3; --poster-muted:#5f574d;
+  --poster-cjk:"Noto Sans CJK SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  /* A 12-point burst: the poster sun with the shape of a Sonic CD emblem. */
+  --poster-burst:polygon(50% 0,58% 20.1%,71% 13.6%,71.9% 28.1%,93.3% 25%,79.9% 42%,92% 50%,79.9% 58%,93.3% 75%,71.9% 71.9%,71% 86.4%,58% 79.9%,50% 100%,42% 79.9%,29% 86.4%,28.1% 71.9%,6.7% 75%,20.1% 58%,8% 50%,20.1% 42%,6.7% 25%,28.1% 28.1%,29% 13.6%,42% 20.1%);
+}
+
+/* Torn paper. torn.js sets --tear and --tear-in. ::before is the paper,
+   ::after is the print shadow or the outline. The text stays unclipped. */
+.torn {position:relative;isolation:isolate;background:none!important;border-color:transparent!important;box-shadow:none!important}
+.torn::before,.torn::after {content:"";position:absolute;inset:0;pointer-events:none}
+.torn::before {z-index:-1;background:var(--torn-fill,var(--poster-paper));clip-path:var(--tear-in,var(--tear))}
+.torn::after {z-index:-2;background:var(--torn-edge,var(--poster-ink));clip-path:var(--tear);
+  transform:translate(var(--torn-dx,0),var(--torn-dy,0))}
+/* A sheet of paper: fibre rim, cream face and a hard print shadow. */
+.tornPaper {position:absolute;inset:0;z-index:-1;pointer-events:none;filter:drop-shadow(5px 6px 0 var(--poster-ink))}
+.tornPaper.torn::after {--torn-edge:var(--poster-fibre)}
+.tornPaper.torn::before {background:var(--poster-paper)}
+
+/* A short message that is slapped on like a sticker, then fades. */
+.toast {
+  position:fixed;z-index:20;left:50%;bottom:max(76px,12vh);max-width:calc(100% - 48px);
+  padding:12px 22px 12px 50px;color:var(--poster-fibre);--torn-fill:var(--poster-red);--torn-dx:3px;--torn-dy:4px;
+  font:bold 16px/1.3 Arial,var(--poster-cjk);letter-spacing:.3px;pointer-events:none;
+  transform:translateX(-50%) rotate(-2.5deg);transition:opacity .3s ease-in
+}
+.toast::marker {content:none}
+.toast b {position:absolute;left:12px;top:50%;width:28px;height:28px;margin-top:-14px;
+  background:var(--poster-gold);clip-path:var(--poster-burst);color:var(--poster-ink);
+  font:900 13px/28px Arial;text-align:center}
+.toast.gone {opacity:0}
+@media (prefers-reduced-motion:no-preference) {
+  .toast {animation:slap .2s cubic-bezier(.3,1.6,.5,1)}
+  @keyframes slap {from {transform:translateX(-50%) rotate(-7deg) scale(1.25);opacity:0}}
+}
+
 /* Keep each frame square, even when the lesson's footer covers its lower edge. */
 button.bao, .press .notes button.bao {
-  display:block;position:relative;aspect-ratio:1;flex:none;overflow:hidden;
+  display:block;position:relative;isolation:isolate;aspect-ratio:1;flex:none;overflow:hidden;
   background:none;border:0;padding:0;cursor:pointer;appearance:none
 }
-.bao::before,.baoOption::before {
+.bao::before,.baoOption::before,.miniBao::before {
   content:"";display:block;width:100%;aspect-ratio:1;
-  background:var(--bao-sheet) var(--bao-x) var(--bao-y) / 400% 300% no-repeat
+  background:var(--bao-sheet) var(--bao-x) var(--bao-y) / 400% 300% no-repeat;
+}
+.bao::before,.baoOption::before {
+  /* A sticker cut: white paper rim and a hard shadow, as on a graffiti sticker. */
+  filter:drop-shadow(1.5px 0 0 var(--poster-fibre)) drop-shadow(-1.5px 0 0 var(--poster-fibre))
+    drop-shadow(0 -1.5px 0 var(--poster-fibre)) drop-shadow(0 1.5px 0 var(--poster-fibre))
+    drop-shadow(2px 2px 0 #19140fcc)
 }
 .bao::before {position:absolute;inset:0 0 auto}
-.baoPicker {
-  box-sizing:border-box;width:min(460px,calc(100% - 32px));max-width:none;
-  max-height:calc(100% - 32px);overflow:auto;overscroll-behavior:contain;
-  border:2px solid #171516;padding:12px 20px;margin:auto;box-shadow:5px 5px #171516;
-  background:#f2e8d5;color:#171516;color-scheme:only light;
-  font:16px/1.35 Arial,"Noto Sans CJK SC",sans-serif
+/* The rising sun behind Bao. The footer rule is the horizon. */
+.sun {
+  background:repeating-conic-gradient(from 3deg at 50% 50%,#fffcf355 0 2.2deg,transparent 2.2deg 10deg),var(--poster-red);
+  clip-path:var(--poster-burst)
 }
-.baoPicker::backdrop {background:#17151690}
+/* The sun may reach past the frame at the sides and top. The bottom stays cut. */
+.lessonEnd .bao {overflow:visible;clip-path:inset(-40% -40% 0 -40%)}
+.lessonEnd .bao > .sun {position:absolute;z-index:-1;left:-6%;width:112%;aspect-ratio:9/10;top:-1%;pointer-events:none}
+/* Bao's outfits: a torn poster sheet over the lesson. */
+.baoPicker {
+  box-sizing:border-box;width:min(460px,calc(100% - 40px));max-width:none;max-height:calc(100% - 40px);
+  border:0;padding:0;margin:auto;overflow:visible;background:transparent;color:var(--poster-ink);
+  -webkit-tap-highlight-color:transparent;color-scheme:only light;font:16px/1.35 Arial,var(--poster-cjk),sans-serif
+}
+.baoPicker[open] {display:flex;flex-direction:column}
+.baoSheet {padding:22px 22px 18px;overflow:auto;overscroll-behavior:contain;max-height:calc(100dvh - 40px)}
+.baoPicker::backdrop {background:#19140fa8}
+@media (prefers-reduced-motion:no-preference) {
+  .baoPicker[open],.press dialog[open] {animation:sheet-in .2s cubic-bezier(.25,1.3,.5,1)}
+  @keyframes sheet-in {from {opacity:0;transform:rotate(-1.5deg) scale(.95)}}
+}
 .baoPicker h2,.baoPoses {display:flex;align-items:center;justify-content:space-between;margin:0}
 .baoPicker h2 {
-  font:bold 26px/1.2 Georgia,"Noto Serif","Noto Serif CJK SC",serif;color:#b51b22;
-  padding:0 0 8px;border-bottom:3px solid #171516
+  font:900 24px/1.2 Arial,var(--poster-cjk),sans-serif;color:var(--poster-fibre);letter-spacing:.5px;
+  padding:6px 8px 6px 16px;margin:0 -8px 0 -6px;transform:rotate(-1deg);
+  --torn-fill:var(--poster-red);--torn-dx:3px;--torn-dy:3px
 }
 .baoPicker button {
   box-sizing:border-box;margin:0;padding:0;cursor:pointer;appearance:none;
-  border:0;background:transparent;color:#171516;min-width:44px;min-height:44px
+  border:0;background:transparent;color:var(--poster-ink);min-width:44px;min-height:44px
 }
 .baoPicker button:focus-visible {outline:3px solid #244d68;outline-offset:3px}
-.baoPicker button.baoClose,.baoPicker button.baoStep {font:28px/1 Arial,sans-serif}
-.baoPicker button:hover {color:#b51b22}
-.baoOptions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.baoPicker h2 button.baoClose {color:var(--poster-fibre);font:28px/1 Arial,sans-serif}
+.baoPicker button.baoStep {font:28px/1 Arial,sans-serif}
+.baoPicker button:hover {color:var(--poster-red)}
+.baoPicker h2 button.baoClose:hover {color:var(--poster-gold)}
+.baoOptions {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:18px 0 12px}
 .baoPicker .baoOption {
-  display:flex;flex-direction:column;justify-content:flex-end;
-  background:#fffaf240;border:1px solid #998c79;font:bold 15px/1.3 Arial,sans-serif
+  display:flex;flex-direction:column;justify-content:flex-start;
+  background:#fffcf355;border:2px solid var(--poster-ink);font:bold 13px/1.3 Arial,sans-serif;box-shadow:3px 3px var(--poster-ink)
 }
 .baoOption::before {margin:4px auto 0}
-.baoOption span {display:block;width:100%;border-top:1px solid #998c79;padding:10px 0;overflow-wrap:anywhere}
-.baoPicker .baoOption:is([aria-pressed=true],:hover) {border-color:#b51b22}
-.baoOption[aria-pressed=true] {box-shadow:inset 0 0 0 1px #b51b22}
-.baoOption[aria-pressed=true] span {color:#fffaf0;background:#b51b22;border-color:#b51b22}
-.baoPoses {border-top:1px solid #171516;text-align:center;padding-top:4px;font-size:14px;font-weight:bold}
+.baoOption span {display:grid;place-items:center;flex:1;width:100%;border-top:2px solid var(--poster-ink);padding:7px 0;overflow-wrap:anywhere}
+.baoPicker .baoOption:hover {border-color:var(--poster-red)}
+.baoOption[aria-pressed=true] span {color:var(--poster-fibre);background:var(--poster-red)}
+.baoOption[aria-pressed=true] {box-shadow:3px 3px var(--poster-red)}
+.baoPoses {text-align:center;padding-top:4px;font-size:14px;font-weight:bold;border-top:2px solid var(--poster-ink)}
 @media (max-width:400px),(max-height:430px) {
-  .baoPicker {padding:8px 12px}
-  .baoOptions {gap:8px;margin:12px 0}
-  .baoPicker .baoOption {font-size:14px}
-  .baoPicker h2 {font-size:22px;padding:0}
+  .baoSheet {padding:16px 14px 12px}
+  .baoOptions {gap:10px;margin:14px 0 10px}
+  .baoPicker .baoOption {font-size:clamp(11px,3.15vw,12px)}
+  .baoPicker h2 {font-size:21px}
 }
 @media (max-height:430px) {
   .baoOption::before {width:min(100%,max(88px,calc(100vh - 200px)))}
+}
+
+/* The footer can crop the body. Align each overlay to the full square above it. */
+.bao::after,.baoOption::after,.miniBao::after {
+  content:"";position:absolute;inset:0 0 auto;aspect-ratio:1;width:100%;pointer-events:none;
+  background:var(--bao-coat,none) var(--bao-x) var(--bao-y) / 400% 300% no-repeat
+}
+/* Keep the outside edges of both ears. The replacement patch ends in
+   solid hair below the brim and above the eyes. */
+[data-outfit=red-guard][data-beret]:not([data-pose=read])::before {
+  clip-path:polygon(0 0,23% 0,23% 19%,78% 19%,78% 0,100% 0,100% 100%,0 100%)
+}
+[data-outfit=red-guard][data-beret]:not([data-pose=read])::after {
+  background-image:var(--bao-hair);clip-path:polygon(21% 0,80% 0,80% 28%,73% 36%,24% 36%,21% 27%)
+}
+/* One reading master. Only the cap comes from the green sprite. The
+   matching uniform is a transparent drawing around the book and paws. */
+[data-outfit=red-guard][data-pose=read]::before {background-image:var(--bao-hair)}
+[data-outfit=red-guard][data-pose=read]:not([data-beret])::after {
+  background-image:var(--bao-sheet);
+  clip-path:polygon(25% 0,76% 0,74% 16%,69% 17%,66% 20%,64% 24%,71% 29%,70% 34%,58% 30%,48% 26%,37% 26%,23% 30%,21% 26%,31% 20%,28% 15%,25% 13%)
+}
+.baoVoice,.baoClip,.baoExtras,.baoUniform {z-index:1;position:absolute;pointer-events:none;top:0;left:0;width:100%;height:auto;aspect-ratio:1}
+.baoClip,.baoIcon {stroke:#17110e;stroke-width:6;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.baoOption {position:relative}
+.baoOption :is(.baoClip,.baoExtras,.baoUniform),.baoOption::after {top:4px}
+.baoClipTitle {font:bold 17px/1.3 Georgia,"Noto Serif CJK SC",serif;border-top:1px solid #998c79;padding-top:10px;margin:6px 0 8px}
+.baoClips {display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.baoPicker .baoPin {
+  display:grid;place-items:center;min-width:0;position:relative;
+  border:1px solid #998c79;background:#fffaf260;min-height:48px
+}
+.baoPin .baoIcon {width:clamp(28px,8vw,40px);display:block;max-width:92%}
+.baoPin[aria-pressed=true] {border-color:#b51b22;box-shadow:inset 0 0 0 1px #b51b22;background:#fffbef}
+.baoPicker .baoPin:disabled {cursor:default;opacity:1}
+.baoPin:disabled .baoIcon {opacity:.72;filter:grayscale(.28)}
+.baoPin small:not(:empty) {position:absolute;right:0;bottom:0;background:#423b34;color:#fffaf0;font:bold 11px/15px Arial;padding:0 3px}
+.baoHint {font-size:13px;line-height:1.35;color:#52483d;margin:9px 0 3px}
+button.baoEarned {
+  position:fixed;bottom:calc(54px + env(safe-area-inset-bottom,0px));left:max(16px,calc(50% - 402px));
+  display:flex;gap:6px;align-items:center;color:var(--poster-fibre);background:var(--poster-ink);border:0;
+  --torn-fill:var(--poster-ink);--torn-edge:var(--poster-red);--torn-dx:3px;--torn-dy:3px;
+  padding:7px 10px;min-height:44px;max-width:40vw;z-index:20;cursor:pointer;text-align:left;
+  font:bold 15px/1.3 Georgia,"Noto Serif CJK SC",serif
+}
+.baoEarned .baoIcon {width:27px;flex:none;filter:drop-shadow(0 0 1px var(--poster-fibre))}
+@media (max-height:430px) {
+  .baoOption :is(.baoClip,.baoExtras,.baoUniform),.baoOption::after {width:min(100%,max(88px,calc(100vh - 200px)));right:0;margin:auto}
+}
+.baoClip {z-index:2}
+.baoExtrasRow {display:flex;gap:8px;margin:6px 0 10px}
+.baoPicker .baoToggle {
+  display:flex;align-items:center;justify-content:center;gap:5px;flex:1;
+  background:#fffaf240;border:1px solid #998c79;font:bold clamp(11px,3vw,14px)/1.2 Arial,sans-serif
+}
+.baoExtraIcon {width:clamp(36px,11vw,56px);height:auto;overflow:visible}
+.baoPicker .baoToggle[aria-pressed=true] {
+  border-color:#b51b22;box-shadow:inset 0 0 0 1px #b51b22;color:#ab191f;background:#fffbef
 }

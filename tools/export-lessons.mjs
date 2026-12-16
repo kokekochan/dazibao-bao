@@ -51,9 +51,14 @@ for (const key of [...keys].sort()) loadClip(key)
 const paper = b64(join(lesson,"paper.svg"))
 const wardrobe = json(join(lesson,"bao/wardrobe.json"))
 for (const item of wardrobe.outfits) {
+  if (item.base) {
+    item.overlay = "data:image/svg+xml;base64," + b64(join(lesson,"bao",item.id+".svg"))
+    continue
+  }
   item.image = "data:image/webp;base64," + b64(join(lesson,"bao",item.id+".webp"))
 }
-const baoScript = text(join(lesson,"bao.js"))
+// Bao tears the outfit picker with torn.js, so the two always travel together.
+const baoScript = text(join(lesson,"torn.js")) + "\n" + text(join(lesson,"bao.js"))
 const baoStyle = text(join(lesson,"bao.css"))
 
 function listeningPage() {
@@ -117,7 +122,7 @@ function fullPage() {
   const scripts = [
     text(join(root,"quotes/pick.js")), text(join(src,"ui.js")),
     text(join(lesson,"vendor/hanzi-writer.min.js")),
-    text(join(templates,"host.js")), baoScript, text(join(lesson,"course.js")), reader, card
+    text(join(templates,"host.js")), text(join(lesson,"say.js")), baoScript, text(join(lesson,"course.js")), reader, card
   ].map(s => s.replaceAll("</script","<\\/script"))
   const body = text(join(src,"index.html")).match(/<body>([\s\S]*?)<\/body>/)?.[1]
   if (!body) throw Error("Check the desktop page layout")

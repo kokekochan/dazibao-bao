@@ -1,22 +1,22 @@
-Dazibao 大字报 · Privacy policy · 14 December 2026
+Dazibao 大字报 · Privacy policy · 16 December 2026
 
 This policy covers the store edition of Dazibao. It works offline. You need no account. The app does not collect, sell or share personal data. It has no ads, trackers or analytics. It does not record your voice.
 
-The app uses the device date and language to show a lesson. It checks your writing in memory. It does not save handwriting, mistakes or a study history. Recordings, text and stroke data are included with the app.
+The app uses the device date and language to show a lesson. It checks your writing in memory. It does not save handwriting or writing mistakes. Recordings, text and stroke data are included with the app.
 
-The app saves Bao’s outfit on this device. Choose Schoolgirl to restore the default. On Android, the widget stores its language setting on the device. Remove the widget or clear app storage to delete the setting. On desktop, the system stores your start-at-login choice. Turn it off in the tray menu to remove it.
+This device stores your Say it setting, Bao’s outfit and accessories. It also stores the IDs of daily lines that you finish. The app uses these IDs to unlock clips. Clear the app or browser storage to remove these data. Choose Bao to School to restore the default outfit. On Android, the widget stores its language setting on the device. Remove the widget or clear app storage to delete the setting. On desktop, the system stores your start-at-login choice. Turn it off in the tray menu to remove it.
 
 If you select Copy, the app puts the quotation on the system clipboard. Your system may keep or sync clipboard history. Clear that history in the system settings. The store and operating system have their own privacy policies.
 
 For questions, use the developer contact on the Dazibao store listing.
 
-大字报 · 隐私政策 · 2026 年 12 月 14 日
+大字报 · 隐私政策 · 2026 年 12 月 16 日
 
 本政策适用于大字报的应用商店版本。应用可离线使用，无需账户。应用不收集、出售或分享个人数据，不包含广告、跟踪器或分析工具，也不会录制你的声音。
 
-应用根据设备的日期和语言显示课程。书写练习在内存中检查。应用不保存笔迹、错误或学习记录。录音、文本和笔顺数据均随应用提供。
+应用根据设备的日期和语言显示课程。书写练习在内存中检查。应用不保存笔迹或书写错误。录音、文本和笔顺数据均随应用提供。
 
-应用在本机保存你为宝选择的服装。选择学生装即可恢复默认服装。在安卓设备上，桌面小组件的语言设置保存在本机。移除小组件或清除应用数据即可删除该设置。在电脑上，系统保存登录时启动的设置。你可以在托盘菜单中关闭该选项。
+本机保存英文读音提示设置、宝的服装和配饰，以及已听完的每日课程编号。编号用于解锁发饰。清除应用或浏览器存储即可删除这些数据。选择“宝送生”即可恢复默认服装。在安卓设备上，桌面小组件的语言设置保存在本机。移除小组件或清除应用数据即可删除该设置。在电脑上，系统保存登录时启动的设置。你可以在托盘菜单中关闭该选项。
 
 选择复制时，应用会将语录放入系统剪贴板。系统可能会保存或同步剪贴板历史记录。你可以在系统设置中清除记录。应用商店和操作系统各有自己的隐私政策。
 

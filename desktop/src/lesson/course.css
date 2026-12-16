@@ -2,14 +2,15 @@
    The second ink follows the outfit, including all visible chapter dividers. */
 .press .hasCourse {--ink2:#223858;--tint:34,56,88;--rule:#aa9d86}
 :root[data-outfit=red-guard] .press .hasCourse {--ink2:#164e35;--tint:22,78,53}
+:root[data-outfit=may-68] .press .hasCourse {--ink2:#722d32;--tint:114,45,50}
 .press .modes {display:flex;align-items:center;gap:14px}
 .press .mode {
   position:relative;min-width:44px;font:bold 12px/1.3 Arial,sans-serif;
   letter-spacing:.6px;text-transform:uppercase
 }
-.press .mode[aria-current] {color:var(--red)}
-.press .mode[aria-current]::after {
-  content:"";position:absolute;inset:auto 0 2px;height:3px;background:currentColor
+.press .mode[aria-current] {
+  color:var(--fibre);background:var(--red);padding:0 10px;transform:rotate(-1deg);
+  --torn-fill:var(--red);--torn-dx:2px;--torn-dy:2px
 }
 .press .bookSearch {font-size:0;display:grid;place-items:center;position:relative;width:38px;flex:none}
 .press .bookSearch::before,.press .bookSearch::after {
@@ -27,31 +28,24 @@
   padding:10px 0 0;border-bottom:3px solid var(--ink2);isolation:isolate
 }
 .press .heroText {padding:10px 0 16px;flex:auto;min-width:0}
-.press .heroText .heading strong {color:var(--ink2);letter-spacing:2px}
+.press .heroText .heading strong {background:var(--ink2);letter-spacing:2px}
 .press .courseHero .heading h1 {font-size:clamp(34px,6.6vw,52px)}
 .press .chapterDetail,.press .folio,.press .progressRow,.press .pageBar,.press .chapterCount {
   font:700 13px/1.4 ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums
 }
 .press .chapterDetail {margin:14px 0;color:var(--ink2)}
 .press button.primary {
-  background:var(--ink2);color:#fffaf0;box-shadow:3px 3px var(--ink);
-  padding:10px 20px;min-height:44px;font:700 16px/1.3 Arial,sans-serif
+  background:var(--ink2);color:var(--fibre);box-shadow:3px 3px var(--ink);
+  padding:10px 20px;min-height:44px;font:700 16px/1.3 Arial,sans-serif;
+  --torn-fill:var(--ink2);--torn-dx:3px;--torn-dy:3px
 }
+.press button.primary:hover:not(:disabled) {--torn-dx:4px;--torn-dy:5px}
 .press .courseArt {
   position:relative;width:clamp(165px,38%,248px);aspect-ratio:1.13;
-  margin-right:6%;align-self:end;flex:none;isolation:isolate
+  margin-right:6%;align-self:end;flex:none;isolation:isolate;clip-path:inset(-30% -30% 0 -30%)
 }
 .press .courseArt .bao {width:100%;height:100%;position:absolute;inset:0}
-.press .sun {
-  position:absolute;z-index:-1;inset:6% -10% 0;overflow:hidden;
-  border-radius:50% 50% 0 0 / 70% 70% 0 0;
-  background:repeating-conic-gradient(from 6deg at 50% 92%,rgba(var(--tint),.125) 0deg 7deg,transparent 7deg 15deg)
-}
-.press .sun::after {
-  content:"";position:absolute;inset:20% 5% auto;
-  aspect-ratio:1;background:rgba(var(--tint),.1);border-radius:50%;
-  border:1px solid rgba(var(--tint),.35)
-}
+.press .courseArt .sun {position:absolute;z-index:-1;left:-4%;width:108%;aspect-ratio:1;top:-6%}
 .press .progressRow,.press .pageBar,.press .deckTools,.press .grade,
 .press .turnPage,.press .readingBar,.press .readingTools,.press .passageTitle {
   display:flex;align-items:center;justify-content:space-between;gap:12px
@@ -61,8 +55,8 @@
   font:700 11px/1.4 Arial,sans-serif;letter-spacing:1px;text-transform:uppercase
 }
 .press .progressRow progress {
-  appearance:none;display:block;flex:1;min-width:18px;height:6px;
-  border:none;color:var(--ink2);background:rgba(var(--tint),.15)
+  appearance:none;display:block;flex:1;min-width:18px;height:8px;
+  border:1.5px solid var(--ink2);color:var(--ink2);background:transparent
 }
 .press .progressRow progress::-webkit-progress-bar {background:transparent}
 .press .progressRow progress::-webkit-progress-value {background:var(--ink2)}
@@ -134,7 +128,7 @@
 .press .passageTitle h1 {font-size:clamp(24px,4.2vw,34px);margin:5px 0 16px}
 .press .readingTools {justify-content:flex-start;gap:16px}
 .press .readingTools .plain {min-height:42px;color:var(--muted);letter-spacing:.5px}
-.press .readingTools .copy {margin-left:auto;color:var(--ink)}
+.press .readingTools .copy {margin-left:auto;color:var(--ink);min-height:34px;padding:0 10px;border:2px solid var(--ink);--torn-fill:var(--paper)}
 .press .readingTools button[aria-pressed]::before {content:"□";margin-right:5px;font:17px/1 Arial;vertical-align:-1px}
 .press .readingTools button[aria-pressed=true] {color:var(--ink2)}
 .press .readingTools button[aria-pressed=true]::before {content:"✓";font-weight:900}
@@ -161,20 +155,20 @@
 .press .turnPage {margin:auto 3px 4px 0;padding-top:20px}
 .press .turnPage button {flex:1;font-size:15px;min-height:48px}
 .press .finished {margin-block:auto}
-.press .restart {margin:12px auto}
+.press .restart {margin:12px auto;padding:0 16px;border:2px solid var(--ink);--torn-fill:var(--paper)}
 
 /* Character index and self-paced practice. */
 .press .deckTools {border-top:1px solid var(--rule)}
 .press .review:not(:disabled) {color:var(--red)}
 .press .confirmation:not([hidden]) {
-  background:#fffaf080;border:2px solid var(--ink2);padding:14px;margin-bottom:12px;
+  position:relative;isolation:isolate;padding:22px 18px;margin:6px 6px 18px 0;
   display:flex;flex-wrap:wrap;gap:10px
 }
 .press .confirmation p {width:100%;margin:0 0 4px}
 .press .confirmation button {flex:1}
 .press .characterList {border-top:2px solid var(--ink2)}
 .press .characterGrid {display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
-.press .entry {font:700 28px/1.3 var(--cjk);border:1px solid var(--rule);background:#fffaf03b;position:relative;min-height:58px}
+.press .entry {font:700 28px/1.3 var(--cjk);border:1px solid var(--rule);border-bottom:3px solid var(--ink);background:#fffcf33b;position:relative;min-height:58px}
 .press .entry[aria-current] {outline:2px solid var(--ink2);outline-offset:-2px}
 .press .entry.learnt {color:var(--ink2);background:rgba(var(--tint),.08)}
 .press .entry:is(.weak,.learnt)::after {content:"★";color:var(--red);position:absolute;right:2px;top:0;font:12px/1.4 sans-serif}
@@ -183,7 +177,7 @@
 .press .grade {margin-top:auto;border-top:1px solid var(--rule);padding:12px 3px 0 0}
 .press .grade button {font-size:15px;flex:1;white-space:nowrap;min-height:46px;padding:8px 10px}
 .press .grade .plain {flex:0 0 64px;font-size:12px}
-.press .grade .again[aria-pressed=true] {background:rgba(var(--tint),.12);color:var(--ink2)}
+.press .grade .again[aria-pressed=true] {background:var(--gold);--torn-fill:var(--gold);color:var(--ink)}
 .press .notes button.example {
   display:block;width:100%;font:17px/1.45 var(--cjk);text-align:center;color:var(--muted);
   border-top:1px solid var(--rule);padding:10px 14px 0 0;margin-top:10px;overflow-wrap:anywhere;position:relative
@@ -191,15 +185,14 @@
 .press .example::after {content:"›";position:absolute;right:2px;color:var(--ink2);font:bold 20px/1 Arial}
 .press .example mark,.press .sampleBox mark {font-weight:900;color:var(--red);background:transparent}
 .press .sampleBox {
-  width:min(600px,calc(100% - 32px));margin:auto;border:2px solid var(--ink);
-  padding:0;background:var(--paper);color:var(--ink);box-shadow:4px 4px var(--ink);color-scheme:only light
+  width:min(600px,calc(100% - 40px));margin:auto;border:0;overflow:visible;
+  padding:0;background:transparent;color:var(--ink);color-scheme:only light
 }
-.press .sampleBox::backdrop {background:#17151690}
 .press .sampleHeader {
-  display:flex;justify-content:space-between;align-items:center;padding:2px 6px 2px 18px;
-  color:var(--ink2);border-bottom:3px solid;font:bold 13px/1.4 Arial,sans-serif;letter-spacing:1px;text-transform:uppercase
+  display:flex;justify-content:space-between;align-items:center;margin:16px 14px 0 18px;
+  border-bottom:3px solid var(--ink2);color:var(--ink2);font:bold 13px/1.4 Arial,sans-serif;letter-spacing:1px;text-transform:uppercase
 }
-.press .sampleBody {padding:16px 18px;max-height:70vh;position:relative;overflow:auto;overscroll-behavior:contain;user-select:text}
+.press .sampleBody {padding:14px 20px 20px;max-height:70vh;position:relative;overflow:auto;overscroll-behavior:contain;user-select:text}
 .press .sampleChinese {font:21px/1.6 var(--cjk);margin:0 0 8px;white-space:pre-line}
 .press .sampleBox .passageEnglish {display:block}
 .press .sampleBox mark {background:#b51b2214;border-bottom:2px solid}
@@ -241,6 +234,7 @@
   .press .passageTitle .bao {width:clamp(74px,25vw,105px)}
   .press .readingTools {gap:8px}
   .press .readingTools .plain {padding:0 2px}
+  .press .readingTools .copy {padding:0 8px}
   .press .passageText {font-size:23px}
   .press .passageEnglish p {font-size:18px}
   .press .turnPage {gap:8px}
@@ -261,7 +255,7 @@
 }
 @media (max-width:630px) and (min-height:720px) and (max-height:776px) {
   .press .hasCourse .long .headline {margin:4px 0}
-  .press .hasCourse .long .tiles {padding-block:0}
+  .press .hasCourse .long .tiles {padding-block:0 6px}
   .press .hasCourse .long .translation,.press .hasCourse .long .hint {margin-bottom:8px}
   .press .hasCourse .subhead {margin:4px 0}
   .press .hasCourse .notes {padding-top:4px}
@@ -287,4 +281,23 @@
   .press .courseSearch::after {left:19px}
   .press .heroText .chapterDetail {font-size:11px}
   .press .heroText button.primary {padding:6px 9px}
+}
+
+/* Keep each mode name visible beside its illustrated tab. */
+.press .hasCourse .mode {
+  min-width:56px;padding:0 3px 4px;min-height:44px;gap:3px;
+  text-transform:none;letter-spacing:0;font-size:13px;
+  color:var(--ink);display:flex;align-items:center;justify-content:center
+}
+.press .mode .miniBao {width:36px}
+@media (max-width:380px) {
+  .press .hasCourse .mode {font-size:12px;padding-inline:0;gap:1px}
+  .press .mode .miniBao {width:32px}
+}
+.press .hasCourse .mode[aria-current] {color:var(--fibre)}
+.press .hasCourse .mode:not([aria-current]):hover {color:var(--red)}
+.press .grade .again[aria-pressed=true] .symbol {fill:currentColor}
+@media (max-width:680px) and (max-height:719px) {
+  .press .hasCourse .mode {padding:0 0 4px;min-width:44px;flex-direction:column;gap:0;font-size:11px}
+  .press .mode .miniBao {width:28px}
 }

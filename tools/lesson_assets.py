@@ -44,9 +44,12 @@ def stage_daily(stage):
     files = ["index.html", "card.css", "card.js", "ui.js"]
     files.extend("lesson/" + name for name in (
         "android.js", "bao.css", "bao.js", "bao/wardrobe.json", "characters.json", "lesson.css", "lesson.html",
-        "lesson.js", "course.js", "course.css", "lessons.json", "meanings.json", "paper.svg", "vendor/hanzi-writer.min.js"))
+        "lesson.js", "course.js", "course.css", "lessons.json", "meanings.json", "paper.svg", "say.js", "torn.js",
+        "vendor/hanzi-writer.min.js"))
     wardrobe = json.loads((SRC / "lesson/bao/wardrobe.json").read_bytes())
-    files.extend(f"lesson/bao/{item['id']}.webp" for item in wardrobe["outfits"])
+    for item in wardrobe["outfits"]:
+        ext = "svg" if "base" in item else "webp"
+        files.append(f"lesson/bao/{item['id']}.{ext}")
     chars = json.loads((SRC / "lesson/characters.json").read_bytes())
     files.extend(f"lesson/strokes/{ch}.json" for ch in chars)
     files.extend(f"lesson/licenses/{name}.txt" for name in (

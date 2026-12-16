@@ -176,7 +176,7 @@ window.Course = (() => {
           if (!query && c.n>1 && (c.n-1)%8===0) {
             const divider = el(list,'div','chapterDivider')
             el(divider,'strong','',pad(c.n)+' — '+pad(Math.min(chapters.length,c.n+7)))
-            tutor(divider,['welcome','class','write','smile'][(c.n-1)/8-1])
+            tutor(divider,['welcome','class','write','read'][(c.n-1)/8-1])
           }
           const current = last?.c === c && !book.finished
           const finished = c.quotes.filter(q=>read.has(q.id)).length
@@ -253,7 +253,7 @@ window.Course = (() => {
       const label = el(titleBar,'div','')
       el(label,'strong','',chapter(c)+'  ·  '+ratio(i+1,c.quotes.length))
       el(label,'h1','',title(c))
-      tutor(titleBar,firstInChapter?'welcome':lastInChapter?'smile':'read')
+      tutor(titleBar,firstInChapter?'welcome':lastInChapter?'complete':'read')
       const controls = el(panel,'div','readingTools')
       function toggle(name,key) {
         const control = button(controls,'plain',name,()=>{
@@ -270,7 +270,7 @@ window.Course = (() => {
       toggle(ui.pinyin,'pinyin')
       toggle(ui.translation,'translate')
       const copy = button(controls,'plain copy',ui.copy,async ()=>{
-        try { await ctx.host.copyPassage(q); copy.textContent=ui.copied }
+        try { await ctx.host.copyPassage(q); ctx.mark(copy,'copied',ui.copied) }
         catch { ctx.message(ui.copyError) }
       })
       const text = el(panel,'div','passageText')
@@ -366,6 +366,7 @@ window.Course = (() => {
       function confirm() {
         if (!confirmation.hidden) { cancel(); return }
         confirmation.replaceChildren()
+        el(confirmation,'div','tornPaper').setAttribute('aria-hidden','true')
         confirmation.hidden = false
         reset.setAttribute('aria-expanded','true')
         el(confirmation,'p','',ui.confirmReset)
@@ -422,6 +423,7 @@ window.Course = (() => {
       // queue or a writing exercise in progress underneath it.
       function open() {
         const dialog = el(panel,'dialog','sampleBox')
+        el(dialog,'div','tornPaper').setAttribute('aria-hidden','true')
         const bar = el(dialog,'div','sampleHeader')
         const title = entry ? chapter(entry.c)+'  ·  '+(entry.i+1) : ui.daily
         el(bar,'strong','',ui.example+'  /  '+title).id='sampleTitle'
@@ -471,7 +473,7 @@ window.Course = (() => {
         else weak.delete(ch)
         data.savePractice()
         updateCounter()
-        nextButton.textContent = ui.nextCard+'  ›'
+        ctx.mark(nextButton,'next',ui.nextCard)
         againButton.setAttribute('aria-pressed',String(weak.has(ch)))
       }
       function advance(action) {
