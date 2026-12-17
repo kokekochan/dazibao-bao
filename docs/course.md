@@ -1,6 +1,10 @@
 # Dazibao with Bao
 
-Open the [full course file page](https://github.com/kokekochan/dazibao-bao/blob/main/offline/Dazibao-Bao.html) or the [Bao’s readings file page](https://github.com/kokekochan/dazibao-bao/blob/main/offline/Bao-readings.html). Click **Download raw file** (the down arrow), then open the saved `.html` in your browser. Use the same browser and path to keep your progress. No installation or account is required.
+Download the [full course](https://github.com/kokekochan/dazibao-bao/releases/latest/download/Dazibao-Bao.html) or [Bao’s readings](https://github.com/kokekochan/dazibao-bao/releases/latest/download/Bao-readings.html). Open the saved HTML file in your browser. No installation or account is required.
+
+To update, close the old file and replace it. Keep the same folder, file name and browser to keep your progress. If your browser adds a number to the file name, remove the number when you replace the old copy.
+
+You can also get the files from the repository. Open [Dazibao-Bao.html](../offline/Dazibao-Bao.html) or [Bao-readings.html](../offline/Bao-readings.html) and select **Download raw file**.
 
 ## Daily
 
