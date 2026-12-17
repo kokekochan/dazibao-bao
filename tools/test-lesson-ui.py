@@ -205,12 +205,18 @@ with package as apk, sync_playwright() as pw:
         assert bao.get_attribute('data-pose') == 'welcome'
         bao.click()
         assert page.locator('.baoOption').all_text_contents() == ['✓  Bao to School', 'Chairman Bao', 'Très Bao']
-        assert page.evaluate('''async () => {
+        assert page.evaluate(r'''async () => {
             for (const option of document.querySelectorAll('.baoOption')) {
-                const img = new Image()
-                img.src = getComputedStyle(option,'::before').backgroundImage.slice(5,-2)
-                await img.decode()
-                if(img.naturalWidth!==2048 || img.naturalHeight!==1536) return false
+                const style = getComputedStyle(option,'::before')
+                const images = [...style.backgroundImage.matchAll(/url\("([^"]+)"\)/g)]
+                if (images.length !== (option.dataset.outfit==='may-68' ? 2 : 1)) return false
+                if (!style.filter.includes('drop-shadow')) return false
+                for (const [,url] of images) {
+                    const img = new Image()
+                    img.src = url
+                    await img.decode()
+                    if(img.naturalWidth!==2048 || img.naturalHeight!==1536) return false
+                }
             }
             const picker=document.querySelector('.baoPicker')
             return picker.scrollWidth<=picker.clientWidth && picker.scrollHeight<=picker.clientHeight+1
@@ -425,11 +431,17 @@ with package as apk, sync_playwright() as pw:
     assert page.locator('.bao[data-outfit=may-68][data-beret] .baoExtras').count() == 1
     # Render the actual clothing sheet. A shifted sleeve can cover a paw
     # or a prop without changing any element's bounding box.
-    covered = page.locator('.bao').evaluate("""async (node,poses)=>{
-        const coat = new Image()
-        coat.src=getComputedStyle(node,'::after').backgroundImage.slice(5,-2)
-        await coat.decode()
-        if (coat.naturalWidth!==2048 || coat.naturalHeight!==1536) return ['sheet size']
+    covered = page.locator('.bao').evaluate(r"""async (node,poses)=>{
+        const style=getComputedStyle(node,'::before')
+        const layers=[...style.backgroundImage.matchAll(/url\("([^"]+)"\)/g)]
+        if (layers.length!==2 || !style.filter.includes('drop-shadow') ||
+            getComputedStyle(node,'::after').backgroundImage!=='none') return ['sticker layers']
+        const [coat,base]=await Promise.all(layers.map(async ([,url])=>{
+            const image=new Image()
+            image.src=url
+            await image.decode()
+            return image
+        }))
         const canvas = document.createElement('canvas')
         canvas.width = canvas.height = 512
         const ctx = canvas.getContext('2d',{willReadFrequently:true})
@@ -442,26 +454,68 @@ with package as apk, sync_playwright() as pw:
           retry:[[244,345]], correct:[[91,375]],
           complete:[[108,288],[433,288]], smile:[[194,341]]
         }
-        return poses.filter(({id},i)=>{
-            ctx.clearRect(0,0,512,512)
-            ctx.drawImage(coat,i%4*512,Math.floor(i/4)*512,512,512,0,0,512,512)
-            const rgba=ctx.getImageData(0,0,512,512).data
-            const alpha=(x,y)=>rgba[4*(512*y+x)+3]
+        const problems=[]
+        poses.forEach(({id},i)=>{
+            const [rgba,original]=[coat,base].map(sheet=>{
+                ctx.clearRect(0,0,512,512)
+                ctx.drawImage(sheet,i%4*512,Math.floor(i/4)*512,512,512,0,0,512,512)
+                return ctx.getImageData(0,0,512,512).data
+            })
+            const offset=(x,y)=>4*(512*y+x)
+            const alpha=(x,y)=>rgba[offset(x,y)+3]
             // All hair above the eyes, then the face between the raised paws.
-            if (rgba.subarray(0,4*512*284).some(v=>v)) return true
-            for(let y=284;y<=326;y++)
-                for(let x=208;x<=316;x++) if(alpha(x,y)) return true
-            return !alpha(282,360) || points[id].some(([x,y])=>alpha(x,y))
-        }).map(p=>p.id)
+            if (rgba.subarray(0,4*512*284).some(v=>v)) problems.push(id+' hair')
+            for(let y=284;y<=326;y++){
+                if (rgba.subarray(offset(208,y),offset(317,y)).some(v=>v)) {
+                    problems.push(id+' face')
+                    break
+                }
+            }
+            if (points[id].some(([x,y])=>alpha(x,y))) problems.push(id+' paw or prop')
+            if (!alpha(282,360)) problems.push(id+' collar')
+            // Find the cream chin in the original pose. Skip the mouth and raised paws.
+            // Sample one pixel inside the jaw to allow for antialiasing at its edge.
+            const face=(x,y)=>{
+                const p=offset(x,y)
+                return original[p]>210 && original[p+1]>180 && original[p+2]>165 && original[p+3]>220
+            }
+            let samples=0
+            for(let x=192;x<=333;x++){
+                if (!face(x,318)) continue
+                let y=318
+                while(y<352 && face(x,y)) y++
+                samples++
+                if (alpha(x,y-2)>128) { problems.push(id+' jaw at '+x); break }
+            }
+            if (!samples) problems.push(id+' missing face')
+            // The original red scarf and navy dress must stay behind the new clothes.
+            // Exclude the red book and allow narrow edges next to paws and props.
+            let scarf=0, dress=0, red=0, blue=0
+            for(let y=350;y<498;y++) for(let x=182;x<338;x++){
+                const p=offset(x,y)
+                if (original[p+3]<220) continue
+                const r=original[p],g=original[p+1],b=original[p+2]
+                if (y<377 && r>154 && g<80 && b<80) {
+                    scarf++
+                    if (alpha(x,y)<128) red++
+                }
+                if (b>r+12 && b>g+6 && b<100) {
+                    dress++
+                    if (alpha(x,y)<128) blue++
+                }
+            }
+            if (!scarf || red>scarf*.1 || !dress || blue>dress*.1) problems.push(id+' exposed uniform')
+        })
+        return problems
     }""", poses)
     assert not covered, covered
     def check_icons(outfit, lang):
         assert page.locator('.mode .miniBao').count() == (3 if has_course else 0)
         assert page.locator('.line .miniBao').count() == 1
-        assert page.locator('.miniBao').evaluate_all("""(icons,id)=>icons.every(n=>
+        assert page.locator('.miniBao').evaluate_all(r"""(icons,id)=>icons.every(n=>
             n.dataset.outfit===id && n.hasAttribute('data-beret') &&
             n.querySelector('.baoExtras') && n.querySelector('.baoClip') &&
-            getComputedStyle(n,'::before').backgroundImage!=='none' &&
+            getComputedStyle(n,'::before').backgroundImage.match(/url\(/g)?.length===(id==='may-68'?2:1) &&
             n.closest('[aria-hidden=true]'))""", outfit)
         assert page.locator('button[data-symbol]').evaluate_all("""(buttons,lang)=>buttons.every(b=>
             b.title && b.title===b.getAttribute('aria-label') &&

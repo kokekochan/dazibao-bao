@@ -45,7 +45,10 @@ button.bao, .press .notes button.bao {
 }
 .bao::before,.baoOption::before,.miniBao::before {
   content:"";display:block;width:100%;aspect-ratio:1;
-  background:var(--bao-sheet) var(--bao-x) var(--bao-y) / 400% 300% no-repeat;
+  /* Paint the outfit and the pose together before cutting the sticker rim. */
+  background-image:var(--bao-coat,none),var(--bao-sheet);
+  background-position:var(--bao-x) var(--bao-y);
+  background-size:400% 300%;background-repeat:no-repeat
 }
 .bao::before,.baoOption::before {
   /* A sticker cut: white paper rim and a hard shadow, as on a graffiti sticker. */
@@ -111,10 +114,10 @@ button.bao, .press .notes button.bao {
   .baoOption::before {width:min(100%,max(88px,calc(100vh - 200px)))}
 }
 
-/* The footer can crop the body. Align each overlay to the full square above it. */
+/* Keep the Red Guard hair and cap patches aligned to the full square. */
 .bao::after,.baoOption::after,.miniBao::after {
-  content:"";position:absolute;inset:0 0 auto;aspect-ratio:1;width:100%;pointer-events:none;
-  background:var(--bao-coat,none) var(--bao-x) var(--bao-y) / 400% 300% no-repeat
+  position:absolute;inset:0 0 auto;aspect-ratio:1;width:100%;pointer-events:none;
+  background:var(--bao-x) var(--bao-y) / 400% 300% no-repeat
 }
 /* Keep the outside edges of both ears. The replacement patch ends in
    solid hair below the brim and above the eyes. */
@@ -122,13 +125,13 @@ button.bao, .press .notes button.bao {
   clip-path:polygon(0 0,23% 0,23% 19%,78% 19%,78% 0,100% 0,100% 100%,0 100%)
 }
 [data-outfit=red-guard][data-beret]:not([data-pose=read])::after {
-  background-image:var(--bao-hair);clip-path:polygon(21% 0,80% 0,80% 28%,73% 36%,24% 36%,21% 27%)
+  content:"";background-image:var(--bao-hair);clip-path:polygon(21% 0,80% 0,80% 28%,73% 36%,24% 36%,21% 27%)
 }
 /* One reading master. Only the cap comes from the green sprite. The
    matching uniform is a transparent drawing around the book and paws. */
 [data-outfit=red-guard][data-pose=read]::before {background-image:var(--bao-hair)}
 [data-outfit=red-guard][data-pose=read]:not([data-beret])::after {
-  background-image:var(--bao-sheet);
+  content:"";background-image:var(--bao-sheet);
   clip-path:polygon(25% 0,76% 0,74% 16%,69% 17%,66% 20%,64% 24%,71% 29%,70% 34%,58% 30%,48% 26%,37% 26%,23% 30%,21% 26%,31% 20%,28% 15%,25% 13%)
 }
 .baoVoice,.baoClip,.baoExtras,.baoUniform {z-index:1;position:absolute;pointer-events:none;top:0;left:0;width:100%;height:auto;aspect-ratio:1}

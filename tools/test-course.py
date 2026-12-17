@@ -146,10 +146,13 @@ def screenshot(name):
     # Let the WebView's transient tap highlight clear before taking a still.
     page.mouse.move(0, 0)
     page.wait_for_timeout(250)
-    page.evaluate("""async() => {
-      const image = new Image()
-      image.src=getComputedStyle(document.querySelector('.bao'),'::before').backgroundImage.slice(5,-2)
-      await image.decode()
+    page.evaluate(r"""async() => {
+      const style=getComputedStyle(document.querySelector('.bao'),'::before')
+      for (const [,url] of style.backgroundImage.matchAll(/url\("([^"]+)"\)/g)) {
+          const image = new Image()
+          image.src=url
+          await image.decode()
+      }
       await document.fonts.ready
       await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))
     }""")
