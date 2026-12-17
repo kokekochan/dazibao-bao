@@ -97,28 +97,33 @@ window.Bao = (() => {
     ['none',0,'None','不佩戴','<circle r="30" fill="none"/><path d="M-21 21 L21 -21"/>'],
     ['star',1,'Red star','红星',
       '<path d="'+star+'" fill="#ffce55"/><path d="'+star+'" transform="scale(.71)" fill="#df231e" stroke="none"/>'],
-    ['pave',5,'Pavé ’68','巴黎铺路石',
-      // A paving stone, with sand underneath. “Sous les pavés, la plage !”
-      '<path fill="#ffc845" d="M-45 33L-27 21L29 15L46 31Q15 45 -45 33Z"/>'+
-      '<path fill="#afada8" d="M-39 -12L-9 -29L37 -21L38 10L8 28L-38 15Z"/>'+
-      '<path fill="#fff3d4" d="M-39 -12L-9 -29L37 -21L8 -2Z"/><path d="M8 -2V27"/>'+
-      '<path d="M-31 -32L-39 -40M-9 -41V-48M16 -37L23 -45" stroke="#d4241d" stroke-width="8"/>'],
+    ['sponge',5,'Mao-Spontex','海绵',
+      '<g transform="rotate(-12)"><rect x="-44" y="-13" width="88" height="46" rx="10" fill="#309670"/>'+
+      '<path fill="#ffdb4f" d="M-44 -13Q-44 -26 -31 -26H31Q44 -26 44 -13V8Q44 19 33 19H-33Q-44 19 -44 8Z"/>'+
+      '<g fill="#df8617" stroke="none"><circle cx="-27" cy="-8" r="7"/><circle cx="-7" cy="5" r="5"/>'+
+      '<circle cx="8" cy="-12" r="4"/><circle cx="25" cy="2" r="7"/></g></g>'+
+      '<g fill="#e1fbff" stroke-width="5"><circle cx="-24" cy="-31" r="11"/><circle cx="-3" cy="-41" r="6"/></g>'],
     ['flag',10,'Red flag','红旗',
       '<path fill="#e72a23" d="M-32 -32C-7 -54 8 -14 42 -35L35 11C7 33 -4 -6 -32 14Z"/>'+
       '<path d="M-32 -36V43" stroke-width="12"/><path d="M-32 -36V43" stroke="#ffce55" stroke-width="4"/>'+
       '<circle cx="-32" cy="-37" r="7" fill="#ffce55"/>'],
-    ['hammer-sickle',15,'Hammer and sickle','镰刀锤头',
-      '<circle r="45" fill="#cf2019"/><g fill="#ffdb59" stroke="none">'+
-      '<path d="M-28 -11L-11 -28L2 -24L-7 -15L28 20L20 28L-15 -7L-22 0Z"/>'+
-      '<path d="M1 -34C48 -11 29 32 -1 30Q-13 30 -21 23L-28 31L-34 25L-26 17L-31 6Q-10 28 11 13C26 1 17 -19 1 -34Z"/></g>'],
-    ['red-book',25,'Little Red Book','红宝书',
-      '<path fill="#fff2d6" d="M-35 -31Q-35 -43 -21 -43H33L28 -29H-23V32L-35 36Z"/>'+
-      '<path fill="#e52721" d="M-35 -32Q-35 -27 -22 -27H35V43H-23Q-35 43 -35 34Z"/>'+
-      '<path d="M-22 -26V41" stroke-width="5"/>'+
-      '<path d="'+star+'" transform="translate(6 6) scale(.43)" fill="#ffdc60" stroke="none"/>']
+    ['megaphone',15,'May ’68 megaphone','五月风暴扩音器',
+      '<path fill="#da2921" d="M-30 15L-15 44L0 39L-10 12Z"/>'+
+      '<path fill="#fff1cd" d="M-22 -8Q-4 -14 17 -41L36 18Q6 10 -16 17Z"/>'+
+      '<path fill="#ef3726" d="M-43 0L-21 -8L-13 18L-35 25Q-41 27 -44 17L-47 8Q-48 2 -43 0Z"/>'+
+      '<rect x="17" y="-45" width="14" height="69" rx="7" fill="#ef3726" transform="rotate(-18 24 -11)"/>'+
+      '<path d="M34 -30L41 -39M40 -14L48 -16" stroke="#e2291e" stroke-width="7"/>'],
+    ['mango',25,'Golden mango','金芒果',
+      '<path fill="#ffbc20" d="M-9 -24C15 -41 40 -21 38 6C36 33 4 52 -28 40Q-46 33 -36 21C-20 5 -30 -9 -9 -24Z"/>'+
+      '<path fill="#ffdf53" stroke="none" d="M-10 -18C3 -29 25 -25 28 -6C32 19 1 40 -32 31C-22 21 -24 -5 -10 -18Z"/>'+
+      '<path d="M-11 0Q-8 -11 2 -13" stroke="#fff9cd" stroke-width="8"/>'+
+      '<path fill="#61a442" d="M-2 -26Q-11 -52 -45 -37Q-26 -7 -2 -26Z"/><path d="M-1 -24Q-2 -38 8 -44"/>']
   ]
-  // Keep the selected reward when an installation moves on from the first set.
-  const previousClip = {blossom:'star', bamboo:'pave', bow:'flag', moon:'hammer-sickle', crown:'red-book'}
+  // Earlier versions stored different IDs for the same lesson milestones.
+  const previousClip = {
+    blossom:'star', bamboo:'sponge', pave:'sponge', bow:'flag',
+    moon:'megaphone', 'hammer-sickle':'megaphone', crown:'mango', 'red-book':'mango'
+  }
   const clipKey = 'dazibao.bao.clip', lessonsKey = 'dazibao.bao.lines'
   let clip = clips[0]
   const studied = new Set()

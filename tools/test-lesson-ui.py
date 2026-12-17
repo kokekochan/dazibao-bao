@@ -204,7 +204,7 @@ with package as apk, sync_playwright() as pw:
         assert bao.get_attribute('data-outfit') == 'schoolgirl'
         assert bao.get_attribute('data-pose') == 'welcome'
         bao.click()
-        assert page.locator('.baoOption').all_text_contents() == ['✓  Schoolgirl', 'Bauer Bauer', 'May ’68']
+        assert page.locator('.baoOption').all_text_contents() == ['✓  Schoolgirl', 'Red Guard', 'Bao Bao']
         assert page.evaluate(r'''async () => {
             for (const option of document.querySelectorAll('.baoOption')) {
                 const style = getComputedStyle(option,'::before')
@@ -239,7 +239,7 @@ with package as apk, sync_playwright() as pw:
         show(5,'zh')
         assert bao.get_attribute('data-outfit') == 'red-guard'
         bao.click()
-        assert page.locator('.baoOption[aria-pressed=true]').inner_text().endswith('鲍尔鲍尔')
+        assert page.locator('.baoOption[aria-pressed=true]').inner_text().endswith('红卫兵')
         assert page.evaluate('Lesson.back()')
         assert not page.locator('dialog').count()
         show(5)
@@ -565,16 +565,17 @@ with package as apk, sync_playwright() as pw:
         count = len(set([q['id'] for q in quotes['quotes'][:n]]+['q03']))
         assert page.locator('.baoPin:enabled').count() == sum(
             count>=goal for goal in [0,1,5,10,15,25])
-    page.locator('[data-clip=red-book]').click()
-    assert 'Little Red Book' in page.locator('.baoClipTitle').inner_text()
+    page.locator('[data-clip=mango]').click()
+    assert 'Golden mango' in page.locator('.baoClipTitle').inner_text()
     page.locator('[data-clip=none]').click()
     assert not page.locator('.baoClip').count()
     page.keyboard.press('Escape')
     # Old clip IDs must select the replacement at the same level. Loading
     # a saved choice must never mark a lesson complete or unlock the next tier.
     for old, new, threshold in [
-        ('blossom','star',1), ('bamboo','pave',5), ('bow','flag',10),
-        ('moon','hammer-sickle',15), ('crown','red-book',25)
+        ('blossom','star',1), ('bamboo','sponge',5), ('pave','sponge',5),
+        ('bow','flag',10), ('moon','megaphone',15), ('hammer-sickle','megaphone',15),
+        ('crown','mango',25), ('red-book','mango',25)
     ]:
         for count in (threshold - 1, threshold):
             lines = [q['id'] for q in quotes['quotes'][:count]]

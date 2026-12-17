@@ -6,8 +6,8 @@ in all three outfits. Select a picture to wear the outfit.
 | Wardrobe name | Outfit |
 |---|---|
 | Schoolgirl | Navy school uniform, the default |
-| Bauer Bauer | Red Guard uniform |
-| May ’68 | An open grey herringbone jacket and a burgundy turtleneck |
+| Red Guard | Green tunic, red armband and cap with a red star |
+| Bao Bao | May ’68 outfit with an open grey herringbone jacket and a burgundy turtleneck |
 
 The black beret and sunglasses work with all three outfits.
 Tap either accessory again to take it off.
@@ -19,7 +19,7 @@ choice lasts until you close or reload the page.
 
 These phone views use the shared Android lesson files in Chromium.
 See all 12 poses in [Schoolgirl](bao/schoolgirl-poses.png),
-[Red Guard](bao/red-guard-poses.png) and [May 68’er](bao/may-68-poses.png).
+[Red Guard](bao/red-guard-poses.png) and [Bao Bao](bao/may-68-poses.png).
 
 ## Reading and rewards
 
@@ -37,16 +37,20 @@ Automatic Play all does not add progress.
 | Different lines | Hair clip |
 |---|---|
 | 1 | Red star |
-| 5 | Pavé ’68 |
+| 5 | Mao-Spontex sponge |
 | 10 | Red flag |
-| 15 | Hammer and sickle |
-| 25 | Little Red Book |
+| 15 | May ’68 megaphone |
+| 25 | Golden mango |
 
-The paving stone and the sand below it refer to the May 1968 slogan
-*Sous les pavés, la plage !* (Under the paving stones, the beach!).
+![Bao Bao wears each clip in the welcome and reading poses](bao/clips.png)
 
-If you wore a clip in version 1.0.2, Bao wears the new clip for that level.
-Your completed lessons still count.
+The sponge is a French pun. *Mao-Spontex* played on *mao-spontanéiste*
+and the name of a sponge brand. The megaphone recalls the demonstrations
+in France in May 1968. The golden mango refers to the celebrations in
+China after Mao gave mangoes to a team of workers in Beijing in August 1968.
+
+If you wore a clip in version 1.0.2 or 1.0.3, Bao wears the clip for the
+same level after the update. Your completed lessons still count.
 
 Tap the badge with the new clip to open the wardrobe. You can also tap
 the hanger. Select a clip to wear it. The first button removes the clip.
@@ -65,7 +69,7 @@ the book meets the footer line and the cuffs leave both paws visible.
 
 ## Add a layer to an existing outfit
 
-Use [May 68’er](../desktop/src/lesson/bao/may-68.svg) as an example.
+Use [Bao Bao](../desktop/src/lesson/bao/may-68.svg) as an example.
 Give the entry in the wardrobe file a `base` that names a WebP outfit.
 Put the clothes in a transparent SVG with the new outfit ID as its name.
 Each of the 12 groups uses the matching pose ID and a 512-unit square.

@@ -37,7 +37,7 @@ The phone views below use the Android files in Chromium. The
 [saved position after restart](course/linux-resume.png) come
 from the installed Debian package.
 
-| Schoolgirl | Bauer Bauer |
+| Schoolgirl | Red Guard |
 |---|---|
 | ![Chapter index in navy](course/chapters-schoolgirl.png) | ![Chapter index in green](course/chapters-red-guard.png) |
 
