@@ -110,6 +110,9 @@ button.bao, .press .notes button.bao {
   .baoPicker .baoOption {font-size:clamp(11px,3.15vw,12px)}
   .baoPicker h2 {font-size:21px}
 }
+@media (max-width:340px) {
+  .baoOptions {gap:6px;margin-inline:-4px}
+}
 @media (max-height:430px) {
   .baoOption::before {width:min(100%,max(88px,calc(100vh - 200px)))}
 }
@@ -147,7 +150,7 @@ button.bao, .press .notes button.bao {
 .baoPin .baoIcon {width:clamp(28px,8vw,40px);display:block;max-width:92%}
 .baoPin[aria-pressed=true] {border-color:#b51b22;box-shadow:inset 0 0 0 1px #b51b22;background:#fffbef}
 .baoPicker .baoPin:disabled {cursor:default;opacity:1}
-.baoPin:disabled .baoIcon {opacity:.72;filter:grayscale(.28)}
+.baoPin:disabled .baoIcon {opacity:.82}
 .baoPin small:not(:empty) {position:absolute;right:0;bottom:0;background:#423b34;color:#fffaf0;font:bold 11px/15px Arial;padding:0 3px}
 .baoHint {font-size:13px;line-height:1.35;color:#52483d;margin:9px 0 3px}
 button.baoEarned {

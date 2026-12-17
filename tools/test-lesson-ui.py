@@ -204,7 +204,7 @@ with package as apk, sync_playwright() as pw:
         assert bao.get_attribute('data-outfit') == 'schoolgirl'
         assert bao.get_attribute('data-pose') == 'welcome'
         bao.click()
-        assert page.locator('.baoOption').all_text_contents() == ['✓  Bao to School', 'Chairman Bao', 'Très Bao']
+        assert page.locator('.baoOption').all_text_contents() == ['✓  Schoolgirl', 'Bauer Bauer', 'May ’68']
         assert page.evaluate(r'''async () => {
             for (const option of document.querySelectorAll('.baoOption')) {
                 const style = getComputedStyle(option,'::before')
@@ -239,7 +239,7 @@ with package as apk, sync_playwright() as pw:
         show(5,'zh')
         assert bao.get_attribute('data-outfit') == 'red-guard'
         bao.click()
-        assert page.locator('.baoOption[aria-pressed=true]').inner_text().endswith('宝主席')
+        assert page.locator('.baoOption[aria-pressed=true]').inner_text().endswith('鲍尔鲍尔')
         assert page.evaluate('Lesson.back()')
         assert not page.locator('dialog').count()
         show(5)
@@ -422,7 +422,7 @@ with package as apk, sync_playwright() as pw:
     page.locator('.baoEarned').click()
     assert set(page.evaluate('framesSeen.map(f=>f[0])')) == {'open','closed','round'}
     assert page.locator('.baoPin:enabled').count() == 2
-    page.locator('[data-clip=blossom]').click()
+    page.locator('[data-clip=star]').click()
     assert page.locator('.baoOption .baoClip').count() == 3
     for extra in ('beret','shades'):
         page.locator(f'[data-accessory={extra}]').click()
@@ -547,7 +547,7 @@ with package as apk, sync_playwright() as pw:
     assert 'rotate(14 405 344)' in wave and len(wave) <= 3, wave
     assert not page.locator('.baoVoice,.baoEarned').count()
     page.locator('.bao').click()
-    assert '梅花' in page.locator('.baoClipTitle').inner_text()
+    assert '红星' in page.locator('.baoClipTitle').inner_text()
     assert page.locator('.baoToggle[aria-pressed=true]').count() == 2
     assert '1 / 25' in page.locator('.baoHint').inner_text()
     page.keyboard.press('Escape')
@@ -565,11 +565,31 @@ with package as apk, sync_playwright() as pw:
         count = len(set([q['id'] for q in quotes['quotes'][:n]]+['q03']))
         assert page.locator('.baoPin:enabled').count() == sum(
             count>=goal for goal in [0,1,5,10,15,25])
-    page.locator('[data-clip=crown]').click()
-    assert 'Gold crown' in page.locator('.baoClipTitle').inner_text()
+    page.locator('[data-clip=red-book]').click()
+    assert 'Little Red Book' in page.locator('.baoClipTitle').inner_text()
     page.locator('[data-clip=none]').click()
     assert not page.locator('.baoClip').count()
     page.keyboard.press('Escape')
+    # Old clip IDs must select the replacement at the same level. Loading
+    # a saved choice must never mark a lesson complete or unlock the next tier.
+    for old, new, threshold in [
+        ('blossom','star',1), ('bamboo','pave',5), ('bow','flag',10),
+        ('moon','hammer-sickle',15), ('crown','red-book',25)
+    ]:
+        for count in (threshold - 1, threshold):
+            lines = [q['id'] for q in quotes['quotes'][:count]]
+            page.evaluate('''([saved, lines])=>{
+                localStorage.setItem('dazibao.bao.clip',saved)
+                localStorage.setItem('dazibao.bao.lines',JSON.stringify(lines))
+            }''', [old, lines])
+            page.reload()
+            show(2)
+            page.locator('.bao').click()
+            selected = page.locator('.baoPin[aria-pressed=true]').get_attribute('data-clip')
+            assert selected == (new if count == threshold else 'none'), (old, count)
+            assert page.locator(f'[data-clip="{new}"]').is_disabled() == (count < threshold)
+            assert page.evaluate("JSON.parse(localStorage['dazibao.bao.lines'])") == lines
+            page.keyboard.press('Escape')
     print('Mouth frames, stop, one Class wave, unique lines, five unlocks and saved clip passed')
     assert not errors, errors
     print('Chromium with', 'APK assets' if apk else 'local files',

@@ -1,66 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2048 1536" width="2048" height="1536">
-  <title>Très Bao · Open grey herringbone jacket and burgundy roll neck</title>
+  <title>May ’68 · Open grey herringbone jacket and burgundy roll neck</title>
   <!-- Schoolgirl supplies the face, hair, paws and props. The upper edge of
        each clip follows the ink under the chin on that 512-unit master. -->
   <defs>
-    <pattern id="tweed" width="12" height="8" patternUnits="userSpaceOnUse">
-      <rect width="12" height="8" fill="#716f70"/>
-      <path d="M0 0l6 6m0 2 6-6" fill="none" stroke="#817e7d" stroke-width="1.8"/>
-      <path d="M0 4l4 4m4-6 2-2" fill="none" stroke="#625f63" stroke-width="1.5"/>
+    <!-- Flat cloth on every pose. The small chevrons are woven into the
+         grey, so the weave softens to a single colour on the small icons. -->
+    <pattern id="tweed" width="14" height="10" patternUnits="userSpaceOnUse">
+      <rect width="14" height="10" fill="#918f8b"/>
+      <path d="M0 1L7 8M7 10L14 3" fill="none" stroke="#85837f" stroke-width="2"/>
     </pattern>
     <style>
       .sleeve,.edge,.cuff,.lapel,.roll,.knit {stroke:#100d0b;stroke-linejoin:round;stroke-linecap:round}
       .sleeve,.edge {fill:url(#tweed);stroke-width:8}
-      .lapel {fill:#93908e;stroke-width:6}
-      .cuff {fill:#575559;stroke-width:6}
-      .shadow {fill:#474449}
-      .light {fill:#b5b1aa}
-      .knit {fill:#711a22;stroke-width:8}
-      .roll {fill:#87202b;stroke-width:6}
+      .lapel,.cuff {fill:#918f8b;stroke-width:6}
+      .knit,.roll {fill:#8c1f2c;stroke-width:7}
     </style>
     <!-- Let the shoulders run into the sleeves. Only the side seams,
          open fronts and hem get an outline. No seam across the neck. -->
     <g id="jacket">
       <path class="knit" d="M207 318H333L324 496H212Z"/>
-      <path fill="#4c101c" d="M224 365Q265 379 320 361L313 492L298 492L302 395L287 401L302 386Q267 389 234 379L244 492H220Z"/>
-      <path fill="#922834" d="M244 385Q276 393 298 387Q269 398 244 385Z"/>
       <path class="roll" d="M211 317L330 314L325 351Q328 358 322 364Q279 382 221 370Q215 367 217 360Z"/>
-      <path fill="#591622" d="M214 333Q269 348 326 333L325 345Q268 358 216 344Z"/>
-      <path fill="#ac3a40" d="M232 361Q254 367 277 364Q258 371 233 366Z"/>
-      <path fill="#431421" opacity=".75" d="M240 353L242 368L244 368L244 354ZM251 355L252 369L255 370L255 355ZM265 356V370H268V356ZM278 355L277 369H280L281 355ZM291 354L289 367L292 366L294 353ZM305 352L302 364L305 363L308 351Z"/>
+      <path d="M243 355l1 11m14-9v11m16-11v11m16-12-1 11m17-13-2 10" stroke="#631820" stroke-width="3" stroke-linecap="round"/>
       <!-- The jacket hangs open. Keep a wide band of knit visible below the lapels. -->
       <path class="edge" d="M196 388Q199 439 166 496H230Q236 428 223 371L210 339"/>
       <path class="edge" d="M344 388Q342 446 367 496H306Q298 425 314 362L326 333"/>
-      <path class="shadow" d="M199 414Q196 455 173 492H188Q207 452 199 414M341 409Q339 440 360 492H343Q330 446 341 409"/>
-      <path class="shadow" d="M191 383Q219 439 229 461L227 410L211 360ZM343 380L308 466L308 417L326 362Z"/>
       <path class="lapel" d="M214 327Q232 383 232 446Q213 404 180 378L196 372L181 364Q197 343 214 327Z"/>
       <path class="lapel" d="M325 327Q308 376 303 446Q323 402 354 376L339 370L353 361Q343 344 325 327Z"/>
-      <path fill="#777475" d="M185 363L212 334L222 379L200 370ZM348 360L326 334L317 377L335 368Z"/>
-      <path fill="#c2bdb4" d="M186 379L193 377Q215 402 223 422ZM348 377L341 376Q323 396 312 423Z"/>
       <path d="M321 434L337 431" stroke="#242022" stroke-width="5" stroke-linecap="round"/>
     </g>
     <!-- Bent right arm. A narrow, angled cuff ends at the original paw. -->
     <g id="elbow">
       <path class="sleeve" d="M326 345Q381 351 413 411Q428 439 383 480L346 454L337 433L340 405"/>
-      <path class="shadow" d="M345 407Q375 428 398 418Q380 428 365 428L394 446L385 461L355 445L366 433Z"/>
-      <path class="light" d="M357 361Q392 378 405 412L391 398Q387 384 357 361"/>
       <path class="cuff" d="M356 440Q376 446 394 467L383 481L344 453Z"/>
-      <path fill="#181412" d="M345 410Q360 419 380 421L353 425L361 435L346 427Z"/>
+      <path d="M345 412Q355 422 374 422" fill="none" stroke="#100d0b" stroke-width="6" stroke-linecap="round"/>
     </g>
     <g id="hold">
       <path class="sleeve" d="M208 346Q183 346 149 369L137 358Q113 361 91 383Q100 453 150 443Q175 439 197 421L202 401"/>
-      <path class="shadow" d="M102 395Q116 441 150 428L145 405L157 424Q185 421 198 397L193 420Q119 467 102 395Z"/>
-      <path class="light" d="M154 374Q168 361 190 356L160 374Z"/>
       <path class="cuff" d="M90 383Q108 357 137 357L150 374Q119 372 98 403Z"/>
     </g>
     <g id="rest">
       <path class="sleeve" d="M207 345Q160 357 157 428L213 452M332 344Q378 361 379 437L324 446"/>
       <use xlink:href="#jacket"/>
       <path class="sleeve" d="M379 424Q376 506 215 467L207 427Q303 401 379 424Z"/>
-      <path class="shadow" d="M218 442Q321 483 375 429Q355 491 219 464Z"/>
-      <path class="light" d="M249 421Q318 411 368 425L314 422L327 427Z"/>
       <path class="sleeve" d="M197 345L247 361Q237 485 181 453Q154 435 197 345Z"/>
-      <path class="shadow" d="M184 403Q171 448 205 443L225 429Q204 466 179 446Q166 432 184 403Z"/>
       <path class="cuff" d="M196 343Q215 354 248 361L245 379Q210 376 189 363Z"/>
     </g>
     <clipPath id="level"><path d="M0 285H157L191 321Q266 358 354 323L415 285H512V508H0Z"/></clipPath>
@@ -83,26 +65,20 @@
   <g id="welcome" transform="translate(0 0)" clip-path="url(#level)">
     <use xlink:href="#elbow"/>
     <path class="sleeve" d="M209 357Q155 345 130 315Q111 338 85 350Q118 414 195 421L201 399"/>
-    <path class="shadow" d="M106 374Q153 406 198 404L191 416Q141 409 106 374Z"/>
-    <path class="light" d="M136 327Q157 345 183 355L151 349L128 351Z"/>
     <path class="cuff" d="M86 350Q110 335 128 314L145 329Q133 350 99 368Z"/>
     <use xlink:href="#jacket"/>
   </g>
   <g id="read" transform="translate(512 0)" clip-path="url(#reading)">
     <path class="sleeve" d="M197 346Q118 354 96 439Q74 489 132 492L237 470L349 491Q402 491 376 426Q357 354 283 346Z"/>
-    <path class="shadow" d="M99 416Q85 478 134 475L130 488Q81 483 99 416M370 412Q390 477 335 475L350 488Q401 484 370 412Z"/>
-    <path class="light" d="M153 365Q124 373 112 414L133 387ZM306 361Q348 374 364 410L341 386Z"/>
     <use xlink:href="#jacket" transform="translate(-35 8) scale(1 .984)"/>
     <path class="edge" d="M134 470L126 496H340L330 469"/>
   </g>
   <g id="slow" transform="translate(1024 0)" clip-path="url(#pointing)">
     <path class="sleeve" d="M218 334Q178 351 92 390Q96 494 196 444L215 393M325 348Q393 363 402 429L367 450L343 409"/>
-    <path class="shadow" d="M106 433Q143 457 196 414L188 443Q134 475 106 433M349 388Q359 416 397 422L391 431L347 423Z"/>
     <use xlink:href="#jacket" transform="translate(2 5) scale(1 .99)"/>
   </g>
   <g id="class" transform="translate(1536 0)" clip-path="url(#down)">
     <path class="sleeve" d="M189 350Q151 350 118 368L103 353Q67 353 63 376Q73 460 164 434L180 394M295 351Q335 346 376 365L392 348Q414 350 429 385Q394 448 316 435L302 406"/>
-    <path class="shadow" d="M74 397Q97 436 149 417L134 403L163 416L158 431Q93 447 74 397M315 408Q348 431 409 403Q368 441 319 430Z"/>
     <path class="cuff" d="M64 374Q71 349 103 353L120 369Q91 364 72 399ZM375 364L392 348Q420 353 429 385L412 402Q398 369 375 364Z"/>
     <use xlink:href="#jacket" transform="translate(-29 12) scale(1 .976)"/>
   </g>
@@ -112,7 +88,6 @@
   <g id="speak" transform="translate(512 512)" clip-path="url(#talking)">
     <use xlink:href="#elbow" transform="translate(-26 2)"/>
     <path class="sleeve" d="M192 345Q168 333 145 360L100 340Q32 438 163 427L182 397"/>
-    <path class="shadow" d="M84 403Q109 417 168 403L161 423Q95 429 84 403Z"/>
     <path class="cuff" d="M95 337Q114 354 149 357L144 380Q108 375 86 360Z"/>
     <use xlink:href="#jacket" transform="translate(-27 11) scale(1 .978)"/>
   </g>
@@ -123,7 +98,6 @@
   </g>
   <g id="write" transform="translate(1536 512)" clip-path="url(#writing)">
     <path class="sleeve" d="M182 347Q113 345 91 427L162 450L186 410M293 345Q359 351 380 426L325 457L312 408"/>
-    <path class="shadow" d="M98 397Q119 390 137 400L109 402ZM352 395L351 418L367 411L332 437Z"/>
     <use xlink:href="#jacket" transform="translate(-25 12) scale(1 .976)"/>
   </g>
   <g id="retry" transform="translate(0 1024)" clip-path="url(#thinking)">
@@ -132,13 +106,11 @@
   <g id="correct" transform="translate(512 1024)" clip-path="url(#down)">
     <use xlink:href="#elbow" transform="translate(-31 2)"/>
     <path class="sleeve" d="M190 346Q155 349 127 375L118 400L82 410Q102 485 167 426L185 398"/>
-    <path class="shadow" d="M90 419Q124 445 163 410L157 429Q114 461 90 419Z"/>
     <path class="cuff" d="M82 408L119 396L133 413L93 426Z"/>
     <use xlink:href="#jacket" transform="translate(-30 9) scale(1 .982)"/>
   </g>
   <g id="complete" transform="translate(1024 1024)" clip-path="url(#cheer)">
     <path class="sleeve" d="M217 338Q180 329 145 294Q120 308 101 330Q142 397 198 428L213 386M326 338Q365 327 403 297Q430 302 449 330Q399 400 346 427L332 392"/>
-    <path class="shadow" d="M123 352Q155 385 206 392L194 420Q154 397 123 352M346 399Q380 386 416 366Q383 405 348 419Z"/>
     <path class="cuff" d="M101 330Q115 308 145 294L160 309Q132 324 115 349ZM387 311L404 296Q430 302 449 330L435 349Q413 324 387 311Z"/>
     <use xlink:href="#jacket" transform="translate(4 4) scale(1 .992)"/>
   </g>

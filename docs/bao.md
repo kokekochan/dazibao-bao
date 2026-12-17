@@ -5,9 +5,9 @@ in all three outfits. Select a picture to wear the outfit.
 
 | Wardrobe name | Outfit |
 |---|---|
-| Bao to School | Schoolgirl, the default |
-| Chairman Bao | Red Guard uniform |
-| Très Bao | May ’68, with an open grey herringbone jacket and a burgundy turtleneck |
+| Schoolgirl | Navy school uniform, the default |
+| Bauer Bauer | Red Guard uniform |
+| May ’68 | An open grey herringbone jacket and a burgundy turtleneck |
 
 The black beret and sunglasses work with all three outfits.
 Tap either accessory again to take it off.
@@ -36,11 +36,17 @@ Automatic Play all does not add progress.
 
 | Different lines | Hair clip |
 |---|---|
-| 1 | Plum blossom |
-| 5 | Bamboo |
-| 10 | Red bow |
-| 15 | Crescent |
-| 25 | Gold crown |
+| 1 | Red star |
+| 5 | Pavé ’68 |
+| 10 | Red flag |
+| 15 | Hammer and sickle |
+| 25 | Little Red Book |
+
+The paving stone and the sand below it refer to the May 1968 slogan
+*Sous les pavés, la plage !* (Under the paving stones, the beach!).
+
+If you wore a clip in version 1.0.2, Bao wears the new clip for that level.
+Your completed lessons still count.
 
 Tap the badge with the new clip to open the wardrobe. You can also tap
 the hanger. Select a clip to wear it. The first button removes the clip.

@@ -37,7 +37,7 @@ The phone views below use the Android files in Chromium. The
 [saved position after restart](course/linux-resume.png) come
 from the installed Debian package.
 
-| Bao to School | Chairman Bao |
+| Schoolgirl | Bauer Bauer |
 |---|---|
 | ![Chapter index in navy](course/chapters-schoolgirl.png) | ![Chapter index in green](course/chapters-red-guard.png) |
 

@@ -37,9 +37,9 @@ All passages have character audio. The 25 daily lessons also have complete Manda
 
 ## Bao’s wardrobe
 
-Tap Bao or the hanger to open the wardrobe. Bao starts in **Bao to School**. Try **Chairman Bao** for the green uniform or **Très Bao** for a grey jacket and burgundy turtleneck. Each outfit has 12 poses.
+Tap Bao or the hanger to open the wardrobe. Bao starts in **Schoolgirl**. Try **Bauer Bauer** for the green uniform or **May ’68** for a grey jacket and burgundy turtleneck. Each outfit has 12 poses.
 
-Bao moves her mouth as she reads. In Class she waves once. Finish a daily line to earn the plum blossom clip. Complete 5, 10, 15 and 25 different lines to unlock the other four. You keep your clips if you miss a day.
+Bao moves her mouth as she reads. In Class she waves once. Finish a daily line to earn the red star clip. Complete 5, 10, 15 and 25 different lines to unlock the other four. You keep your clips if you miss a day.
 
 <p align="center">
   <img src="docs/bao/schoolgirl-poses.png" width="32%" alt="All 12 Schoolgirl poses">

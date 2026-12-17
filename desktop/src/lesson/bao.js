@@ -91,21 +91,34 @@ window.Bao = (() => {
     }
   }
 
-  // An ear clip sits on the outside of the fringe. Allow for Bao tilting her head.
+  // Each pin uses the same drawing on the fringe, the picker and the unlock badge.
+  const star = 'M0 -47L13 -15L47 -13L20 9L29 43L0 24L-29 43L-20 9L-47 -13L-13 -15Z'
   const clips = [
     ['none',0,'None','不佩戴','<circle r="30" fill="none"/><path d="M-21 21 L21 -21"/>'],
-    ['blossom',1,'Plum blossom','梅花',
-      '<path fill="#e83935" d="M-14 -20 C-23 -51 22 -52 14 -21 C43 -39 54 3 22 5 C47 28 9 50 0 21 C-13 51 -47 26 -23 5 C-55 1 -42 -39 -14 -20Z"/>'+
-      '<circle r="10" fill="#ffd367" stroke-width="5"/>'],
-    ['bamboo',5,'Bamboo','竹叶',
-      '<path d="M-30 30 Q-38 -18 -3 -42 Q10 0 -30 30 M-22 26 Q-3 -18 44 -15 Q28 26 -22 26" fill="#74b75d"/><path d="M-34 38 L1 9 M-30 27 L-17 -5" fill="none"/>'],
-    ['bow',10,'Red bow','蝴蝶结',
-      '<path d="M0 -5 C-39 -45 -51 -35 -42 22 Q-37 38 0 7 Q37 38 42 22 C51 -35 39 -45 0 -5 Z" fill="#de2431"/><path d="M-21 -5 L21 6"/><rect x="-12" y="-13" width="24" height="28" rx="8" fill="#ff6853"/>'],
-    ['moon',15,'Crescent','月牙',
-      '<path d="M-8 -40 A41 41 0 1 0 41 12 Q-15 24 -8 -40" fill="#ffd461"/><path d="M25 -41 L31 -28 L44 -23 L31 -18 L25 -5 L20 -18 L7 -23 L20 -28 Z" fill="#fff2b0"/>'],
-    ['crown',25,'Gold crown','小金冠',
-      '<path d="M-33 28 L-44 -25 L-16 -7 L0 -40 L16 -7 L44 -25 L33 28 Z" fill="#ffce4d"/><path d="M-34 13 H34"/><path d="M0 -10 L7 0 L0 9 L-7 0 Z" fill="#ec3533" stroke-width="4"/>']
+    ['star',1,'Red star','红星',
+      '<path d="'+star+'" fill="#ffce55"/><path d="'+star+'" transform="scale(.71)" fill="#df231e" stroke="none"/>'],
+    ['pave',5,'Pavé ’68','巴黎铺路石',
+      // A paving stone, with sand underneath. “Sous les pavés, la plage !”
+      '<path fill="#ffc845" d="M-45 33L-27 21L29 15L46 31Q15 45 -45 33Z"/>'+
+      '<path fill="#afada8" d="M-39 -12L-9 -29L37 -21L38 10L8 28L-38 15Z"/>'+
+      '<path fill="#fff3d4" d="M-39 -12L-9 -29L37 -21L8 -2Z"/><path d="M8 -2V27"/>'+
+      '<path d="M-31 -32L-39 -40M-9 -41V-48M16 -37L23 -45" stroke="#d4241d" stroke-width="8"/>'],
+    ['flag',10,'Red flag','红旗',
+      '<path fill="#e72a23" d="M-32 -32C-7 -54 8 -14 42 -35L35 11C7 33 -4 -6 -32 14Z"/>'+
+      '<path d="M-32 -36V43" stroke-width="12"/><path d="M-32 -36V43" stroke="#ffce55" stroke-width="4"/>'+
+      '<circle cx="-32" cy="-37" r="7" fill="#ffce55"/>'],
+    ['hammer-sickle',15,'Hammer and sickle','镰刀锤头',
+      '<circle r="45" fill="#cf2019"/><g fill="#ffdb59" stroke="none">'+
+      '<path d="M-28 -11L-11 -28L2 -24L-7 -15L28 20L20 28L-15 -7L-22 0Z"/>'+
+      '<path d="M1 -34C48 -11 29 32 -1 30Q-13 30 -21 23L-28 31L-34 25L-26 17L-31 6Q-10 28 11 13C26 1 17 -19 1 -34Z"/></g>'],
+    ['red-book',25,'Little Red Book','红宝书',
+      '<path fill="#fff2d6" d="M-35 -31Q-35 -43 -21 -43H33L28 -29H-23V32L-35 36Z"/>'+
+      '<path fill="#e52721" d="M-35 -32Q-35 -27 -22 -27H35V43H-23Q-35 43 -35 34Z"/>'+
+      '<path d="M-22 -26V41" stroke-width="5"/>'+
+      '<path d="'+star+'" transform="translate(6 6) scale(.43)" fill="#ffdc60" stroke="none"/>']
   ]
+  // Keep the selected reward when an installation moves on from the first set.
+  const previousClip = {blossom:'star', bamboo:'pave', bow:'flag', moon:'hammer-sickle', crown:'red-book'}
   const clipKey = 'dazibao.bao.clip', lessonsKey = 'dazibao.bao.lines'
   let clip = clips[0]
   const studied = new Set()
@@ -114,7 +127,7 @@ window.Bao = (() => {
     const ids = JSON.parse(localStorage.getItem(lessonsKey))
     if (Array.isArray(ids)) ids.filter(valid).forEach(id=>studied.add(id))
     const saved = localStorage.getItem(clipKey)
-    clip = clips.find(([id,n])=>id===saved && n<=studied.size) || clip
+    clip = clips.find(([id,n])=>id===(previousClip[saved] || saved) && n<=studied.size) || clip
   } catch {}
   // Low oval lenses sit just below the pupils. Bao can look over the rims.
   const bridges = {
@@ -189,8 +202,8 @@ window.Bao = (() => {
     if (!clip[1]) return
     const pose = node.dataset.pose
     const [x,y] = pose==='retry' ? [363,128] : pose==='speak' ? [398,171] : [392,162]
-    const angle = pose==='retry' ? -7 : 18
-    svg(node,'baoClip','<g transform="translate('+x+' '+y+') rotate('+angle+') scale(.83)">'+clip[4]+'</g>')
+    const angle = pose==='retry' ? -12 : 9
+    svg(node,'baoClip','<g transform="translate('+x+' '+y+') rotate('+angle+') scale(.88)">'+clip[4]+'</g>')
   }
   function finish(id,lang) {
     if (!valid(id) || studied.has(id)) return

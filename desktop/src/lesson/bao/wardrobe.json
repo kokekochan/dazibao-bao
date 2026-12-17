@@ -1,8 +1,8 @@
 {
   "outfits": [
-    { "id": "schoolgirl", "en": "Bao to School", "zh": "宝送生" },
-    { "id": "red-guard", "en": "Chairman Bao", "zh": "宝主席" },
-    { "id": "may-68", "en": "Très Bao", "zh": "巴黎时宝", "base": "schoolgirl" }
+    { "id": "schoolgirl", "en": "Schoolgirl", "zh": "学生装" },
+    { "id": "red-guard", "en": "Bauer Bauer", "zh": "鲍尔鲍尔" },
+    { "id": "may-68", "en": "May ’68", "zh": "五月风暴", "base": "schoolgirl" }
   ],
   "poses": [
     { "id": "welcome", "en": "Welcome", "zh": "欢迎" },
